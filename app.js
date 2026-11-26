@@ -911,8 +911,7 @@ const FC_EXAMPLES={"αγοράζω":{"gr":"Αγοράζω μήλα.","ru":"Я п
 const FC_IMAGE_INDEX={"αγοράζω":"00","αλλάζω":"01","ανεβαίνω":"02","ανοίγω":"03","αργώ":"04","βάζω":"05","βγάζω":"06","βγαίνω":"07","βρίσκω":"08","γίνομαι":"09","γράφω":"10","διαβάζω":"11","δίνω":"12","διψώ":"13","δουλεύω":"14","έρχομαι":"15","ζητάω / ζητώ":"16","κάθομαι":"17","καταλαβαίνω":"18","κατεβαίνω":"19","κλέβω":"20","κολυμπάω / κολυμπώ":"21","λείπω":"22","μαθαίνω":"23","μένω":"24","μιλάω / μιλώ":"25","μπαίνω":"26","ξεχνάω / ξεχνώ":"27","παίρνω":"28","παίρνω μέρος":"29","παραγγέλνω":"30","περιμένω":"31","περνάω / περνώ":"32","πέφτω":"33","πίνω":"34","πλένω":"35","πληρώνω":"36","πονάω / πονώ":"37","προσέχω":"38","σηκώνομαι":"39","σκέφτομαι":"40","στέλνω":"41","συνεχίζω":"42","ταξιδεύω":"43","τηλεφωνώ":"44","τρέχω":"45","φέρνω":"46","φεύγω":"47","φοράω / φορώ":"48","φτάνω":"49","φτιάχνω":"50","χρειάζομαι":"51","ψάχνω":"52","βλέπω":"53","είμαι":"54","έχω":"55","θέλω":"56","κάνω":"57","λέω":"58","μπορώ":"59","πηγαίνω":"60","τρώω":"61","ξέρω":"62"};
 FC_EXAMPLES['κλείνω']={gr:'Κλείνω την πόρτα.',ru:'Я закрываю дверь.',en:'I close the door.'};
 const dancePreview={id:'preview-dance',greek:'χορεύω',past:'χόρεψα',future:'θα χορέψω',aoristSupported:true,russian:'танцевать',english:'to dance',ex_gr:'Χορεύω.',ex_ru:'Я танцую.',ex_en:'I dance.',topics:[],group:'a'};
-const FLASHCARD_VERBS=[dancePreview,...ALL_VERBS];
-let fcDeck = [...FLASHCARD_VERBS].sort((a,b)=>(a===dancePreview?-2:b===dancePreview?2:a.greek==='κλείνω'?-1:b.greek==='κλείνω'?1:0)), fcIdx = 0, fcRevealed = false;
+let fcDeck = learningVerbs(), fcIdx = 0, fcRevealed = false;
 let fcPicturesEnabled=appStorage.getItem('flashcards-show-pictures')!=='off';
 const fcSessionMarks=new Map();let fcReviewing=false;
 function renderCombinedProgress(){
@@ -1035,7 +1034,7 @@ function applyFlashFilter() {
   const topic=document.getElementById('flashTopic').value;
   const group=document.getElementById('flashGroup').value;
   const matches=v=>(topic==='all'||(topic.startsWith('verb:')?v.id===topic.slice(5):v.topics.includes(topic)))&&(group==='all'||(group==='special-past'?!v.aoristSupported:group==='irregular'?v.irregular:v.group===group));
-  fcDeck=FLASHCARD_VERBS.filter(v=>matches(v)&&(!difficultMode||difficultIds.has(v.id)));
+  fcDeck=learningVerbs().filter(v=>matches(v)&&(!difficultMode||difficultIds.has(v.id)));
   fcIdx=0; renderFC();
 }
 function toggleDifficultMode(){setFCMode(!difficultMode)}
@@ -1783,7 +1782,10 @@ function setupControls() {
   const topicOptions=[['all',t('topic_all')],...TOPICS.map(topic=>[topic.id,topic[lang]])];
   const targetVerb=ALL_VERBS.find(v=>v.id===new URLSearchParams(location.search).get('verb'));
   if(targetVerb)topicOptions.push(['verb:'+targetVerb.id, targetVerb.greek+' · '+verbTrans(targetVerb)]);
-  const flash=document.getElementById('flashTopic'); fillSelect(flash,topicOptions,flash?.value||'all');
+  const flash=document.getElementById('flashTopic');
+  const flashTopics=[topicOptions[0],...TOPICS.map(topic=>({topic,count:learningVerbs().filter(v=>v.topics.includes(topic.id)).length})).filter(item=>item.count>0).map(({topic,count})=>[topic.id,`${topic[lang]} (${count})`])];
+  if(targetVerb&&learningVerbs().some(v=>v.id===targetVerb.id))flashTopics.push(['verb:'+targetVerb.id,targetVerb.greek+' · '+verbTrans(targetVerb)]);
+  fillSelect(flash,flashTopics,flash?.value||'all');
   const groupOptions=[['all',t('filter_all')],['a',t('group_a')],['b1',t('group_b1')],['b2',t('group_b2')],['omai',t('group_omai')],['irregular',t('group_irregular')],['special-past',t('group_special_past')]];
   const flashGroup=document.getElementById('flashGroup'); fillSelect(flashGroup,groupOptions,flashGroup?.value||'all');
   const pTopic=document.getElementById('practiceTopic'); fillSelect(pTopic,[...topicOptions,['mistakes',t('my_mistakes')]],pTopic?.value||'all');
