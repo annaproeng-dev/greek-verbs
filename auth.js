@@ -52,29 +52,47 @@ let currentUser = null;
 let authMode = 'login';
 let authBusy = false;
 let passwordFlow = '';
-const PROFILE_AVATARS=['hermes','athena','apollo','aphrodite','poseidon','artemis'];
-let pendingProfileAvatar=appStorage.getItem('greekPendingAvatar')||'hermes';
+const CHARACTERS=[
+ {id:'traveler',ru:'Странник',en:'Traveler',at:0,image:'characters/traveler'},
+ {id:'scholar',ru:'Учёный',en:'Scholar',at:0,image:'characters/scholar'},
+ {id:'sage',ru:'Мудрец',en:'Sage',at:0,image:'characters/sage'},
+ {id:'jester',ru:'Шут',en:'Jester',at:0,image:'characters/jester'},
+ {id:'ruler',ru:'Правитель',en:'Ruler',at:0,image:'characters/ruler-male'},
+ {id:'creator',ru:'Творец',en:'Creator',at:0,image:'characters/creator'},
+ {id:'warrior',ru:'Воин',en:'Warrior',at:0,image:'characters/warrior-male'},
+ {id:'magician',ru:'Маг',en:'Magician',at:0,image:'characters/magician'}
+];
 const authT = key => AUTH_TEXT[lang][key] || AUTH_TEXT[lang].unavailable;
-
-function profileAvatarKey(email=currentUser?.email){return `greekProfileAvatar:${encodeURIComponent(email||'guest')}`;}
-function currentProfileAvatar(){return currentUser?appStorage.getItem(profileAvatarKey())||'hermes':pendingProfileAvatar;}
-function profileAvatarName(id){
-  const names={hermes:['Гермес','Hermes'],athena:['Афина','Athena'],apollo:['Аполлон','Apollo'],aphrodite:['Афродита','Aphrodite'],poseidon:['Посейдон','Poseidon'],artemis:['Артемида','Artemis']};
-  return names[id]?.[lang==='ru'?0:1]||id;
+function characterKey(key){return key;}
+function storedCharacters(){try{const value=JSON.parse(appStorage.getItem(characterKey('unlocked_characters')));return Array.isArray(value)?value.filter(id=>CHARACTERS.some(c=>c.id===id)):[];}catch{return [];}}
+function unlockedCharacters(){
+  const ids=[...new Set([...storedCharacters(),...CHARACTERS.filter(c=>c.at<=progress.correct).map(c=>c.id)])];
+  appStorage.setItem(characterKey('unlocked_characters'),JSON.stringify(ids));
+  return ids;
 }
-function selectProfileAvatar(id,source='profile'){
-  if(!PROFILE_AVATARS.includes(id))return;
-  pendingProfileAvatar=id;appStorage.setItem('greekPendingAvatar',id);
-  if(source==='profile'&&currentUser)appStorage.setItem(profileAvatarKey(),id);
+function currentProfileAvatar(){const id=appStorage.getItem(characterKey('selected_character'));const selected=unlockedCharacters().includes(id)?id:'traveler';appStorage.setItem(characterKey('selected_character'),selected);return selected;}
+function profileAvatarName(id){return CHARACTERS.find(c=>c.id===id)?.[lang]||'';}
+function characterImage(id=currentProfileAvatar()){return `assets/olympus/${CHARACTERS.find(c=>c.id===id)?.image||'characters/traveler'}.png`;}
+function characterIcon(id=currentProfileAvatar()){return `<img src="${characterImage(id)}" alt="${profileAvatarName(id)}">`;}
+
+function selectProfileAvatar(id){
+  if(!unlockedCharacters().includes(id))return;
+  appStorage.setItem(characterKey('selected_character'),id);
   renderAuth();
+  if(document.getElementById('olympusDialog')?.open)showOlympus(true);
+}
+function chooseWelcomeCharacter(id){selectProfileAvatar(id);document.getElementById('onboardingDialog')?.close();appStorage.setItem(onboardingStorageKey(),'done');openArchetypeQuest();}
+function characterPicker(baseOnly=false){
+  const unlocked=unlockedCharacters(),selected=currentProfileAvatar();
+  return `<div class="character-options">${CHARACTERS.filter(c=>!baseOnly||c.at===0).map(c=>{
+    const open=unlocked.includes(c.id);
+    const hint=c.id==='guardian'?(lang==='ru'?'Открывается при покупке экзаменационного тарифа A2 или B1':'Unlocks with an A2 or B1 exam plan'):(lang==='ru'?`Открывается за ${c.at} правильных ответов`:`Unlocks at ${c.at} correct answers`);
+    return `<button type="button" class="character-option ${selected===c.id?'selected':''}" ${open?'':'disabled'} aria-pressed="${selected===c.id}" onclick="${baseOnly?'chooseWelcomeCharacter':'selectProfileAvatar'}('${c.id}')"><span class="character-portrait">${characterIcon(c.id)}</span><strong>${c[lang]}</strong><small>${open?(selected===c.id?(lang==='ru'?'Выбран':'Selected'):(lang==='ru'?'Выбрать':'Select')):hint}</small></button>`;
+  }).join('')}</div>`;
 }
 function renderAvatarPickers(){
-  const selected=currentProfileAvatar();
-  document.querySelectorAll('[data-avatar-picker]').forEach(picker=>{
-    picker.innerHTML=PROFILE_AVATARS.map(id=>`<button class="avatar-option ${id===selected?'selected':''}" type="button" onclick="selectProfileAvatar('${id}','${picker.dataset.avatarPicker}')" aria-pressed="${id===selected}" title="${profileAvatarName(id)}"><span class="avatar-image-frame"><img src="assets/olympus/mascots/${id}.png" alt="${profileAvatarName(id)}"></span><span class="avatar-option-name">${profileAvatarName(id)}</span></button>`).join('');
-  });
-  const avatar=document.getElementById('profileAvatar');
-  if(avatar)avatar.innerHTML=`<img class="profile-crop profile-crop-${selected}" src="assets/olympus/mascots/${selected}.png" alt="${profileAvatarName(selected)}">`;
+  document.querySelectorAll('[data-avatar-picker]').forEach(picker=>{picker.innerHTML=picker.dataset.avatarPicker==='registration'?'':`<button type="button" class="tool-btn" onclick="setOlympusTab('characters')">${lang==='ru'?'Изменить на Олимпе':'Change in My Olympus'}</button>`;});
+  const avatar=document.getElementById('profileAvatar');if(avatar)avatar.innerHTML=characterIcon();
 }
 
 function learningNotice(key) {
@@ -87,9 +105,10 @@ function learningNotice(key) {
 function applyLearning(record) {
   for (const key of Object.keys(progress)) delete progress[key];
   const source = plainRecord(record.progress);
-  const defaults = {correct: 0, wrong: 0, sessions: 0, byTense: {}, mistakes: {}, activityDays: {}, sessionProgress: 0, firstActivity: null, exam: {}};
+  const defaults = {correct: 0, wrong: 0, sessions: 0, byTense: {}, mistakes: {}, activityDays: {}, sessionProgress: 0, firstActivity: null, exam: {}, archetypeAttempts: {}, onboardingBonus: false, assessmentBonuses: {}, flashcards: {marks:{}}};
   for (const key of Object.keys(defaults)) progress[key] = Object.hasOwn(source, key) ? source[key] : defaults[key];
   normalizeProgress();
+  unlockedCharacters();
   difficultIds.clear();
   for (const id of Array.isArray(record.difficult) ? record.difficult : []) difficultIds.add(id);
 }
@@ -131,10 +150,11 @@ function renderAuth() {
   admin.title=admin.ariaLabel=lang==='ru'?'Админпанель':'Admin panel';
 
   const button = document.getElementById('accountBtn');
+  button.hidden = window.ACCOUNTS_ENABLED === false;
   button.classList.toggle('profile-button', !!currentUser);
   button.setAttribute('aria-label', authT(currentUser ? 'profile' : 'login'));
   button.title = authT(currentUser ? 'profile' : 'login');
-  button.innerHTML = currentUser ? `<img class="nav-profile-avatar profile-crop profile-crop-${currentProfileAvatar()}" src="assets/olympus/mascots/${currentProfileAvatar()}.png" alt="">` : authT('login');
+  button.innerHTML = currentUser ? `<span class="nav-profile-avatar-wrap">${characterIcon()}</span>` : authT('login');
   document.querySelectorAll('[data-auth-text]').forEach(el => el.textContent = authT(el.dataset.authText));
   if(typeof isExamPage==='function'&&isExamPage())document.querySelectorAll('[data-auth-text="back"]').forEach(el=>el.textContent=lang==='ru'?'← К подготовке A2':'← Back to A2 preparation');
   document.getElementById('authTitle').textContent = authT(authMode + 'Title');
@@ -149,7 +169,7 @@ function renderAuth() {
       ? 'Мне исполнилось 18 лет. Я принимаю <a href="terms.html" target="_blank" rel="noopener">условия использования</a> и ознакомился(-ась) с <a href="privacy.html" target="_blank" rel="noopener">политикой конфиденциальности</a>.'
       : 'I am 18 or older. I accept the <a href="terms.en.html" target="_blank" rel="noopener">terms of use</a> and have read the <a href="privacy.en.html" target="_blank" rel="noopener">privacy notice</a>.';
   }
-  document.getElementById('registrationAvatarPicker').hidden = authMode !== 'register';
+  document.getElementById('registrationAvatarPicker').hidden = true;
   document.getElementById('registrationAvatarTitle').textContent = lang==='ru'?'Выберите персонажа профиля':'Choose your profile character';
   document.getElementById('profileAvatarTitle').textContent = lang==='ru'?'Персонаж профиля':'Profile character';
   document.getElementById('authHeroTitle').textContent = lang==='ru'?'10 заданий в день — и ты на шаг ближе к Олимпу':'10 tasks a day — one step closer to Olympus';
@@ -209,10 +229,14 @@ function initRouting() {
 function accountRoute() { return accountRoutes[location.pathname]?.view || ''; }
 function accountHome() { return typeof isExamPage === 'function' && isExamPage() ? '/exam.html' : '/'; }
 function navigateAccount(view, replace=false) {
+  if (window.ACCOUNTS_ENABLED === false) view = '';
   if (!Object.keys(accountRoutes).length) return initRouting().then(() => navigateAccount(view, replace));
-  const destination = view ? Object.keys(accountRoutes).find(path => accountRoutes[path].view === view) : accountHome();
+  const currentSection = document.querySelector('.section.active')?.id?.replace('sec-', '');
+  const returnSection = ['verbs','flashcards','practice','phrases','exam'].includes(currentSection) ? currentSection : history.state?.learningReturn;
+  let destination = view ? Object.keys(accountRoutes).find(path => accountRoutes[path].view === view) : accountHome();
+  if (!view && returnSection && returnSection !== 'exam') destination += '?section=' + returnSection;
   if (!destination) throw new Error('unknown_route');
-  if (location.pathname !== destination || location.hash || location.search) history[replace ? 'replaceState' : 'pushState'](null, '', destination);
+  if (location.pathname !== destination || location.hash || location.search) history[replace ? 'replaceState' : 'pushState']({learningReturn: returnSection}, '', destination);
   routeAccount();
 }
 function leaveAccountRoute() {
@@ -236,12 +260,18 @@ function setAuthMode(mode) {
 
 function routeAccount() {
   let route = accountRoute();
+  if (window.ACCOUNTS_ENABLED === false && route) {
+    history.replaceState(null, '', accountHome());
+    route = '';
+  }
   if (!['login', 'register'].includes(route)) document.getElementById('authForm').reset();
   if (!['login', 'register', 'profile', 'forgot', 'reset'].includes(route)) {
     document.body.classList.remove('account-page');
     document.getElementById('sec-auth').classList.remove('active');
     document.getElementById('sec-profile').classList.remove('active');
-    if (!document.querySelector('.section.active')) switchSection(typeof isExamPage==='function'&&isExamPage()?'exam':'verbs');
+    const requested = new URLSearchParams(location.search).get('section');
+    const target = typeof isExamPage==='function' && isExamPage() ? 'exam' : (['verbs','flashcards','practice','phrases'].includes(requested) ? requested : 'verbs');
+    if (!document.getElementById('sec-' + target)?.classList.contains('active')) switchSection(target, {restore:true});
     return;
   }
   if (currentUser && route !== 'profile') { navigateAccount('profile', true); return; }
@@ -343,7 +373,7 @@ async function submitAuth(event) {
     const justRegistered = authMode === 'register';
     await changeAccount(user, justRegistered);
     if(!user.legal?.accepted) { navigateAccount('profile'); return; }
-    if(justRegistered)appStorage.setItem(profileAvatarKey(user.email),pendingProfileAvatar);
+
     document.getElementById('authForm').reset();
     navigateAccount('profile');
     const pendingTour=appStorage.getItem('greekOnboardingPending')==='tour';

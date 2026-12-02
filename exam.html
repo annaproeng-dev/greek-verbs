@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="telegram-miniapp.js?v=20261202-cards2" defer></script>
   <meta name="theme-color" content="#f4f1e9">
   <meta name="color-scheme" content="only light">
   <meta charset="UTF-8" />
@@ -11,28 +13,33 @@
   <link rel="icon" href="favicon.svg?v=olympus" type="image/svg+xml" sizes="any" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=olympus" sizes="180x180" />
   <script src="theme.js?v=20261104-light-fix1"></script>
-  <link rel="stylesheet" href="style.css?v=20261109-exam1" />
-  <link rel="stylesheet" href="exam.css?v=20261109-exam1">
+  <link rel="stylesheet" href="style.css?v=20261124-practice-cards1" />
+  <link rel="stylesheet" href="exam.css?v=20261202-home1">
   <link rel="stylesheet" href="legal.css?v=20261110-footer1">
   <script src="legal.js?v=20261110-footer1" defer></script>
 </head>
 <body data-page="exam">
 <div class="bg-orb bg-orb-1"></div><div class="bg-orb bg-orb-2"></div>
 <nav>
-  <div class="nav-logo">🇬🇷 <span>ελληνικά</span> A2</div>
-  <div class="nav-links">
-    <button class="nav-link" id="nav-verbs"      onclick="navigateLearningPage('index.html?section=verbs')"      data-i18n="nav_verbs">📖 Verbs</button>
-    <button class="nav-link"        id="nav-flashcards" onclick="navigateLearningPage('index.html?section=flashcards')" data-i18n="nav_flash">🃏 Flashcards</button>
-    <button class="nav-link"        id="nav-practice"   onclick="navigateLearningPage('index.html?section=practice')"   data-i18n="nav_practice">🎯 Practice</button>
-    <button class="nav-link"        id="nav-phrases"    onclick="navigateLearningPage('index.html?section=phrases')"    data-i18n="nav_phrases">💬 Phrases</button>
-    <a class="nav-link active" id="nav-exam" href="exam.html" onclick="event.preventDefault();examHome()" data-i18n="nav_exam">🏛️ Exam A2</a>
+  <a class="nav-logo" href="/?section=home" aria-label="На главную" style="text-decoration:none">🇬🇷 <span>ελληνικά</span> A2</a>
+  <div class="nav-links" role="navigation" aria-label="Learning sections">
+    <button class="nav-link" id="nav-verbs"      onclick="navigateLearningPage('index.html?section=verbs')"     ><span class="nav-icon" aria-hidden="true">📖</span><span class="nav-label" data-i18n="nav_verbs">Verbs</span></button>
+    <button class="nav-link"        id="nav-flashcards" onclick="navigateLearningPage('index.html?section=flashcards')"><span class="nav-icon" aria-hidden="true">🃏</span><span class="nav-label" data-i18n="nav_flash">Flashcards</span></button>
+    <button class="nav-link"        id="nav-practice"   onclick="navigateLearningPage('index.html?section=practice')"  ><span class="nav-icon" aria-hidden="true">🎯</span><span class="nav-label" data-i18n="nav_practice">Practice</span></button>
+    <button class="nav-link"        id="nav-phrases"    onclick="navigateLearningPage('index.html?section=phrases')"   ><span class="nav-icon" aria-hidden="true">💬</span><span class="nav-label" data-i18n="nav_phrases">Phrases</span></button>
+    <a class="nav-link active" id="nav-exam" href="exam.html" onclick="event.preventDefault();examHome()"><span class="nav-icon" aria-hidden="true">🏛️</span><span class="nav-label" data-i18n="nav_exam">Exam A2</span></a>
   </div>
   <div class="nav-settings">
-    <button class="lang-btn" id="progressBtn" onclick="showProgress()" aria-label="Progress">📊</button>
+    <button class="lang-btn" id="archetypeBtn" type="button" onclick="openArchetypeQuest()" aria-label="Задания героев" title="Задания героев">🎭</button>
     <button class="lang-btn" id="olympusBtn" onclick="showOlympus()" aria-label="My Olympus">🏛️</button>
+    <details class="nav-more">
+      <summary aria-label="Settings"><span aria-hidden="true">⚙️</span></summary>
+      <div class="nav-more-panel">
     <button class="lang-btn theme-btn" id="themeBtn" onclick="toggleTheme()" type="button" aria-label="Switch to dark theme" aria-pressed="false">🌙</button>
     <button class="lang-btn" id="langBtn" onclick="toggleLang()">EN</button>
-    <a class="nav-link" href="/pricing">Тарифы / Plans</a>
+    <a class="nav-link nav-pricing" href="/pricing" data-i18n="nav_pricing">Тарифы</a>
+      </div>
+    </details>
     <button class="account-button" id="accountBtn" onclick="navigateAccount(currentUser ? 'profile' : 'login')" aria-label="Log in">Log in</button>
   </div>
 </nav>
@@ -107,18 +114,21 @@
 
 </main>
 <dialog id="verbDialog" class="verb-dialog"><div id="verbDialogContent"></div></dialog>
-<dialog id="progressDialog" class="verb-dialog"><div id="progressContent"></div></dialog>
+<dialog id="archetypeDialog" class="verb-dialog archetype-dialog"><button class="dialog-close" type="button" onclick="archetypeDialog.close()" aria-label="Закрыть">×</button><iframe id="archetypeFrame" title="Задания героев"></iframe></dialog>
 <dialog id="olympusDialog" class="verb-dialog olympus-dialog"><div id="olympusContent"></div></dialog>
 <dialog id="rewardDialog" class="verb-dialog reward-dialog"><div id="rewardContent"></div></dialog>
 <dialog id="onboardingDialog" class="verb-dialog onboarding-dialog" aria-labelledby="onboardingTitle"><div id="onboardingContent"></div></dialog>
 
 
-<script src="data.js?v=20261110-legal2"></script>
-<script src="exam-data.js?v=20261110-legal2"></script>
+<script src="data.js?v=20261124-levels1"></script>
+<script src="exam-data.js?v=20261124-levels1"></script>
 <script src="storage.js?v=20261110-legal2"></script>
 <script src="subscriptions.js"></script>
-<script src="auth.js?v=20261110-legal2"></script>
-<script src="exam.js?v=20261109-exam1"></script>
-<script src="app.js?v=20261109-exam1"></script>
+<script src="auth.js?v=20261202-cards2"></script>
+<script src="exam-grammar.js?v=20261120-nounmodels2"></script>
+<script src="exam.js?v=20261202-home1"></script>
+<script src="onboarding-demos.js?v=20261120-release1"></script>
+<script src="app.js?v=20261202-cards2"></script>
 <script src="account-privacy.js?v=20261110-legal2" defer></script>
-</body></html>
+<script src="navigation.js?v=20261124-levels1" defer></script>
+<script src="site-navigation.js?v=20261202-links2" defer></script></body></html>

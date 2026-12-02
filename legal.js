@@ -100,3 +100,16 @@
 })();
 
 if(new URLSearchParams(location.search).get("section")==="storage")document.getElementById("storage")?.scrollIntoView();
+
+/* Preserve the in-site source for contextual return links without referrer headers. */
+(()=>{
+  const key=path=>path==='/pricing'||path==='/pricing.html'?'gm:return:pricing':path==='/assessment.html'?'gm:return:assessment':null;
+  document.addEventListener('click',event=>{
+    if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+    const anchor=event.target.closest?.('a[href]');if(!anchor||anchor.target&&anchor.target!=='_self')return;
+    try{const dest=new URL(anchor.href,location.href),slot=dest.origin===location.origin?key(dest.pathname):null;if(!slot||key(location.pathname))return;sessionStorage.setItem(slot,JSON.stringify({path:location.pathname+location.search+location.hash,time:Date.now()}));}catch{}
+  },true);
+  if(!['/pricing','/pricing.html'].includes(location.pathname))return;
+  function configure(){const link=document.getElementById('pricingReturn');if(!link)return;try{let saved=history.state?.gmPricingReturn;const raw=sessionStorage.getItem('gm:return:pricing');if(raw){const data=JSON.parse(raw);sessionStorage.removeItem('gm:return:pricing');if(Date.now()-data.time<600000){const candidate=new URL(data.path,location.origin);if(candidate.origin===location.origin&&['/','/index.html','/exam','/exam.html','/assessment.html','/verb.html','/profile'].includes(candidate.pathname)){saved=candidate.pathname+candidate.search+candidate.hash;history.replaceState({...history.state,gmPricingReturn:saved},'');}}}if(saved){const target=new URL(saved,location.origin);if(target.origin!==location.origin)return;link.href=target.pathname+target.search+target.hash;const section=target.searchParams.get('section');const en=localStorage.getItem('greekTrainerLang')==='en';const labels={practice:['К практике','Back to practice'],flashcards:['К карточкам','Back to cards'],phrases:['К фразам','Back to phrases'],verbs:['К глаголам','Back to verbs'],home:['На главную','Home']};const label=labels[section]||(target.pathname.includes('exam')?['К экзамену','Back to exam']:target.pathname==='/profile'?['К профилю','Back to profile']:['Вернуться','Go back']);link.textContent='← '+label[en?1:0];}}catch{}}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',configure);else configure();
+})();
