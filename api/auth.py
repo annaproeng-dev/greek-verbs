@@ -19,8 +19,6 @@ from urllib.parse import parse_qs, quote, urlsplit
 
 from api.legal import CONFIG, MANIFEST, validate_acceptance, record_acceptance, user_payload, cleanup_expired
 
-ACCOUNTS_ENABLED = False  # Restore together with window.ACCOUNTS_ENABLED in data.js.
-
 ITERATIONS = 600_000
 SESSION_AGE = CONFIG['retention']['sessionDays'] * 24 * 60 * 60
 COOKIE = '__Host-greek_session' if os.environ.get('VERCEL') else 'greek_session'
@@ -206,9 +204,6 @@ class handler(BaseHTTPRequestHandler):
         action = parse_qs(urlsplit(self.path).query).get('action', [''])[0]
         if action not in ('login', 'register', 'logout', 'request_reset', 'reset_password', 'accept_legal', 'export_data', 'delete_account', 'logout_all', 'learning', 'admin_users', 'admin_subscription', 'practice_access', 'redeem_promo'):
             self.reply(404, {'error': 'not_found'})
-            return
-        if not ACCOUNTS_ENABLED and action in ('register', 'login', 'request_reset', 'reset_password'):
-            self.reply(403, {'error': 'accounts_disabled'})
             return
         reset_email = None
         try:

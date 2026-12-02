@@ -1,28 +1,24 @@
+const VERB_ILLUSTRATIONS = {"ξεκινάω / ξεκινώ":{"image":"assets/verbs/xekinao-hermes-v1.png","sentence":"Ο Ερμής ξεκινάει το ταξίδι του.","ru":"Гермес отправляется в путешествие.","en":"Hermes sets off on his journey.","mode":"built-in image_gen","prompt":"Greek learning card in the existing flat cartoon style: Hermes sets off on his journey. Match the supplied Hermes or Aphrodite reference; no text."},"ποτίζω":{"image":"assets/verbs/potizo-aphrodite-v1.png","sentence":"Η Αφροδίτη ποτίζει τα λουλούδια.","ru":"Афродита поливает цветы.","en":"Aphrodite waters the flowers.","mode":"built-in image_gen","prompt":"Greek learning card in the existing flat cartoon style: Aphrodite waters the flowers. Match the supplied Hermes or Aphrodite reference; no text."},"κόβω":{"image":"assets/verbs/kovo-aphrodite-v1.png","sentence":"Η Αφροδίτη κόβει το ψωμί.","ru":"Афродита режет хлеб.","en":"Aphrodite cuts the bread.","mode":"built-in image_gen","prompt":"Greek learning card in the existing flat cartoon style: Aphrodite cuts the bread. Match the supplied Hermes or Aphrodite reference; no text."},"ξεκουράζομαι":{"image":"assets/verbs/xekourazomai-aphrodite-v1.png","sentence":"Η Αφροδίτη ξεκουράζεται.","ru":"Афродита отдыхает.","en":"Aphrodite is resting.","mode":"built-in image_gen","prompt":"Greek learning card in the existing flat cartoon style: Aphrodite is resting. Match the supplied Hermes or Aphrodite reference; no text."},"κρύβω":{"image":"assets/verbs/kryvo-olympus-v1.png","sentence":"Ο Ερμής κρύβει το δώρο.","ru":"Гермес прячет подарок.","en":"Hermes hides the gift.","mode":"built-in image_gen","prompt":"Greek flashcard illustration in the existing flat cartoon Olympian style: Hermes hides the gift. No text."},"μαζεύω":{"image":"assets/verbs/mazevo-olympus-v1.png","sentence":"Ο Ερμής μαζεύει τα βιβλία.","ru":"Гермес собирает книги.","en":"Hermes gathers the books.","mode":"built-in image_gen","prompt":"Greek flashcard illustration in the existing flat cartoon Olympian style: Hermes gathers the books. No text."},"σκουπίζω":{"image":"assets/verbs/skoupizo-olympus-v1.png","sentence":"Η Αφροδίτη σκουπίζει το πάτωμα.","ru":"Афродита подметает пол.","en":"Aphrodite sweeps the floor.","mode":"built-in image_gen","prompt":"Greek flashcard illustration in the existing flat cartoon Olympian style: Aphrodite sweeps the floor. No text."},"ανάβω":{"image":"assets/verbs/anavo-olympus-v1.png","sentence":"Ο Ερμής ανάβει ένα κερί.","ru":"Гермес зажигает свечу.","en":"Hermes lights a candle.","mode":"built-in image_gen","prompt":"Greek flashcard illustration in the existing flat cartoon Olympian style: Hermes lights a candle. No text."},"σβήνω":{"image":"assets/verbs/svino-olympus-v1.png","sentence":"Ο Ερμής σβήνει το κερί.","ru":"Гермес гасит свечу.","en":"Hermes puts out the candle.","mode":"built-in image_gen","prompt":"Greek flashcard illustration in the existing flat cartoon Olympian style: Hermes puts out the candle. No text."},"φυτεύω":{"image":"assets/verbs/fytevo-olympus-v1.png","sentence":"Η Αφροδίτη φυτεύει ένα λουλούδι.","ru":"Афродита сажает цветок.","en":"Aphrodite plants a flower.","mode":"built-in image_gen","prompt":"Greek flashcard illustration in the existing flat cartoon Olympian style: Aphrodite plants a flower. No text."},"βάφω":{"image":"assets/verbs/vafo-olympus-v1.png","sentence":"Η Αφροδίτη βάφει τον τοίχο.","ru":"Афродита красит стену.","en":"Aphrodite paints the wall.","mode":"built-in image_gen","prompt":"Greek flashcard illustration in the existing flat cartoon Olympian style: Aphrodite paints the wall. No text."},"διασκεδάζω":{"image":"assets/verbs/diaskedazo-olympus-v1.png","sentence":"Η Αφροδίτη και ο Ερμής διασκεδάζουν.","ru":"Афродита и Гермес веселятся.","en":"Aphrodite and Hermes have fun.","mode":"built-in image_gen","prompt":"Greek flashcard illustration in the existing flat cartoon Olympian style: Aphrodite and Hermes have fun. No text."},"πετάω / πετώ":{"image":"assets/verbs/petao-olympus-v1.png","sentence":"Ο Ερμής πετάει την μπάλα.","ru":"Гермес бросает мяч.","en":"Hermes throws the ball.","mode":"built-in image_gen","prompt":"Greek verb card in existing flat Olympian cartoon style: Hermes throws the ball. No text."},"ξαπλώνω":{"image":"assets/verbs/xaplono-olympus-v1.png","sentence":"Η Αφροδίτη ξαπλώνει στο κρεβάτι.","ru":"Афродита ложится на кровать.","en":"Aphrodite lies down on the bed.","mode":"built-in image_gen","prompt":"Greek verb card in existing flat Olympian cartoon style: Aphrodite lies down on the bed. No text."},"κουράζομαι":{"image":"assets/verbs/kourazomai-olympus-v1.png","sentence":"Ο Ερμής κουράζεται.","ru":"Гермес устает.","en":"Hermes gets tired.","mode":"built-in image_gen","prompt":"Greek verb card in existing flat Olympian cartoon style: Hermes gets tired. No text."},"γελάω / γελώ":{"image":"assets/verbs/gelao-olympus-v1.png","sentence":"Η Αφροδίτη γελάει.","ru":"Афродита смеётся.","en":"Aphrodite laughs.","mode":"built-in image_gen","prompt":"Greek verb card in existing flat Olympian cartoon style: Aphrodite laughs. No text."},"παρκάρω":{"image":"assets/verbs/parkaro-olympus-v1.png","sentence":"Ο Ερμής παρκάρει το αυτοκίνητο.","ru":"Гермес паркует машину.","en":"Hermes parks the car.","mode":"built-in image_gen","prompt":"Greek verb card in existing flat Olympian cartoon style: Hermes parks the car. No text."},"στρίβω":{"image":"assets/verbs/strivo-olympus-v1.png","sentence":"Ο Ερμής στρίβει δεξιά.","ru":"Гермес поворачивает направо.","en":"Hermes turns right.","mode":"built-in image_gen","prompt":"Greek verb card in existing flat Olympian cartoon style: Hermes turns right. No text."},"φτερνίζομαι":{"image":"assets/verbs/fternizomai-olympus-v1.png","sentence":"Η Αφροδίτη φτερνίζεται.","ru":"Афродита чихает.","en":"Aphrodite sneezes.","mode":"built-in image_gen","prompt":"Greek verb card in existing flat Olympian cartoon style: Aphrodite sneezes. No text."},"καπνίζω":{"image":"assets/verbs/kapnizo-olympus-v1.png","sentence":"Ο Ερμής καπνίζει.","ru":"Гермес курит.","en":"Hermes smokes.","mode":"built-in image_gen","prompt":"Greek verb card in existing flat Olympian cartoon style: Hermes smokes. No text."},"συζητάω / συζητώ":{"image":"assets/verbs/syzitao-olympus-v1.png","sentence":"Ο Ερμής και η Αφροδίτη συζητούν.","ru":"Гермес и Афродита обсуждают.","en":"Hermes and Aphrodite are discussing.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes and Aphrodite are discussing. No text."},"χαιρετάω / χαιρετώ":{"image":"assets/verbs/hairetao-olympus-v1.png","sentence":"Ο Ερμής χαιρετάει την Αφροδίτη.","ru":"Гермес приветствует Афродиту.","en":"Hermes greets Aphrodite.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes greets Aphrodite. No text."},"τραγουδάω / τραγουδώ":{"image":"assets/verbs/tragoudao-olympus-v1.png","sentence":"Η Αφροδίτη τραγουδάει.","ru":"Афродита поёт.","en":"Aphrodite sings.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite sings. No text."},"προσθέτω":{"image":"assets/verbs/prostheto-olympus-v1.png","sentence":"Η Αφροδίτη προσθέτει ζάχαρη.","ru":"Афродита добавляет сахар.","en":"Aphrodite adds sugar.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite adds sugar. No text."},"λιώνω":{"image":"assets/verbs/liono-olympus-v1.png","sentence":"Η σοκολάτα λιώνει.","ru":"Шоколад тает.","en":"The chocolate melts.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: The chocolate melts. No text."},"βήχω":{"image":"assets/verbs/viho-olympus-v1.png","sentence":"Ο Ερμής βήχει.","ru":"Гермес кашляет.","en":"Hermes coughs.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes coughs. No text."},"κρυώνω":{"image":"assets/verbs/kryono-olympus-v1.png","sentence":"Ο Ερμής κρυώνει.","ru":"Гермес мёрзнет.","en":"Hermes feels cold.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes feels cold. No text."},"γυμνάζομαι":{"image":"assets/verbs/gymnazomai-olympus-v1.png","sentence":"Η Αφροδίτη γυμνάζεται.","ru":"Афродита занимается спортом.","en":"Aphrodite exercises.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite exercises. No text."},"κλαίω":{"image":"assets/verbs/klaio-olympus-v1.png","sentence":"Η Αφροδίτη κλαίει.","ru":"Афродита плачет.","en":"Aphrodite is crying.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite is crying. No text."},"φοβάμαι":{"image":"assets/verbs/fovamai-olympus-v1.png","sentence":"Ο Ερμής φοβάται το ποντίκι.","ru":"Гермес боится мыши.","en":"Hermes is afraid of the mouse.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes is afraid of the mouse. No text."},"αγαπάω / αγαπώ":{"image":"assets/verbs/agapao-olympus-v1.png","sentence":"Η Αφροδίτη αγαπάει τον σκύλο της.","ru":"Афродита любит свою собаку.","en":"Aphrodite loves her dog.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite loves her dog. No text."},"σερβίρω":{"image":"assets/verbs/serviro-olympus-v1.png","sentence":"Ο Ερμής σερβίρει το φαγητό.","ru":"Гермес подаёт еду.","en":"Hermes serves the food.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes serves the food. No text."},"κερδίζω":{"image":"assets/verbs/kerdizo-olympus-v1.png","sentence":"Ο Ερμής κερδίζει τον αγώνα.","ru":"Гермес выигрывает соревнование.","en":"Hermes wins the race.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes wins the race. No text."},"μετακομίζω":{"image":"assets/verbs/metakomizo-olympus-v1.png","sentence":"Ο Ερμής μετακομίζει σε ένα νέο σπίτι.","ru":"Гермес переезжает в новый дом.","en":"Hermes moves to a new house.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes moves to a new house. No text."},"γιορτάζω":{"image":"assets/verbs/giortazo-olympus-v1.png","sentence":"Η Αφροδίτη γιορτάζει τα γενέθλιά της.","ru":"Афродита празднует день рождения.","en":"Aphrodite celebrates her birthday.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite celebrates her birthday. No text."},"συμφωνώ":{"image":"assets/verbs/symfono-olympus-v1.png","sentence":"Ο Ερμής και η Αφροδίτη συμφωνούν.","ru":"Гермес и Афродита соглашаются.","en":"Hermes and Aphrodite agree.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes and Aphrodite agree. No text."},"σημειώνω":{"image":"assets/verbs/simeiono-olympus-v1.png","sentence":"Ο Ερμής σημειώνει κάτι.","ru":"Гермес что-то записывает.","en":"Hermes writes a note.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes writes a note. No text."},"διαλέγω":{"image":"assets/verbs/dialego-olympus-v1.png","sentence":"Η Αφροδίτη διαλέγει ένα μήλο.","ru":"Афродита выбирает яблоко.","en":"Aphrodite chooses an apple.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite chooses an apple. No text."},"φωνάζω":{"image":"assets/verbs/fonazo-olympus-v1.png","sentence":"Ο Ερμής φωνάζει τον φίλο του.","ru":"Гермес зовёт своего друга.","en":"Hermes calls out to his friend.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes calls out to his friend. No text."},"προσκαλώ":{"image":"assets/verbs/proskalo-olympus-v1.png","sentence":"Η Αφροδίτη προσκαλεί τον Ερμή στο σπίτι της.","ru":"Афродита приглашает Гермеса к себе домой.","en":"Aphrodite invites Hermes into her home.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite invites Hermes into her home. No text."},"αρρωσταίνω":{"image":"assets/verbs/arrostaino-olympus-v1.png","sentence":"Ο Ερμής αρρωσταίνει και μένει στο κρεβάτι.","ru":"Гермес заболевает и остаётся в постели.","en":"Hermes gets sick and stays in bed.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes is ill in bed. No text."},"παντρεύομαι":{"image":"assets/verbs/pantrevomai-olympus-v1.png","sentence":"Η Αφροδίτη παντρεύεται.","ru":"Афродита выходит замуж.","en":"Aphrodite gets married.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite gets married. No text."},"πατάω / πατώ":{"image":"assets/verbs/patao-olympus-v1.png","sentence":"Ο Ερμής πατάει το κουμπί του ασανσέρ.","ru":"Гермес нажимает кнопку лифта.","en":"Hermes presses the elevator button.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes presses the elevator button. No text."},"χορεύω":{"image":"assets/verbs/chorevo-olympus-v1.png","sentence":"Η Αφροδίτη χορεύει.","ru":"Афродита танцует.","en":"Aphrodite dances.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite dances. No text."},"κλέβω":{"image":"assets/verbs/klevo-olympus-v1.png","sentence":"Ο Ερμής κλέβει ένα μήλο.","ru":"Гермес крадёт яблоко.","en":"Hermes steals an apple.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes steals an apple. No text."},"προσπαθώ":{"image":"assets/verbs/prospatho-olympus-v1.png","sentence":"Ο Ερμής προσπαθεί να σηκώσει μια πέτρα.","ru":"Гермес пытается поднять камень.","en":"Hermes tries to lift a rock.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes tries to lift a rock. No text."},"προτείνω":{"image":"assets/verbs/proteino-olympus-v1.png","sentence":"Η Αθηνά προτείνει μια διαδρομή.","ru":"Афина предлагает маршрут.","en":"Athena suggests a route.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Athena suggests a route. No text."},"νοικιάζω":{"image":"assets/verbs/noikiazo-olympus-v1.png","sentence":"Η Αφροδίτη νοικιάζει ένα σπίτι.","ru":"Афродита снимает дом.","en":"Aphrodite rents a house.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite rents a house. No text."},"ξεναγώ":{"image":"assets/verbs/xenago-olympus-v1.png","sentence":"Ο Ερμής ξεναγεί την Αφροδίτη.","ru":"Гермес проводит для Афродиты экскурсию.","en":"Hermes gives Aphrodite a tour.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes gives Aphrodite a tour. No text."},"ελπίζω":{"image":"assets/verbs/elpizo-olympus-v1.png","sentence":"Η Αφροδίτη ελπίζει να βγει ο ήλιος.","ru":"Афродита надеется, что выглянет солнце.","en":"Aphrodite hopes the sun will come out.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite hopes the sun will come out. No text."},"μεγαλώνω":{"image":"assets/verbs/megalono-olympus-v1.png","sentence":"Το παιδί μεγαλώνει.","ru":"Ребёнок растёт.","en":"The child is growing.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: The child is growing. No text."},"φυσάω / φυσώ":{"image":"assets/verbs/fysao-olympus-v1.png","sentence":"Ο αέρας φυσάει δυνατά.","ru":"Сильно дует ветер.","en":"The wind is blowing hard.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: The wind is blowing hard. No text."},"χαλάω / χαλώ":{"image":"assets/verbs/chalao-olympus-v1.png","sentence":"Ο Ερμής χαλάει το βάζο.","ru":"Гермес разбивает вазу.","en":"Hermes breaks the vase.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes breaks the vase. No text."},"διώχνω":{"image":"assets/verbs/dioxno-olympus-v1.png","sentence":"Η Αφροδίτη διώχνει το πουλί.","ru":"Афродита прогоняет птицу.","en":"Aphrodite chases the bird away.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite chases the bird away. No text."},"περιγράφω":{"image":"assets/verbs/perigrafo-olympus-v1.png","sentence":"Η Αθηνά περιγράφει το δέντρο.","ru":"Афина описывает дерево.","en":"Athena describes the tree.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Athena describes the tree. No text."},"καλώ":{"image":"assets/verbs/kalo-olympus-v1.png","sentence":"Ο Ερμής καλεί την Αφροδίτη στο τηλέφωνο.","ru":"Гермес звонит Афродите.","en":"Hermes calls Aphrodite on the phone.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes calls Aphrodite on the phone. No text."},"συστήνω":{"image":"assets/verbs/systino-olympus-v1.png","sentence":"Η Αφροδίτη συστήνει τον Ερμή στην Αθηνά.","ru":"Афродита знакомит Гермеса с Афиной.","en":"Aphrodite introduces Hermes to Athena.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite introduces Hermes to Athena. No text."},"κερνάω / κερνώ":{"image":"assets/verbs/kernao-olympus-v1.png","sentence":"Η Αφροδίτη κερνάει τον Ερμή καφέ.","ru":"Афродита угощает Гермеса кофе.","en":"Aphrodite treats Hermes to coffee.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite treats Hermes to coffee. No text."},"παρακολουθώ":{"image":"assets/verbs/parakoloutho-olympus-v1.png","sentence":"Η Αφροδίτη παρακολουθεί την παράσταση.","ru":"Афродита смотрит спектакль.","en":"Aphrodite watches the play.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite watches the play. No text."},"αποφασίζω":{"image":"assets/verbs/apofasizo-olympus-v1.png","sentence":"Η Αθηνά αποφασίζει ποιον δρόμο θα πάρουν.","ru":"Афина решает, по какой дороге они пойдут.","en":"Athena decides which way to go.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Athena decides which way to go. No text."},"ενδιαφέρομαι":{"image":"assets/verbs/endiaferomai-olympus-v1.png","sentence":"Ο Ερμής ενδιαφέρεται για το λουλούδι.","ru":"Гермес интересуется цветком.","en":"Hermes is interested in the flower.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes is interested in the flower. No text."},"οργανώνω":{"image":"assets/verbs/organono-olympus-v1.png","sentence":"Η Αθηνά οργανώνει ένα πικνίκ.","ru":"Афина организует пикник.","en":"Athena organizes a picnic.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Athena organizes a picnic. No text."},"σχεδιάζω":{"image":"assets/verbs/schediazo-olympus-v1.png","sentence":"Η Αθηνά σχεδιάζει τη διαδρομή.","ru":"Афина планирует маршрут.","en":"Athena plans the route.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Athena plans the route. No text."},"ακυρώνω":{"image":"assets/verbs/akyrono-olympus-v1.png","sentence":"Ο Ερμής ακυρώνει το πικνίκ λόγω βροχής.","ru":"Гермес отменяет пикник из-за дождя.","en":"Hermes cancels the picnic because of rain.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes cancels the picnic because of rain. No text."},"παίρνω μέρος":{"image":"assets/verbs/pairno-meros-olympus-v1.png","sentence":"Ο Δίας παίρνει μέρος στον αγώνα.","ru":"Зевс участвует в забеге.","en":"Zeus takes part in the race.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Zeus takes part in the race. No text."},"ενημερώνω":{"image":"assets/verbs/enimerono-olympus-v1.png","sentence":"Ο Απόλλωνας ενημερώνει την Αθηνά για τη συναυλία.","ru":"Аполлон сообщает Афине о концерте.","en":"Apollo informs Athena about the concert.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Apollo informs Athena about the concert. No text."},"παρουσιάζω":{"image":"assets/verbs/parousiazo-olympus-v1.png","sentence":"Ο Απόλλωνας παρουσιάζει τη λύρα του.","ru":"Аполлон представляет свою лиру.","en":"Apollo presents his lyre.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Apollo presents his lyre. No text."},"διηγούμαι":{"image":"assets/verbs/diigoumai-olympus-v1.png","sentence":"Ο Ποσειδώνας διηγείται μια ιστορία.","ru":"Посейдон рассказывает историю.","en":"Poseidon tells a story.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Poseidon tells a story. No text."},"ταιριάζω":{"image":"assets/verbs/tairiazo-olympus-v1.png","sentence":"Τα δύο φλιτζάνια ταιριάζουν.","ru":"Две чашки подходят друг к другу.","en":"The two cups match.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: The two cups match. No text."},"κουράζω":{"image":"assets/verbs/kourazo-olympus-v1.png","sentence":"Ο Ερμής κουράζει τον Απόλλωνα.","ru":"Гермес утомляет Аполлона.","en":"Hermes tires Apollo out.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes tires Apollo out. No text."},"κανονίζω":{"image":"assets/verbs/kanonizo-olympus-v1.png","sentence":"Η Αφροδίτη κανονίζει μια συνάντηση με τον Ερμή.","ru":"Афродита договаривается о встрече с Гермесом.","en":"Aphrodite arranges to meet Hermes.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite arranges to meet Hermes. No text."},"αναφέρω":{"image":"assets/verbs/anafero-olympus-v1.png","sentence":"Η Αθηνά αναφέρει στον Δία ότι έπεσε ένα δέντρο.","ru":"Афина сообщает Зевсу, что дерево упало.","en":"Athena reports the fallen tree to Zeus.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Athena reports the fallen tree to Zeus. No text."},"σημαίνω":{"image":"assets/verbs/simaino-olympus-v1.png","sentence":"Το βέλος σημαίνει ότι η παραλία είναι προς τα δεξιά.","ru":"Стрелка означает, что пляж справа.","en":"The arrow means the beach is to the right.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: The arrow means the beach is to the right. No text."},"δηλώνω":{"image":"assets/verbs/dilono-olympus-v1.png","sentence":"Ο Δίας δηλώνει συμμετοχή στον αγώνα.","ru":"Зевс заявляет об участии в соревновании.","en":"Zeus signs up for the race.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Zeus signs up for the race. No text."},"επικυρώνω":{"image":"assets/verbs/epikyrono-olympus-v1.png","sentence":"Ο Ερμής επικυρώνει το εισιτήριό του.","ru":"Гермес компостирует свой билет.","en":"Hermes validates his ticket.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes validates his ticket. No text."},"ανανεώνω":{"image":"assets/verbs/ananeono-olympus-v1.png","sentence":"Η Αθηνά ανανεώνει την κάρτα της βιβλιοθήκης της.","ru":"Афина продлевает читательский билет.","en":"Athena renews her library card.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Athena renews her library card. No text."},"εξαργυρώνω":{"image":"assets/verbs/exargyrono-olympus-v1.png","sentence":"Η Δήμητρα εξαργυρώνει ένα κουπόνι για ψωμί.","ru":"Деметра обменивает купон на хлеб.","en":"Demeter redeems a voucher for bread.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Demeter redeems a voucher for bread. No text."},"εξυπηρετώ":{"image":"assets/verbs/exypireto-olympus-v1.png","sentence":"Η Δήμητρα εξυπηρετεί μια πελάτισσα.","ru":"Деметра обслуживает покупательницу.","en":"Demeter serves a customer.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Demeter serves a customer. No text."},"οφείλω":{"image":"assets/verbs/ofeilo-olympus-v1.png","sentence":"Ο Ερμής οφείλει χρήματα στην Αφροδίτη.","ru":"Гермес должен Афродите деньги.","en":"Hermes owes Aphrodite money.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes owes Aphrodite money. No text."},"ζω":{"image":"assets/verbs/zo-olympus-v1.png","sentence":"Η Δήμητρα ζει σε ένα μικρό σπίτι.","ru":"Деметра живёт в маленьком доме.","en":"Demeter lives in a small house.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Demeter lives in a small house. No text."},"γεννιέμαι":{"image":"assets/verbs/genniemai-olympus-v1.png","sentence":"Ένα μωρό γεννιέται.","ru":"Рождается ребёнок.","en":"A baby is born.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: A baby is born. No text."},"χωρίζω":{"image":"assets/verbs/chorizo-olympus-v1.png","sentence":"Οι δρόμοι του Ερμή και της Αφροδίτης χωρίζουν.","ru":"Пути Гермеса и Афродиты расходятся.","en":"Hermes and Aphrodite part ways.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Hermes and Aphrodite part ways. No text."},"πεθαίνω":{"image":"assets/verbs/pethaino-olympus-v1.png","sentence":"Το λουλούδι πεθαίνει.","ru":"Цветок погибает.","en":"The flower is dying.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: The flower is dying. No text."},"χτυπάω / χτυπώ":{"image":"assets/verbs/chtypao-olympus-v1.png","sentence":"Ο Δίας χτυπάει την πόρτα.","ru":"Зевс стучит в дверь.","en":"Zeus knocks on the door.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Zeus knocks on the door. No text."},"νιώθω":{"image":"assets/verbs/niotho-olympus-v1.png","sentence":"Η Αφροδίτη νιώθει χαρούμενη.","ru":"Афродита чувствует себя счастливой.","en":"Aphrodite feels happy.","mode":"built-in image_gen","prompt":"Greek verb card in the existing flat cartoon Olympian style: Aphrodite feels happy. No text."}};
 const isExamPage=()=>document.body?.dataset?.page==='exam';
 
 /* ── Language & Accent ─────────────────────────────── */
 const readStoredJSON = (key, fallback, valid) => { try { const value=JSON.parse(appStorage.getItem(key)); return valid(value)?value:fallback; } catch { return fallback; } };
 let lang = ['en','ru'].includes(appStorage.getItem('greekTrainerLang')) ? appStorage.getItem('greekTrainerLang') : 'en';
+if (!appStorage.getItem('greekTrainerLang') && (!new URLSearchParams(location.search).get('section') || new URLSearchParams(location.search).get('section')==='home') && (location.pathname==='/' || location.pathname.endsWith('/index.html'))) { lang='ru'; appStorage.setItem('greekTrainerLang','ru'); }
 let accentMode = false;
-let selectedLearningSet=['core','additional','b1','all'].includes(appStorage.getItem('greekLearningSet'))?appStorage.getItem('greekLearningSet'):'core';
-function learningVerbs(){
-  const lesson=window.TeacherLessons?.current();
-  return lesson?ALL_VERBS.filter(v=>lesson.ids.includes(v.id)):ALL_VERBS.filter(v=>selectedLearningSet==='all'||v.learningSet===selectedLearningSet);
-}
+let selectedLearningSet=A2_LEARNING_SETS.some(set=>set.id===appStorage.getItem('greekLearningSet'))?appStorage.getItem('greekLearningSet'):'core';
+if (new URLSearchParams(location.search).has('lesson')) selectedLearningSet='all';
+const HOME_LESSON_PRELIMINARY={"1":["ανοίγω","απαντάω / απαντώ","βάζω","γράφω","διαβάζω","διορθώνω","είμαι","ευχαριστώ","κάνω","λέω","μιλάω / μιλώ","συμπληρώνω","φτιάχνω"],"2":["έχω","ακούω","βάζω","γίνομαι","γράφω","διαβάζω","είμαι","ευχαριστώ","κάνω","λέω","μένω","μαθαίνω","ξέρω","πίνω","πηγαίνω","πονάω / πονώ","ρωτάω / ρωτώ","συμπληρώνω","συνεχίζω"],"3":["έχω","ακούω","απαντάω / απαντώ","βάζω","γράφω","διαλέγω","δουλεύω","είμαι","κάνω","λέω","μένω","μαγειρεύω","ρωτάω / ρωτώ","σπουδάζω","συμπληρώνω","ταξιδεύω"],"4":["έχω","αγαπάω / αγαπώ","ακούω","απαντάω / απαντώ","βάζω","βλέπω","γράφω","διαβάζω","διαλέγω","δουλεύω","είμαι","θέλω","κάνω","καταλαβαίνω","λέω","μένω","μιλάω / μιλώ","ξέρω","πηγαίνω","σπουδάζω","συμπληρώνω","συνεχίζω","φωνάζω","ψάχνω"],"5":["έχω","απαντάω / απαντώ","βάζω","διαλέγω","διορθώνω","δουλεύω","είμαι","κάνω","λέω","μένω","μαθαίνω","μιλάω / μιλώ","ξέρω","πηγαίνω","ρωτάω / ρωτώ","σερβίρω","σκέφτομαι","σπουδάζω","συμπληρώνω","συνεχίζω","ταξιδεύω","τρώω","φτιάχνω","ψάχνω"],"6":["έρχομαι","έχω","ακούω","απαντάω / απαντώ","αργώ","αφήνω","βάζω","γράφω","διαλέγω","δουλεύω","είμαι","ευχαριστώ","θέλω","κάνω","καταλαβαίνω","κατεβαίνω","κοστίζω","λέω","μένω","μιλάω / μιλώ","μπορώ","ξέρω","ξεκινάω / ξεκινώ","οδηγώ","παίζω","περιμένω","περνάω / περνώ","περπατάω / περπατώ","πηγαίνω","προτιμάω / προτιμώ","σταματάω / σταματώ","συμπληρώνω","φεύγω","φτάνω","φτιάχνω","ψάχνω"],"7":["έχω","ακούω","απαντάω / απαντώ","αρχίζω","βάζω","βγαίνω","βλέπω","γίνομαι","γράφω","γυρίζω","διαβάζω","διαλέγω","δουλεύω","είμαι","θέλω","κάνω","κανονίζω","καπνίζω","κλαίω","λέω","μένω","μαγειρεύω","μαθαίνω","μιλάω / μιλώ","ξυπνάω / ξυπνώ","πίνω","παίζω","περιμένω","περνάω / περνώ","πηγαίνω","πιστεύω","προτιμάω / προτιμώ","ρωτάω / ρωτώ","σβήνω","στέλνω","συμπληρώνω","τελειώνω","τηλεφωνώ","τρώω","φεύγω","χορεύω"],"8":["έχω","αγοράζω","απαντάω / απαντώ","βάζω","βγαίνω","γράφω","δίνω","διαλέγω","δουλεύω","είμαι","ευχαριστώ","θέλω","κάνω","καλώ","λέω","μιλάω / μιλώ","νομίζω","ξέρω","πίνω","παίζω","πηγαίνω","πληρώνω","ρωτάω / ρωτώ","συμπληρώνω","ταιριάζω","τελειώνω","τρώω","φτιάχνω","ψωνίζω"],"9":["έρχομαι","έχω","αγαπάω / αγαπώ","αγοράζω","ακούω","απαντάω / απαντώ","αρέσω","βάζω","βλέπω","βρίσκομαι","βρίσκω","γράφω","δίνω","διαβάζω","διαλέγω","δοκιμάζω","δουλεύω","είμαι","ευχαριστώ","ζητάω / ζητώ","ζω","θέλω","κάνω","καπνίζω","κοστίζω","κουράζομαι","λέω","μένω","μιλάω / μιλώ","νομίζω","ξέρω","οδηγώ","παίζω","παντρεύομαι","περιμένω","περπατάω / περπατώ","πηγαίνω","πληρώνω","προτιμάω / προτιμώ","ρωτάω / ρωτώ","σηκώνομαι","στέλνω","συμπληρώνω","ταξιδεύω","τηλεφωνώ","τρώω","φεύγω","φοράω / φορώ","χρειάζομαι","ψάχνω","ψωνίζω"],"10":["έρχομαι","έχω","αγοράζω","ακούω","απαντάω / απαντώ","αρέσω","αργώ","βάζω","βγαίνω","βλέπω","βρίσκομαι","γράφω","γυρίζω","δίνω","διαβάζω","διορθώνω","δουλεύω","είμαι","ζητάω / ζητώ","θέλω","κάνω","καταλαβαίνω","κοστίζω","λέω","μένω","μαθαίνω","μιλάω / μιλώ","μπαίνω","νομίζω","ξέρω","ξυπνάω / ξυπνώ","παίζω","περιγράφω","περιμένω","περνάω / περνώ","πηγαίνω","προτιμάω / προτιμώ","ρωτάω / ρωτώ","σηκώνομαι","στέλνω","συμπληρώνω","ταξιδεύω","τηλεφωνώ","τρώω","φέρνω","φεύγω","φοράω / φορώ","φτάνω","χάνω","χρειάζομαι","χρησιμοποιώ","ψάχνω"],"11":["έρχομαι","έχω","αλλάζω","ανοίγω","απαντάω / απαντώ","αρέσω","βάζω","βλέπω","βρίσκομαι","βρίσκω","γράφω","δίνω","διαβάζω","διαλέγω","δουλεύω","είμαι","ευχαριστώ","θέλω","θυμάμαι","κάθομαι","κάνω","καθαρίζω","κλείνω","κοιμάμαι","λέω","λυπάμαι","μένω","μιλάω / μιλώ","μπαίνω","νοικιάζω","νομίζω","ξέρω","ξεκινάω / ξεκινώ","περνάω / περνώ","περπατάω / περπατώ","πετάω / πετώ","πηγαίνω","προτιμάω / προτιμώ","σημειώνω","σπουδάζω","σταματάω / σταματώ","στρίβω","συζητάω / συζητώ","συμπληρώνω","ταιριάζω","τηλεφωνώ","φεύγω","φοβάμαι","φτάνω","φτιάχνω","χρειάζομαι","ψάχνω"],"12":["έρχομαι","έχω","αγοράζω","ακούω","αλλάζω","ανάβω","ανοίγω","απαντάω / απαντώ","αποφασίζω","αργώ","αρχίζω","αφήνω","βλέπω","γίνομαι","γελάω / γελώ","γνωρίζω","γράφω","γυρίζω","διαβάζω","διαλέγω","διορθώνω","διψώ","δοκιμάζω","δουλεύω","είμαι","ζητάω / ζητώ","ζω","θυμάμαι","κάνω","καθαρίζω","καλώ","καταλαβαίνω","κλείνω","κοστίζω","λέω","λείπω","μαγειρεύω","μιλάω / μιλώ","μπορώ","ξέρω","ξεχνάω / ξεχνώ","ξυπνάω / ξυπνώ","πέφτω","πίνω","παίζω","πεινάω / πεινώ","περιμένω","περνάω / περνώ","περπατάω / περπατώ","πηγαίνω","πιάνω","πληρώνω","πονάω / πονώ","προσέχω","ρωτάω / ρωτώ","σβήνω","σπουδάζω","σταματάω / σταματώ","συμπληρώνω","συναντάω / συναντώ","ταξιδεύω","τελειώνω","τηλεφωνώ","τραγουδάω / τραγουδώ","τρώω","φεύγω","φοράω / φορώ","φτάνω","φτιάχνω","χάνω","χαλάω / χαλώ","χορεύω","χρησιμοποιώ","ψάχνω"],"13":["έρχομαι","έχω","αγοράζω","ακούω","ανεβαίνω","ανοίγω","απαντάω / απαντώ","αποφασίζω","αρέσω","αρχίζω","βάζω","βγάζω","βγαίνω","βλέπω","βοηθάω / βοηθώ","βρίσκω","γίνομαι","γεννιέμαι","γνωρίζω","γράφω","γυρίζω","δίνω","διαβάζω","διαλέγω","διορθώνω","δουλεύω","είμαι","ευχαριστώ","ζητάω / ζητώ","ζω","θέλω","κάθομαι","κάνω","καθαρίζω","καλώ","κανονίζω","καταλαβαίνω","κατεβαίνω","κόβω","λέω","μένω","μαζεύω","μαθαίνω","μεγαλώνω","μιλάω / μιλώ","μπαίνω","μπορώ","νιώθω","νοικιάζω","ξέρω","ξεκινάω / ξεκινώ","ξεχνάω / ξεχνώ","ξυπνάω / ξυπνώ","πέφτω","πίνω","παντρεύομαι","πεθαίνω","πεινάω / πεινώ","περιμένω","περνάω / περνώ","περπατάω / περπατώ","πηγαίνω","πλένω","πληρώνω","ρωτάω / ρωτώ","σημαίνω","σπουδάζω","στέλνω","συμπληρώνω","συνεχίζω","ταξιδεύω","τελειώνω","τηλεφωνώ","τρέχω","τραγουδάω / τραγουδώ","τρώω","φέρνω","φεύγω","φροντίζω","φτάνω","φτιάχνω"],"14":["έρχομαι","έχω","αγοράζω","ακούω","αλλάζω","ανεβαίνω","ανοίγω","απαντάω / απαντώ","αρέσω","αργώ","αρχίζω","βάζω","βγάζω","βγαίνω","βλέπω","βοηθάω / βοηθώ","βρίσκομαι","βρίσκω","γίνομαι","γελάω / γελώ","γνωρίζω","γράφω","γυρίζω","δίνω","δείχνω","διαβάζω","διαλέγω","διψώ","δουλεύω","είμαι","ελπίζω","εξηγώ","ετοιμάζω","ευχαριστώ","ζω","θέλω","θυμάμαι","κάθομαι","κάνω","καλώ","καταλαβαίνω","κατεβαίνω","κερδίζω","κλείνω","λέω","μένω","μαγειρεύω","μαθαίνω","μιλάω / μιλώ","μπαίνω","μπορώ","νοικιάζω","νομίζω","ξέρω","ξαπλώνω","ξεκινάω / ξεκινώ","ξεναγώ","ξεχνάω / ξεχνώ","ξυπνάω / ξυπνώ","οδηγώ","οργανώνω","πέφτω","πίνω","παίζω","παραγγέλνω","παρακολουθώ","περιμένω","περνάω / περνώ","περπατάω / περπατώ","πηγαίνω","πονάω / πονώ","προσέχω","προτιμάω / προτιμώ","ρωτάω / ρωτώ","σβήνω","σκέφτομαι","στέλνω","σταματάω / σταματώ","συμπληρώνω","συναντάω / συναντώ","συνεχίζω","τελειώνω","τηλεφωνώ","τραγουδάω / τραγουδώ","τρώω","φέρνω","φεύγω","φοράω / φορώ","φτάνω","φτιάχνω","χαιρετάω / χαιρετώ","χαλάω / χαλώ","χρειάζομαι","χρησιμοποιώ","ψάχνω"],"15":["έρχομαι","έχω","αγοράζω","ακούω","αλλάζω","ανεβαίνω","ανοίγω","απαντάω / απαντώ","αρέσω","αργώ","αρχίζω","βάζω","βγάζω","βγαίνω","βλέπω","βοηθάω / βοηθώ","βρίσκω","γίνομαι","γελάω / γελώ","γεννιέμαι","γνωρίζω","γράφω","γυρίζω","δίνω","δείχνω","διαβάζω","διαλέγω","διψώ","δοκιμάζω","δουλεύω","είμαι","εξηγώ","ετοιμάζω","ευχαριστώ","ζητάω / ζητώ","θέλω","κάθομαι","κάνω","καλώ","κανονίζω","καταθέτω","καταλαβαίνω","κατεβαίνω","κερνάω / κερνώ","κλέβω","κλείνω","κοιτάζω","λέω","μένω","μαγειρεύω","μαθαίνω","μεγαλώνω","μιλάω / μιλώ","μπαίνω","μπορώ","νιώθω","νομίζω","ξέρω","ξεχνάω / ξεχνώ","ξυπνάω / ξυπνώ","πέφτω","πίνω","παίζω","παραγγέλνω","παρκάρω","πατάω / πατώ","πεινάω / πεινώ","περιμένω","περνάω / περνώ","περπατάω / περπατώ","πηγαίνω","πιάνω","πλένω","πληρώνω","πονάω / πονώ","προσκαλώ","ρωτάω / ρωτώ","σημειώνω","σπουδάζω","στέλνω","σταματάω / σταματώ","στρίβω","συμπληρώνω","ταιριάζω","ταξιδεύω","τελειώνω","τηλεφωνώ","τρέχω","τραγουδάω / τραγουδώ","τρώω","φέρνω","φεύγω","φοράω / φορώ","φτάνω","χάνω","χαιρετάω / χαιρετώ","χαλάω / χαλώ","χρησιμοποιώ","ψάχνω"],"16":["έρχομαι","έχω","αγαπάω / αγαπώ","αγοράζω","ακούω","αλλάζω","ανανεώνω","ανεβαίνω","ανοίγω","απαντάω / απαντώ","αποφασίζω","αρέσω","αρχίζω","αφήνω","βάζω","βγάζω","βγαίνω","βλέπω","βοηθάω / βοηθώ","βρίσκω","γίνομαι","γράφω","γυρίζω","δίνω","διαβάζω","διαλέγω","διασκεδάζω","διψώ","δουλεύω","είμαι","ενδιαφέρομαι","εξυπηρετώ","ετοιμάζω","ζητάω / ζητώ","ζω","θέλω","κάθομαι","κάνω","καλώ","κανονίζω","καπνίζω","καταλαβαίνω","κατεβαίνω","κλέβω","κλείνω","κοιτάζω","κοστίζω","λέω","λείπω","μένω","μαγειρεύω","μαθαίνω","μιλάω / μιλώ","μπορώ","νομίζω","ξέρω","ξεκινάω / ξεκινώ","ξεχνάω / ξεχνώ","ξυπνάω / ξυπνώ","οργανώνω","πέφτω","πίνω","παίζω","παρακολουθώ","παρουσιάζω","περιμένω","περνάω / περνώ","πηγαίνω","πιάνω","πλένω","πληρώνω","πονάω / πονώ","πρέπει","προσέχω","προσπαθώ","προτείνω","προτιμάω / προτιμώ","ρωτάω / ρωτώ","σβήνω","σκέφτομαι","στέλνω","σταματάω / σταματώ","συζητάω / συζητώ","συμπληρώνω","συμφωνώ","συναντάω / συναντώ","συνεχίζω","ταξιδεύω","τελειώνω","τηλεφωνώ","τραγουδάω / τραγουδώ","τρώω","φέρνω","φεύγω","φτιάχνω","χάνω","χαλάω / χαλώ","χορεύω","χρειάζομαι","ψάχνω","ψωνίζω"],"17":["έρχομαι","έχω","ακούω","αλλάζω","ανεβαίνω","ανοίγω","απαντάω / απαντώ","αποφασίζω","αρέσω","αργώ","αφήνω","βάζω","βγάζω","βγαίνω","βλέπω","βοηθάω / βοηθώ","βρίσκομαι","βρίσκω","γίνομαι","γνωρίζω","γράφω","γυρίζω","δίνω","δείχνω","δηλώνω","διαβάζω","διαλέγω","δουλεύω","είμαι","ενδιαφέρομαι","εξηγώ","ετοιμάζω","ευχαριστώ","ζητάω / ζητώ","θέλω","κάθομαι","κάνω","καλώ","καταλαβαίνω","κατεβαίνω","κερδίζω","κοιτάζω","κρατάω / κρατώ","λέω","μένω","μαθαίνω","μιλάω / μιλώ","μπαίνω","μπορώ","ξέρω","ξεκινάω / ξεκινώ","ξεχνάω / ξεχνώ","οργανώνω","πίνω","παίζω","περιμένω","περνάω / περνώ","πηγαίνω","πλένω","πληρώνω","πρέπει","προσέχω","προσπαθώ","ρωτάω / ρωτώ","στέλνω","συμπληρώνω","συμφωνώ","τελειώνω","τηλεφωνώ","τρώω","υπογράφω","φέρνω","φεύγω","φοράω / φορώ","φτάνω","φτιάχνω","φυσάω / φυσώ","χάνω","χιονίζει","χρειάζομαι","χρησιμοποιώ","ψάχνω"],"18":["έρχομαι","έχω","αγοράζω","ακούω","ανεβαίνω","ανοίγω","απαντάω / απαντώ","αποφασίζω","αργώ","αρρωσταίνω","αρχίζω","βάζω","βήχω","βγάζω","βγαίνω","βλέπω","βρίσκω","γίνομαι","γνωρίζω","γράφω","γυρίζω","δίνω","δείχνω","διαβάζω","διαλέγω","διορθώνω","δοκιμάζω","είμαι","ευχαριστώ","ζητάω / ζητώ","θέλω","κάνω","καπνίζω","καταλαβαίνω","κατεβαίνω","κλαίω","κλείνω","κοιμάμαι","κρυώνω","κόβω","λέω","μένω","μιλάω / μιλώ","μπαίνω","μπορώ","νιώθω","νομίζω","ξέρω","ξυπνάω / ξυπνώ","οδηγώ","οφείλω","πέφτω","πίνω","περιμένω","περνάω / περνώ","περπατάω / περπατώ","πηγαίνω","πονάω / πονώ","πρέπει","προσπαθώ","προτιμάω / προτιμώ","ρωτάω / ρωτώ","σημειώνω","σπουδάζω","συμπληρώνω","συμφωνώ","τηλεφωνώ","τρέχω","φεύγω","φοβάμαι","φοράω / φορώ","φτάνω","φτερνίζομαι","χάνω","χρειάζομαι","χρησιμοποιώ"],"19":["έρχομαι","έχω","αγοράζω","ακούω","ακυρώνω","αλλάζω","ανανεώνω","αναφέρω","ανοίγω","απαντάω / απαντώ","αποφασίζω","βάζω","βγάζω","βλέπω","βοηθάω / βοηθώ","βρίσκομαι","βρίσκω","γίνομαι","γνωρίζω","γράφω","δίνω","δηλώνω","διαβάζω","δουλεύω","είμαι","ενημερώνω","εξαργυρώνω","εξυπηρετώ","επικυρώνω","ευχαριστώ","ζητάω / ζητώ","θέλω","θυμάμαι","κάθομαι","κάνω","καταθέτω","καταλαβαίνω","κλέβω","κοιτάζω","κόβω","λέω","λείπω","μαθαίνω","μιλάω / μιλώ","μπαίνω","μπορώ","νομίζω","ξέρω","ξυπνάω / ξυπνώ","παίζω","περιμένω","περνάω / περνώ","πηγαίνω","πιστεύω","πληρώνω","πρέπει","προσέχω","προσπαθώ","προτιμάω / προτιμώ","ρωτάω / ρωτώ","σημαίνω","σημειώνω","στέλνω","συμπληρώνω","τελειώνω","τηλεφωνώ","τρέχω","φέρνω","φεύγω","φοβάμαι","χάνω","χρειάζομαι","χρησιμοποιώ","ψωνίζω"],"20":["έρχομαι","έχω","ακούω","αλλάζω","ανεβαίνω","ανοίγω","απαντάω / απαντώ","αρέσω","αργώ","αφήνω","βάζω","βάφω","βγάζω","βγαίνω","βλέπω","βοηθάω / βοηθώ","βρέχει","βρίσκω","γίνομαι","γράφω","γυμνάζομαι","γυρίζω","δίνω","διαβάζω","διώχνω","δουλεύω","είμαι","εξηγώ","ζητάω / ζητώ","θέλω","κάθομαι","κάνω","καλώ","καταλαβαίνω","κατεβαίνω","κλείνω","κοιτάζω","κρύβω","λέω","μένω","μαγειρεύω","μαζεύω","μαθαίνω","μιλάω / μιλώ","μπαίνω","μπορώ","νομίζω","ξέρω","ξαπλώνω","ξεκινάω / ξεκινώ","ξεχνάω / ξεχνώ","πέφτω","πίνω","παρκάρω","πεινάω / πεινώ","περιμένω","περνάω / περνώ","πηγαίνω","πιστεύω","πλένω","ποτίζω","πρέπει","προσέχω","προτιμάω / προτιμώ","ρωτάω / ρωτώ","σημειώνω","στέλνω","συμπληρώνω","συναντάω / συναντώ","ταξιδεύω","τελειώνω","τηλεφωνώ","τρέχω","τραγουδάω / τραγουδώ","τρώω","φέρνω","φεύγω","φτιάχνω","χρειάζομαι","ψάχνω"]};
+function learningVerbs(){const query=new URLSearchParams(location.search),lesson=query.get('lesson');const names=['verbs','flashcards','practice'].includes(query.get('section'))?HOME_LESSON_PRELIMINARY[lesson]:null;return ALL_VERBS.filter(v=>(selectedLearningSet==='all'||v.learningSet===selectedLearningSet)&&(!names||names.includes(v.greek)));}
 function practicePersonLabel(v,p){return v.impersonal?(lang==='ru'?'Безличная форма':'Impersonal form'):PERSONS[p];}
 function renderLearningSetControl(){
   const select=document.getElementById('learningSet');if(!select)return;
-  fillSelect(select,[...A2_LEARNING_SETS.map(set=>[set.id,`${set[lang]} (${set.verbIds.length})`]),['b1',`${lang==='ru'?'Глаголы B1':'B1 verbs'} (${B1_VERB_LIST.length})`],['all',`${lang==='ru'?'Все глаголы':'All verbs'} (${ALL_VERBS.length+B1_VERB_LIST.length})`]],selectedLearningSet);
+  fillSelect(select,[...A2_LEARNING_SETS.map(set=>[set.id,`${set[lang]} (${set.verbIds.length})`]),['all',`${lang==='ru'?'Все глаголы':'All verbs'} (${ALL_VERBS.length})`]],selectedLearningSet);
   document.getElementById('learningSetLabel').textContent=lang==='ru'?'Учебный набор':'Learning set';
   document.getElementById('learningSetHint').textContent=lang==='ru'?'Основные — учить в первую очередь. Дополнительные — расширять словарный запас.':'Learn the core verbs first. Use the additional set to expand your vocabulary.';
 }
 function setLearningSet(id){
-  if(id==='b1'&&window.StudyLevel?.select){
-    window.StudyLevel.select('b1');
-    const control=document.getElementById('b1LearningSet');if(control){control.value='b1';renderB1VerbList();}
-    return;
-  }
-  selectedLearningSet=['core','additional','b1','all'].includes(id)?id:'all';
+  selectedLearningSet=A2_LEARNING_SETS.some(set=>set.id===id)?id:'all';
   appStorage.setItem('greekLearningSet',selectedLearningSet);
   practicePool=learningVerbs().filter(v=>v.conj_pres);
   for(const name of ['verbGroup','verbTranslation','flashTopic','flashGroup','practiceTopic']){const el=document.getElementById(name);if(el)el.value='all';}
@@ -32,7 +28,6 @@ function setLearningSet(id){
   if(active)switchExercise(active.id.replace('subtab-',''));
 }
 let practicePool = learningVerbs().filter(v=>v.conj_pres);
-let cardPracticeContext=null;
 let selectedPracticeTense = 'mixed';
 const SESSION_SIZE = 10;
 let difficultMode = false;
@@ -92,7 +87,7 @@ function setLang(l) {
   document.documentElement.lang = l;
   document.title = t('document_title');
   document.querySelectorAll('[data-i18n]').forEach(el => {
-    el.textContent = t(el.dataset.i18n).replace('{count}',ALL_VERBS.length+B1_VERB_LIST.length);
+    el.textContent = t(el.dataset.i18n).replace('{count}',ALL_VERBS.length);
   });
   document.querySelectorAll('[data-i18n-ph]').forEach(el => {
     el.placeholder = t(el.dataset.i18nPh);
@@ -100,7 +95,6 @@ function setLang(l) {
   updateAccessibleNames();
   showStorageNotice();
   renderAuth();
-  if(document.getElementById('olympusDialog')?.open)showOlympus(true);
   document.getElementById('langBtn').textContent = t('lang_toggle');
   const tourButton=document.getElementById('profileTourBtn');
   if(tourButton)tourButton.textContent=lang==='ru'?'🪽 Как работает сайт':'🪽 How the site works';
@@ -108,7 +102,6 @@ function setLang(l) {
   if(document.getElementById('onboardingDialog')?.open)renderOnboarding();
   if(isExamPage()){window.updateThemeControl?.();renderExam();return;}
   setupControls();
-  if(typeof renderB1VerbList==='function')renderB1VerbList();
   updateAccentHelp();
   document.querySelectorAll('.results-wrap').forEach(result => {
     const exercise = result.closest('.exercise');
@@ -128,7 +121,7 @@ function setLang(l) {
 let onboardingStep=0;
 const ONBOARDING_STEPS={
   ru:[
-    {icon:'👋',title:'Добро пожаловать!',text:'Я Гермес, твой проводник. Сначала познакомимся, а затем я покажу основные разделы прямо на сайте.',tip:'Καλώς ήρθες! Είμαι ο Ερμής, ο οδηγός σου.'}
+    {icon:'👋',title:'Добро пожаловать!',text:'Я Гермес, твой проводник. Сначала познакомимся, а затем я покажу основные разделы сайта.',tip:'Καλώς ήρθες! Είμαι ο Ερμής, ο οδηγός σου.'}
   ],
   en:[
     {icon:'👋',title:'Welcome!',text:'I am Hermes, your guide. First we will meet, and then I will point out the main sections directly on the site.',tip:'Καλώς ήρθες! Είμαι ο Ερμής, ο οδηγός σου.'}
@@ -294,14 +287,19 @@ function renderContextTour(){
 }
 function finishContextTour(){
   clearContextTour();appStorage.setItem(onboardingStorageKey(),'done');switchSection('flashcards');
-
+  window.Subscriptions?.invite?.();
 }
-function showGuestRegistrationPrompt(){}
+function showGuestRegistrationPrompt(){
+  if(currentUser)return;
+  stopDialogue();
+  document.getElementById('onboardingContent').innerHTML=`<div class="onboarding-layout guest-register-layout"><div class="onboarding-hermes"><img src="assets/olympus/mascots/hermes.png" alt="${lang==='ru'?'Гермес':'Hermes'}"></div><div class="onboarding-copy"><button class="dialog-close" onclick="onboardingDialog.close()">×</button><div class="onboarding-icon">🎉</div><h2 id="onboardingTitle">${lang==='ru'?'Первая сессия завершена!':'Your first session is complete!'}</h2><div class="onboarding-key">${lang==='ru'?'Создай аккаунт, чтобы сохранить результат, получать награды и открывать персонажей Олимпа.':'Create an account to keep your result, earn rewards, and unlock the Olympians.'}</div><button class="fill-submit onboarding-register-primary" onclick="openOnboardingAccount('register')">${lang==='ru'?'Создать аккаунт':'Create an account'}</button><button class="onboarding-login-link" onclick="openOnboardingAccount('login')">${lang==='ru'?'Войти':'Log in'}</button><button class="onboarding-guest-link" onclick="onboardingDialog.close()">${lang==='ru'?'Продолжить без аккаунта':'Continue without an account'}</button></div></div>`;
+  const dialog=document.getElementById('onboardingDialog');if(!dialog.open)dialog.showModal();
+}
 function finishOnboarding(goToCards=false){
   stopDialogue();
   appStorage.setItem(onboardingStorageKey(),'done');
   document.getElementById('onboardingDialog')?.close();
-
+  window.Subscriptions?.invite?.();
   if(goToCards){
     leaveAccountRoute();
     switchSection('flashcards');
@@ -320,6 +318,32 @@ function speakGreek(text, event) {
   const voice = speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith('el'));
   if (voice) utterance.voice = voice;
   speechSynthesis.speak(utterance);
+}
+
+function speakVerbRow(verb, event) {
+  event?.stopPropagation();
+  if (!('speechSynthesis' in window)) return;
+  stopDialogue();
+  const generation=dialogueGeneration;
+  const parts=[verb.greek, verb.aoristSupported ? verb.past : null, verb.future]
+    .filter(text=>text && text !== '—')
+    .map(text=>({text, language:'el-GR'}));
+  const translation=verbTrans(verb);
+  if (translation) parts.push({text:translation, language:lang==='ru'?'ru-RU':'en-US'});
+  let index=0;
+  function next(){
+    if(generation!==dialogueGeneration || index>=parts.length)return;
+    const part=parts[index++];
+    const utterance=new SpeechSynthesisUtterance(part.text);
+    utterance.lang=part.language;
+    utterance.rate=part.language==='el-GR' ? .82 : .9;
+    const voice=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith(part.language.slice(0,2).toLowerCase()));
+    if(voice)utterance.voice=voice;
+    utterance.onend=()=>{if(generation===dialogueGeneration)setTimeout(next,250)};
+    utterance.onerror=()=>{if(generation===dialogueGeneration)setTimeout(next,250)};
+    speechSynthesis.speak(utterance);
+  }
+  next();
 }
 
 function stopDialogue() {
@@ -353,8 +377,10 @@ function playSituationDialogue(item,event){
 
 function saveProgress() { LearningStore.save(progress, difficultIds).catch(() => learningNotice('storage')); }
 function localDayKey(date=new Date()) { return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`; }
+function olympusBonusPoints(){return (progress.onboardingBonus===true?1:0)+['reading','listening'].filter(k=>progress.assessmentBonuses?.[k]===true).length}
+function olympusPoints(){return progress.correct+olympusBonusPoints()}
 function recordAnswer(v, tense, ok) {
-  playAnswerSound(ok,true);
+  const previousCorrect=olympusPoints();
   progress[ok?'correct':'wrong']++;
   const key=tense||'mixed'; progress.byTense[key] ||= {correct:0,wrong:0}; progress.byTense[key][ok?'correct':'wrong']++;
   if (v) progress.mistakes[v.id] = Math.max(0,(progress.mistakes[v.id]||0)+(ok?-1:1));
@@ -365,6 +391,11 @@ function recordAnswer(v, tense, ok) {
   if(progress.sessionProgress>=10){ progress.sessions++; progress.sessionProgress=0; }
   unlockedCharacters();
   saveProgress();
+  if(ok)checkOlympusMilestones(previousCorrect,olympusPoints());
+  if(!currentUser&&appStorage.getItem('greekGuestOnboarding')==='yes'&&previousCorrect<10&&progress.correct>=10&&appStorage.getItem('greekGuestRegistrationPrompt')!=='shown'){
+    appStorage.setItem('greekGuestRegistrationPrompt','shown');
+    setTimeout(showGuestRegistrationPrompt,450);
+  }
 
 }
 function recordSession() { progress.sessions++; saveProgress(); }
@@ -411,7 +442,7 @@ function showReward(item){
   const isNike=item.id==='nike';
   const title=isNike?(lang==='ru'?'Победа с Никой!':'Victory with Nike!'):(lang==='ru'?`${item.name.ru} присоединяется к Олимпу!`:`${item.name.en} joins your Olympus!`);
   const giftLabel=item.giftName[lang];
-  document.getElementById('rewardContent').innerHTML=`<div class="reward-layout"><div class="reward-visual"><img src="assets/olympus/mascots/${item.id}.png" alt="${item.name[lang]}"></div><div class="reward-copy"><button class="dialog-close" onclick="rewardDialog.close()">×</button><h2>${title}</h2><div class="reward-gift">${item.gift}</div><strong>${giftLabel}</strong><p class="reward-greek">${item.phrase}</p><p class="reward-translation">${item.text[lang]}</p>${item.id==='hermes'?`<div class="hermes-promo">🎉 ${lang==='ru'?'Твой промокод на скидку €15':'Your €15 discount code'}: <strong>HERMES</strong></div>`:''}<div class="reward-actions"><button class="fill-submit" onclick="playReward(${item.id==='nike'?'nikeReward()':`OLYMPIANS.find(x=>x.id==='${item.id}')`})">🔊 ${lang==='ru'?'Послушать снова':'Listen again'}</button><button class="tool-btn" onclick="rewardDialog.close();showOlympus()">🏛️ ${lang==='ru'?'Мой Олимп':'My Olympus'}</button></div></div></div>`;
+  document.getElementById('rewardContent').innerHTML=`<div class="reward-layout"><div class="reward-visual"><img src="assets/olympus/mascots/${item.id}.png" alt="${item.name[lang]}"></div><div class="reward-copy"><button class="dialog-close" onclick="rewardDialog.close()">×</button><h2>${title}</h2><div class="reward-gift">${item.gift}</div><strong>${giftLabel}</strong><p class="reward-greek">${item.phrase}</p><p class="reward-translation">${item.text[lang]}</p>${item.id==='hermes'?`<div class="hermes-promo">🎉 ${lang==='ru'?'Промокод HERMES: условия скидки появятся после подключения оплаты':'HERMES discount terms will follow'}</div>`:''}<div class="reward-actions"><button class="fill-submit" onclick="playReward(${item.id==='nike'?'nikeReward()':`OLYMPIANS.find(x=>x.id==='${item.id}')`})">🔊 ${lang==='ru'?'Послушать снова':'Listen again'}</button><button class="tool-btn" onclick="rewardDialog.close();showOlympus()">🏛️ ${lang==='ru'?'Мой Олимп':'My Olympus'}</button></div></div></div>`;
   const dialog=document.getElementById('rewardDialog');
   if(!dialog.open)dialog.showModal();
   setTimeout(()=>playReward(item),250);
@@ -423,27 +454,26 @@ function checkOlympusMilestones(before,after){
   if(Math.floor(after/20)>Math.floor(before/20))showReward(nikeReward());
 }
 
-const EXAM_OLYMPIANS=[
-  {id:'oracle',ru:'Оракул',en:'Oracle',minimum:60,strict:false},
-  {id:'guardian',ru:'Страж Олимпа',en:'Guardian of Olympus',minimum:80,strict:false}
-];
-function examOlympusResult(){
-  const result=progress.exam?.mockBestResult;
-  if(!Number.isSafeInteger(result?.correct)||!Number.isSafeInteger(result?.total)||result.total<=0||result.correct<0||result.correct>result.total)return null;
-  return {correct:result.correct,total:result.total,percent:result.correct/result.total*100};
+const EXAM_TITLES=[{id:'oracle',ru:'Оракул',en:'Oracle',skills:1},{id:'guardian',ru:'Страж Олимпа',en:'Guardian of Olympus',skills:2}];
+function examOlympusResult(){const result=progress.exam?.mockBestResult;return Number.isSafeInteger(result?.correct)&&Number.isSafeInteger(result?.total)&&result.total>0?result:null;}
+function examTitleCount(){const r=examOlympusResult();return r&&r.correct/r.total>=.6?1:0;}
+function examOlympianOpen(item){return examTitleCount()>=item.skills;}
+function recordExamOlympusResult(correct,total){if(!Number.isSafeInteger(correct)||!Number.isSafeInteger(total)||total<=0||correct<0||correct>total)return;progress.exam ||= {};const best=examOlympusResult();if(!best||correct/total>best.correct/best.total)progress.exam.mockBestResult={correct,total};saveProgress();}
+function examOlympusCards(){const ru=lang==='ru';return EXAM_TITLES.map(item=>`<article class="olympian-card exam-olympian ${examOlympianOpen(item)?'open':'locked'}"><img src="assets/olympus/characters/${item.id}.png" alt="${item[lang]}"><h3>${item[lang]}</h3><p>${ru?`От 60% хотя бы по ${item.skills===1?'одному навыку':'двум навыкам'} в репетиции`:`At least 60% in ${item.skills} exam skill(s)`}</p><small>${examOlympianOpen(item)?(ru?'Титул получен':'Title unlocked'):(ru?'Титул ещё не открыт':'Title locked')}</small></article>`).join('');}
+function getArchetypeShared(){return {points:olympusPoints(),hero:currentProfileAvatar()};}
+function completeHeroOnboarding(){
+ if(progress.onboardingBonus!==true){const before=olympusPoints();progress.onboardingBonus=true;saveProgress();document.getElementById('archetypeDialog')?.close();const after=olympusPoints();if(before<10&&after>=10){checkOlympusMilestones(before,after);return}showOlympus();return}
+ document.getElementById('archetypeDialog')?.close();showOlympus();
 }
-function examOlympianOpen(item){const result=examOlympusResult();return !!result&&(item.strict?result.percent>item.minimum:result.percent>=item.minimum);}
-function recordExamOlympusResult(correct,total){
-  if(!Number.isSafeInteger(correct)||!Number.isSafeInteger(total)||total<=0||correct<0||correct>total)return;
-  progress.exam ||= {};
-  const best=examOlympusResult();
-  if(!best||correct/total>best.correct/best.total)progress.exam.mockBestResult={correct,total};
-  saveProgress();
+function olympusGoPractice(){document.getElementById('olympusDialog')?.close();switchSection('practice');if(!isExamPage())refreshActiveExercise(lang==='ru'?'en':'ru')}
+
+function recordArchetypeAnswer(key,ok){
+ if(typeof key!=='string'||key.length>100||typeof ok!=='boolean')return;
+ progress.archetypeAttempts ||= {};
+ if(Object.hasOwn(progress.archetypeAttempts,key))return;
+ progress.archetypeAttempts[key]=ok;recordAnswer(null,'archetype',ok);
 }
-function examOlympusCards(){
-  const ru=lang==='ru',best=examOlympusResult();
-  return EXAM_OLYMPIANS.map(item=>`<article class="olympian-card exam-olympian ${examOlympianOpen(item)?'open':'locked'}"><span class="olympian-status">${ru?'Репетиция экзамена':'Exam rehearsal'}</span><img src="assets/olympus/characters/${item.id}.png" alt="${item[lang]}" loading="lazy"><h3>${item[lang]}</h3><p>${ru?`Чтение в завершённой репетиции: ${item.strict?'выше':'от'} ${item.minimum}%`:`Reading in a completed rehearsal: ${item.strict?'over':'at least'} ${item.minimum}%`}</p><small>${examOlympianOpen(item)?(ru?'Награда открыта':'Reward unlocked'):(best?(ru?`Лучший результат: ${Math.round(best.percent)}%`:`Best result: ${Math.round(best.percent)}%`):(ru?'Пройди репетицию экзамена':'Complete an exam rehearsal'))}</small></article>`).join('');
-}
+function openArchetypeQuest(mode='hero'){const dialog=document.getElementById('archetypeDialog');document.getElementById('archetypeFrame').src='archetypes.html'+(mode==='check'?'?check=1':'');if(!dialog.open)dialog.showModal();}
 let olympusTab='gods';
 function setOlympusTab(tab){
   olympusTab=tab==='characters'?'characters':'gods';
@@ -453,23 +483,24 @@ function setOlympusTab(tab){
   panel?.focus?.({preventScroll:true});
 }
 function showOlympus(refresh=false){
-  const ru=lang==='ru',unlocked=OLYMPIANS.filter(item=>progress.correct>=item.milestone).length;
-  const totalPoints=progress.correct,laurels=Math.floor(totalPoints/10);
+  const ru=lang==='ru',unlocked=OLYMPIANS.filter(item=>olympusPoints()>=item.milestone).length;
+  const totalPoints=olympusPoints(),laurels=Math.floor(totalPoints/10);
   const {streak}=progressCalendarStats();
-  const next=OLYMPIANS.find(item=>item.milestone>progress.correct);
+  const next=OLYMPIANS.find(item=>item.milestone>olympusPoints());
   const cases={hermes:'Гермеса',athena:'Афины',apollo:'Аполлона',demeter:'Деметры',artemis:'Артемиды',aphrodite:'Афродиты',poseidon:'Посейдона',hephaestus:'Гефеста',ares:'Ареса',hera:'Геры',dionysus:'Диониса',zeus:'Зевса'};
   const nextLabel=next?(ru?`До открытия ${cases[next.id]}`:`Unlock ${next.name.en}`):(ru?'Олимп покорён!':'Olympus is yours!');
-  const nextCopy=next?(ru?`Ещё ${next.milestone-progress.correct} правильных ответов — и ${next.name.ru} присоединится к тебе.`:`${next.milestone-progress.correct} more correct answers and ${next.name.en} joins you.`):(ru?'Все боги уже на твоём Олимпе. Продолжай учиться!':'All Olympians have joined you. Keep learning!');
+  const nextCopy=next?(ru?`Ещё ${next.milestone-olympusPoints()} баллов — и ${next.name.ru} присоединится к тебе.`:`${next.milestone-olympusPoints()} more points and ${next.name.en} joins you.`):(ru?'Все боги уже на твоём Олимпе. Продолжай учиться!':'All Olympians have joined you. Keep learning!');
   const cards=OLYMPIANS.map(item=>{
-    const open=progress.correct>=item.milestone;
-    return `<article class="olympian-card ${open?'open':'locked'}" ${open?`role="button" tabindex="0" onclick="olympusDialog.close();showReward(OLYMPIANS.find(x=>x.id==='${item.id}'))" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}"`:''}><span class="olympian-status">${open?(ru?'Открыт':'Unlocked'):(ru?`${item.milestone} ответов`:`${item.milestone} answers`)}</span><img src="assets/olympus/mascots/${item.id}.png" alt="${item.name[lang]}" loading="lazy"><h3>${item.name[lang]}</h3><p>${open?item.giftName[lang]:(ru?'Продолжай свой путь':'Keep learning to unlock')}</p></article>`;
+    const open=olympusPoints()>=item.milestone;
+    return `<article class="olympian-card ${open?'open':'locked'}" ${open?`role="button" tabindex="0" onclick="olympusDialog.close();showReward(OLYMPIANS.find(x=>x.id==='${item.id}'))" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}"`:''}><span class="olympian-status">${open?(ru?'Открыт':'Unlocked'):(ru?`${item.milestone} баллов`:`${item.milestone} points`)}</span><img src="assets/olympus/mascots/${item.id}.png" alt="${item.name[lang]}" loading="lazy"><h3>${item.name[lang]}</h3><p>${open?item.giftName[lang]:(ru?'Продолжай свой путь':'Keep learning to unlock')}</p></article>`;
   }).join('');
   document.getElementById('olympusContent').innerHTML=`
+    ${!currentUser && window.ACCOUNTS_ENABLED !== false && new URLSearchParams(location.search).get('view')==='olympus' ? `<div class="onboarding-key" style="margin-bottom:12px">${ru?'Сейчас показан прогресс этого браузера. Чтобы увидеть прогресс аккаунта с другого устройства, войди в аккаунт.':'This is the progress in this browser. Log in to see your account progress from another device.'} <button type="button" class="tool-btn" onclick="document.getElementById('olympusDialog').close();navigateAccount('login')">${ru?'Войти':'Log in'}</button></div>` : ''}
     <header class="olympus-header"><div><p class="olympus-eyebrow">GREEK MASTER</p><h2>${ru?'Мой Олимп':'My Olympus'}</h2><p class="olympus-intro">${ru?'Твой путь, твои герои, твои победы.':'Your journey. Your heroes. Your victories.'}</p></div><button class="dialog-close" type="button" onclick="olympusDialog.close()" aria-label="${t('close')}">×</button></header>
-    <section class="olympus-overview" aria-label="${ru?'Твой прогресс':'Your progress'}"><button type="button" class="olympus-player" onclick="setOlympusTab('characters')" aria-label="${ru?'Сменить персонажа':'Change character'}"><span class="olympus-avatar">${characterIcon()}</span><span class="olympus-player-label"><small>${ru?'ТВОЙ ГЕРОЙ':'YOUR HERO'}</small><strong>${profileAvatarName(currentProfileAvatar())}</strong><span>${ru?'Сменить персонажа →':'Change character →'}</span></span></button><div class="olympus-stats"><div><span>${ru?'Всего баллов':'Total Points'}</span><b>${totalPoints}</b><small>${ru?'1 верный ответ = 1 балл':'1 correct answer = 1 point'}</small></div><div><span>🌿 ${ru?'Лавровые листья':'Laurel Leaves'}</span><b>${laurels}</b><small>${ru?'1 лист за каждые 10 баллов':'1 leaf for every 10 points'}</small></div><div><span>🔥 ${ru?'Дней подряд':'Day Streak'}</span><b>${streak}</b><small>${ru?'Шаг за шагом к цели':'A little progress every day'}</small></div></div></section>
-    <section class="olympus-next"><div class="olympus-next-copy"><span class="olympus-eyebrow">${ru?'СЛЕДУЮЩАЯ ЦЕЛЬ':'YOUR NEXT MILESTONE'}</span><h3>${nextLabel}</h3><p>${nextCopy}</p><div class="olympus-progress-label"><label for="godProgress">${ru?'Правильные ответы':'Correct answers'}</label><strong>${progress.correct} / ${next?next.milestone:1200}</strong></div><progress id="godProgress" value="${next?progress.correct:1200}" max="${next?next.milestone:1200}"></progress>${next?.id==='hermes'?`<small class="olympus-reward-hint">${ru?'Подарок Гермеса: промокод HERMES на €15':'Hermes’ gift: €15 off with HERMES'}</small>`:''}</div><img class="olympus-next-god" src="assets/olympus/mascots/${next?.id||'zeus'}.png" alt="${next?.name[lang]||'Zeus'}"></section>
-    <div class="olympus-collection-head"><div class="olympus-tabs" role="tablist" aria-label="${ru?'Коллекция':'Collection'}"><button id="godsTab" role="tab" aria-selected="${olympusTab==='gods'}" aria-controls="godsPanel" onclick="setOlympusTab('gods')">${ru?'Мой Олимп':'My Olympus'} <span>${unlocked+EXAM_OLYMPIANS.filter(examOlympianOpen).length}/${OLYMPIANS.length+EXAM_OLYMPIANS.length}</span></button><button id="charactersTab" role="tab" aria-selected="${olympusTab==='characters'}" aria-controls="charactersPanel" onclick="setOlympusTab('characters')">${ru?'Персонажи':'Characters'} <span>${unlockedCharacters().length}/${CHARACTERS.length}</span></button></div><details class="olympus-sound"><summary>${ru?'Звук':'Audio'}</summary><button class="tool-btn" onclick="setRewardOption('sound')">${ru?'Звуки':'Sounds'}: ${rewardSoundOn?'On':'Off'}</button><button class="tool-btn" onclick="setRewardOption('voice')">${ru?'Голоса':'Voices'}: ${rewardVoiceOn?'On':'Off'}</button></details></div>
-    <section id="godsPanel" tabindex="-1" role="tabpanel" aria-labelledby="godsTab" ${olympusTab==='gods'?'':'hidden'}><p class="olympus-section-note">${ru?'Боги открываются за баллы. Оракул и Страж Олимпа — за результаты репетиции экзамена.':'Gods unlock with points. Oracle and Guardian of Olympus reward your exam rehearsal results.'}</p><div class="olympus-grid">${cards}${examOlympusCards()}</div></section>
+    <section class="olympus-overview" aria-label="${ru?'Твой прогресс':'Your progress'}"><button type="button" class="olympus-player" onclick="setOlympusTab('characters')" aria-label="${ru?'Сменить персонажа':'Change character'}"><span class="olympus-avatar">${characterIcon()}</span><span class="olympus-player-label"><small>${ru?'ТВОЙ ГЕРОЙ':'YOUR HERO'}</small><strong>${profileAvatarName(currentProfileAvatar())}</strong><span>${ru?'Сменить персонажа →':'Change character →'}</span></span></button><div class="olympus-stats"><div><span>${ru?'Всего баллов':'Total Points'}</span><b>${totalPoints}</b><small>${ru?(olympusBonusPoints()?`${progress.correct} за ответы · бонусы: ${olympusBonusPoints()}`:'1 верный ответ = 1 балл'):(olympusBonusPoints()?`${progress.correct} answers + ${olympusBonusPoints()} bonus`:'1 correct answer = 1 point')}</small></div><div><span>🌿 ${ru?'Лавровые листья':'Laurel Leaves'}</span><b>${laurels}</b><small>${ru?'1 лист за каждые 10 баллов':'1 leaf for every 10 points'}</small></div><div><span>🔥 ${ru?'Дней подряд':'Day Streak'}</span><b>${streak}</b><small>${ru?'Шаг за шагом к цели':'A little progress every day'}</small></div></div></section>
+    <section class="olympus-next"><div class="olympus-next-copy"><span class="olympus-eyebrow">${ru?'СЛЕДУЮЩАЯ ЦЕЛЬ':'YOUR NEXT MILESTONE'}</span><h3>${nextLabel}</h3><p>${nextCopy}</p><div class="olympus-progress-label"><label for="godProgress">${ru?'Баллы':'Points'}</label><strong>${olympusPoints()} / ${next?next.milestone:1200}</strong></div><progress id="godProgress" value="${next?olympusPoints():1200}" max="${next?next.milestone:1200}"></progress><button type="button" class="fill-submit olympus-practice-btn" onclick="olympusGoPractice()">${ru?'Вперёд к заданиям →':'Go to practice →'}</button>${next?.id==='hermes'?`<small class="olympus-reward-hint">${ru?'Подарок Гермеса: HERMES (условия скидки появятся после подключения оплаты)':'Hermes’ gift: HERMES (discount terms will follow)'}</small>`:''}</div><img class="olympus-next-god" src="assets/olympus/mascots/${next?.id||'zeus'}.png" alt="${next?.name[lang]||'Zeus'}"></section>
+    <div class="olympus-collection-head"><div class="olympus-tabs" role="tablist" aria-label="${ru?'Коллекция':'Collection'}"><button id="godsTab" role="tab" aria-selected="${olympusTab==='gods'}" aria-controls="godsPanel" onclick="setOlympusTab('gods')">${ru?'Мой Олимп':'My Olympus'} <span>${unlocked}/${OLYMPIANS.length}</span></button><button id="charactersTab" role="tab" aria-selected="${olympusTab==='characters'}" aria-controls="charactersPanel" onclick="setOlympusTab('characters')">${ru?'Персонажи':'Characters'} <span>${unlockedCharacters().length}/${CHARACTERS.length}</span></button></div><details class="olympus-sound"><summary>${ru?'Звук':'Audio'}</summary><button class="tool-btn" onclick="setRewardOption('sound')">${ru?'Звуки':'Sounds'}: ${rewardSoundOn?'On':'Off'}</button><button class="tool-btn" onclick="setRewardOption('voice')">${ru?'Голоса':'Voices'}: ${rewardVoiceOn?'On':'Off'}</button></details></div>
+    <section id="godsPanel" tabindex="-1" role="tabpanel" aria-labelledby="godsTab" ${olympusTab==='gods'?'':'hidden'}><p class="olympus-section-note">${ru?'Боги открываются за баллы. Титулы Оракул и Страж Олимпа отмечают результаты экзамена.':'Gods unlock with points. Oracle and Guardian of Olympus reward your exam rehearsal results.'}</p><div class="olympus-grid">${cards}</div><h3 class="title-section">${ru?'Твои титулы':'Your titles'}</h3><p class="olympus-section-note">${ru?'За результаты репетиции экзамена':'Earned through exam rehearsal'}</p><div class="olympus-grid">${examOlympusCards()}</div></section>
     <section id="charactersPanel" tabindex="-1" role="tabpanel" aria-labelledby="charactersTab" ${olympusTab==='characters'?'':'hidden'}><p class="olympus-section-note">${ru?'Выбери образ для своего путешествия. Все аватары доступны сразу и не влияют на баллы.':'Choose your look. All avatars are available from the start and do not affect points.'}</p>${characterPicker()}</section>`;
   const dialog=document.getElementById('olympusDialog');if(!dialog.open)dialog.showModal();
 }
@@ -531,31 +562,31 @@ function translateAnsweredExercise(id, previousLang) {
       if(option){button.textContent=verbTrans(option);button.dataset.key=verbTrans(option);}
     });
     renderQuizFeedback(v,practiceRailStates.qScore[qIdx]);
-    renderSessionScore('qScore',qDeck.length,qCorrect,Math.max(0,qIdx+(qAnswered?1:0)-qCorrect));
+    renderQuizProgress();
   }
   if(id==='tense'){
     const item=tItems[tIdx]; set('tPrompt',t('q_tense')); set('tSub',`(${verbTrans(item.v)})`);
     document.getElementById('tAudioBtn').setAttribute('aria-label',t('fc_audio'));
     document.querySelectorAll('#tOpts .opt-btn').forEach((button,i)=>{button.textContent=t(['pres_t','past_t','fut_t'][i]);});
     fb('tFeedback',t('correct'),`${t('wrong')} ${item.form}: ${t('pres_t')} ${item.v.greek} · ${t('past_t')} ${item.v.past} · ${t('fut_t')} ${item.v.future}`);
-    renderSessionScore('tScore',tItems.length,tCorrect,Math.max(0,tIdx+(tAnswered?1:0)-tCorrect));
+    renderPracticeProgress('tScore',tItems.length);
   }
   if(id==='conj'){
     const item=cjDeck[cjIdx];
   permanentPracticeHelp('ex-conj',item); set('cjPrompt',t('q_conj')); set('cjVerb',`${practicePersonLabel(item.v,item.p)} + ${item.v.greek} · ${t(item.tense+'_t')} (${verbTrans(item.v)})`);
-    fb('cjFeedback',t('correct'),`${t('wrong')} ${t('ans_correct')} ${item.correct}`); renderSessionScore('cjScore',cjDeck.length,cjCorrect,Math.max(0,cjIdx+(cjAnswered?1:0)-cjCorrect));
+    fb('cjFeedback',t('correct'),`${t('wrong')} ${t('ans_correct')} ${item.correct}`); renderPracticeProgress('cjScore',cjDeck.length);
   }
   if(id==='change'){
     const item=ctDeck[ctIdx];
   permanentPracticeHelp('ex-change',item); set('ctPrompt',t('q_change')); set('ctDir',lang==='en'?item.dir_en:item.dir_ru);
-    fb('ctFeedback',t('correct'),`${t('wrong')} ${t('ans_correct')} ${item.answer}`); renderSessionScore('ctScore',ctDeck.length,ctCorrect,Math.max(0,ctIdx+(ctAnswered?1:0)-ctCorrect));
+    fb('ctFeedback',t('correct'),`${t('wrong')} ${t('ans_correct')} ${item.answer}`); renderPracticeProgress('ctScore',ctDeck.length);
   }
   if(id==='fill'){
     const item=fDeck[fIdx], result=document.getElementById('fillFeedback').dataset.result;
     set('fillPrompt',t('q_fill')); set('fillHint',`${t('hint')} ${verbTrans(item.v)} · ${t(item.tense+'_t')}`); set('fillCheck',t(fStates[fIdx]?.attempted&&!fStates[fIdx]?.solved?'try_again':'check'));
     set('fillFeedback',result==='correct'?`${t('correct')} ${item.fullAnswer}`:result==='almost'?`${t('almost')} ${item.answer} → ${item.fullAnswer}`:`${t('wrong')} ${t('ans_correct')} ${item.answer} → ${item.fullAnswer}`);
     if(fStates[fIdx]?.attempted&&!fStates[fIdx]?.solved)addPracticeHelp(document.getElementById('fillFeedback'),item);
-    renderSessionScore('fillScore',fDeck.length,fStates.filter(x=>x?.solved).length,fStates.filter(x=>x?.result&&!x.solved).length);
+    renderFillProgress();
   }
   if(id==='situation') renderSituation();
 }
@@ -589,65 +620,7 @@ function checkStr(given, correct) {
 
 /* ── Navigation ─────────────────────────────────── */
 const sectionScrollPositions = new Map();
-let homeCurrentView='home';
-function renderHome() {
-  const ru=lang==='ru',labels={homeTitle:['Греческий для жизни и экзамена','Greek for life and exams'],homeDescription:['Учите слова и глаголы, тренируйтесь и готовьтесь к экзамену.','Learn words and verbs, practise and prepare for the exam.'],homeLevelLabel:['Ваш уровень','Your level'],homeVerbs:['Глаголы','Verbs'],homeVerbsDetail:['Карточки · учи · играй · переворачивай','Cards · learn · play · flip'],homeLessons:['Лексика по урокам учебника','Textbook vocabulary by lesson'],homeLessonsDetail:['Выбирай урок · тренируй лексику · быстрее запоминай','Choose a lesson · practise vocabulary · remember faster'],homePhrases:['Фразы для жизни','Everyday phrases'],homePhrasesDetail:['Кафе · врач · документы','Café · doctor · documents'],homePractice:['Практика','Practice'],homePracticeDetail:['Выбирай упражнение · тренируйся','Choose an exercise · practise'],homeTestDrive:['Тест-драйв экзамена','Exam test drive'],homeTestDriveDetail:['Быстро проверь свою готовность','Quickly check your readiness'],homeGrammar:['Грамматика','Grammar'],homeGrammarDetail:['Повторяй только то, что нужно тебе','Review just what you need']};
-  Object.entries(labels).forEach(([id,values])=>{const el=document.getElementById(id);if(el)el.textContent=values[ru?0:1];});
-  document.getElementById('homeLevelGroup')?.setAttribute('aria-label',ru?'Выберите уровень':'Choose your level');
-  const selected=window.StudyLevel?.current()||'a2';
-  if(selected==='b1'){
-    document.getElementById('homeDescription').textContent=ru?'Глаголы и карточки B1 доступны. Остальные разделы готовим.':'B1 verbs and cards are available. More sections are coming.';
-  }
-  document.querySelectorAll('[data-home-level]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.homeLevel===selected)));
-  if(homeCurrentView!=='home')renderHomeInner(homeCurrentView);
-}
-function renderHomeInner(view) {
-  const ru=lang==='ru',t2=(r,e)=>ru?r:e;
-  const info={verbs:[t2('Глаголы','Verbs'),t2('Выберите, как хотите заниматься.','Choose how you want to practise.')],lessons:[t2('Лексика по урокам','Vocabulary by lesson'),t2('Слова и фразы по урокам скоро появятся.','Words and phrases by lesson are coming soon.')],exam:[t2('Экзамен','Exam'),t2('Проверьте себя или выберите раздел подготовки.','Check your skills or choose a preparation section.')]};
-  if(!info[view])return;
-  document.getElementById('homeInnerBack').textContent=t2('← На главную','← Home');
-  document.getElementById('homeInnerTitle').textContent=info[view][0];document.getElementById('homeInnerDescription').textContent=info[view][1];
-  const options=document.getElementById('homeInnerOptions');options.replaceChildren();
-  const add=(icon,title,description,action,disabled=false)=>{const button=document.createElement('button');button.type='button';button.className='home-inner-option';button.disabled=disabled;const emoji=document.createElement('span');emoji.textContent=icon;emoji.setAttribute('aria-hidden','true');const text=document.createElement('span');const strong=document.createElement('strong');strong.textContent=title;const small=document.createElement('small');small.textContent=description;text.append(strong,small);button.append(emoji,text);if(!disabled){const arrow=document.createElement('span');arrow.textContent='→';arrow.setAttribute('aria-hidden','true');button.append(arrow);button.onclick=action;}options.append(button);};
-  if(view==='verbs'){
-    add('🔎',t2('Найти глагол','Find a verb'),t2('Перевод и формы','Meaning and forms'),()=>openHomeSection('verbs'));
-    add('🃏',t2('Учить карточки','Learn with cards'),t2('Запоминайте по одной','Learn one at a time'),()=>openHomeSection('flashcards'));
-    const b1=window.StudyLevel?.current()==='b1';
-    add('🎯',t2('Тренироваться','Practise'),b1?t2('B1 · скоро','B1 · coming soon'):t2('Выберите игру','Choose a game'),()=>openHomeSection('practice'));
-  }else if(view==='lessons'){
-    for(let number=1;number<=3;number++)add('📚',t2('Урок ','Lesson ')+number,t2('Скоро','Coming soon'),null,true);
-  }else {
-    const b1=window.StudyLevel?.current()==='b1';
-    add('🎯',t2('Быстрая проверка твоей готовности к экзамену','Quick check of your exam readiness'),b1?t2('B1 · скоро','B1 · coming soon'):t2('Чтение, аудирование, письмо и речь','Reading, listening, writing and speaking'),()=>{if(b1){const notice=document.getElementById('homeInnerNotice');notice.hidden=false;notice.textContent=t2('Проверка B1 пока готовится.','The B1 check is coming soon.');}else openQuickAssessment();});
-    add('🏛️',t2('Готовиться по разделам','Prepare by skill'),b1?t2('B1 · скоро','B1 · coming soon'):t2('Материалы и задания A2','A2 materials and exercises'),()=>openHomeSection('exam'));
-  }
-}
-function showHome(view='home') {
-  if(isExamPage()){navigateLearningPage('index.html?section=home');return;}
-  cancelAutoAdvance();stopDialogue();leaveAccountRoute();document.body.classList.remove('account-page');document.body.classList.add('landing-active');
-  document.getElementById('siteHome').hidden=false;
-  document.querySelectorAll('.section,.nav-link').forEach(el=>el.classList.remove('active'));
-  const url=new URL(location.href);url.searchParams.set('section','home');url.searchParams.delete('exercise');url.searchParams.delete('verb');if(['verbs','lessons','exam'].includes(view))url.searchParams.set('view',view);else url.searchParams.delete('view');history.replaceState(history.state,'',url);
-  homeCurrentView=['verbs','lessons','exam'].includes(view)?view:'home';document.getElementById('homeMainView').hidden=homeCurrentView!=='home';document.getElementById('homeInnerView').hidden=homeCurrentView==='home';document.getElementById('homeInnerNotice').hidden=true;
-  window.StudyLevel?.refresh();renderHome();window.scrollTo({top:0,behavior:'instant'});
-}
-function showHomeView(view) {if(!['verbs','lessons','exam'].includes(view))return;const url=new URL(location.href);url.searchParams.set('section','home');url.searchParams.set('view',view);history.pushState(history.state,'',url);showHome(view);}
-function chooseHomeLevel(level) { window.StudyLevel?.setHomeLevel(level);renderHome(); }
-function openHomeTestDrive() {
-  if(window.StudyLevel?.current()==='b1') {showHomeView('exam');const notice=document.getElementById('homeInnerNotice');notice.hidden=false;notice.textContent=lang==='ru'?'Проверка B1 пока готовится.':'The B1 check is coming soon.';return;}
-  openQuickAssessment();
-}
-function openHomeGrammar() {
-  if(window.StudyLevel?.current()==='b1'){openHomeSection('exam');return;}
-  navigateLearningPage('exam.html?module=grammar&level=a2');
-}
-function openHomeSection(id) {
-  document.body.classList.remove('landing-active');document.getElementById('siteHome').hidden=true;
-  const nav=document.getElementById('nav-'+id);if(nav)nav.click();
-}
 function switchSection(id, {restore=false} = {}) {
-  document.body.classList.remove('landing-active');const home=document.getElementById('siteHome');if(home)home.hidden=true;
-  if(id!=='practice') { window.TeacherLessons?.clearCardScope(); cardPracticeContext=null; updateCardPracticeBanner(); }
   if(isExamPage()&&id!=='exam'){navigateLearningPage('index.html?section='+encodeURIComponent(id));return;}
   const previous = document.querySelector('.section.active')?.id?.replace('sec-', '');
   if (previous) sectionScrollPositions.set(previous, window.scrollY);
@@ -674,86 +647,32 @@ function switchSection(id, {restore=false} = {}) {
   if (previous !== id) requestAnimationFrame(() => window.scrollTo({top: sectionScrollPositions.get(id) || 0, behavior:'instant'}));
 }
 
-async function openQuickAssessment() {
-  if(window.StudyLevel?.current()==='b1') {
-    const message=document.getElementById('practiceMessage');
-    message.textContent=lang==='ru'?'Быстрая проверка B1 пока готовится.':'The B1 skills check is coming soon.';
-    message.className='setup-message show';
-    return;
-  }
-  let target='assessment.html';
-  if(['localhost','127.0.0.1'].includes(location.hostname)) {
-    try { if(!(await fetch(target,{method:'HEAD'})).ok)target='https://greekmaster.com/assessment.html'; }
-    catch { target='https://greekmaster.com/assessment.html'; }
-  }
-  navigateLearningPage(target);
-}
-function updateCardPracticeBanner() {
-  const banner=document.getElementById('cardPracticeBanner');if(!banner)return;
-  banner.hidden=!cardPracticeContext;
-  document.getElementById('sec-practice').classList.toggle('card-practice-single',cardPracticeContext?.scope==='single');
-  if(!cardPracticeContext)return;
-  const ru=lang==='ru';
-  document.getElementById('cardPracticeBannerText').textContent=cardPracticeContext.scope==='single'?(ru?'Тренировка глагола: ':'Practising verb: ')+cardPracticeContext.pool[0].greek:(ru?'Тренировка набора карточек':'Practising this set of cards');
-  document.getElementById('cardPracticeReturn').textContent=ru?'← К карточке':'← Back to card';
-}
-function captureCardPractice(scope) {
-  if(!fcDeck[fcIdx])return false;
-  const pool=scope==='single'?[fcDeck[fcIdx]]:[...fcDeck];
-  if(scope==='deck'&&pool.length<2)return false;
-  cardPracticeContext={scope,pool,deck:[...fcDeck],index:fcIdx,revealed:fcRevealed,scroll:window.scrollY};
-  return true;
-}
-function startCardPractice(type) {
-  if(!captureCardPractice('single'))return;
-  switchSection('practice');updateCardPracticeBanner();openPracticeExercise(type);
-}
-function startCardDeckPractice() {
-  if(!captureCardPractice('deck'))return;
-  switchSection('practice');showPracticeDashboard();updateCardPracticeBanner();
-}
-function returnToPracticeCard() {
-  const context=cardPracticeContext;if(!context)return;
-  switchSection('flashcards');fcDeck=context.deck;fcIdx=context.index;renderFC();
-  if(context.revealed){fcRevealed=true;document.getElementById('fcCard').classList.add('revealed');}
-  requestAnimationFrame(()=>window.scrollTo({top:context.scroll,behavior:'instant'}));
-}
 function showPracticeDashboard() {
   cancelAutoAdvance();
   if(document.getElementById('ex-situation')?.classList.contains('active')) stopDialogue();
   document.getElementById('sec-practice').classList.remove('practice-exercise-open');
-  document.getElementById('practiceConjugationChoices').hidden=true;
   const url=new URL(location.href); url.searchParams.delete('exercise'); url.searchParams.delete('verb');
   history.replaceState(null,'',url);
   document.getElementById('practiceMessage').className='setup-message';
   window.scrollTo({top:0,behavior:'smooth'});
 }
-function showConjugationChoices() {
-  cancelAutoAdvance();
-  const section=document.getElementById('sec-practice');
-  section.classList.add('practice-exercise-open');
-  section.querySelectorAll('.exercise').forEach(exercise=>exercise.classList.remove('active'));
-  document.getElementById('practiceConjugationChoices').hidden=false;
-  window.scrollTo({top:0,behavior:'smooth'});
-}
 function openPracticeExercise(id) {
-  practicePool=(cardPracticeContext?.pool||learningVerbs()).filter(v=>v.conj_pres);
+  practicePool=learningVerbs().filter(v=>v.conj_pres);
   selectedPracticeTense='mixed';
   document.getElementById('practiceTopic').value='all';
   document.getElementById('practiceTense').value='mixed';
-  if(id!=='situation' && practicePool.length<(id==='match'?2:1)) {
+  if(id!=='situation' && practicePool.length<(id==='forms'?1:2)) {
     const message=document.getElementById('practiceMessage');
     message.textContent=t('empty_practice'); message.className='setup-message show'; return;
   }
   document.getElementById('sec-practice').classList.add('practice-exercise-open');
-  document.getElementById('practiceConjugationChoices').hidden=true;
   switchExercise(id);
   window.scrollTo({top:0,behavior:'smooth'});
 }
 function switchExercise(id) {
   cancelAutoAdvance();
   if(id!=='situation' && document.getElementById('ex-situation')?.classList.contains('active')) stopDialogue();
-  if (id !== 'situation' && practicePool.length < (id === 'match' ? 2 : 1)) {
+  if (id !== 'situation' && practicePool.length < (id === 'forms' ? 1 : 2)) {
     document.getElementById('practiceMessage').textContent=t('empty_practice');
     document.getElementById('practiceMessage').className='setup-message show';
     return;
@@ -829,7 +748,7 @@ function renderTable() {
   document.querySelector('.verb-preview')?.remove();
   const translation=document.getElementById('verbTranslation')?.value||'all';
   const group=document.getElementById('verbGroup')?.value||'all';
-  const sorted = dictionaryVerbs().filter(v=>{
+  const sorted = learningVerbs().filter(v=>{
     const hay=`${v.greek} ${v.english} ${v.russian}`.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
     const groupOk=group==='all'||(group==='special-past'?!v.aoristSupported:group==='irregular'?v.irregular:v.group===group);
     return groupOk&&(translation==='all'||verbTrans(v)===translation)&&hay.includes(query);
@@ -852,31 +771,23 @@ function renderTable() {
     tr.onmouseleave=hideVerbPreview;
     tr.onfocus=()=>showVerbPreview(v,tr);
     tr.onblur=hideVerbPreview;
-    if(v.status==='dictionary-only'){tr.classList.remove('verb-row');tr.removeAttribute('tabindex');tr.onclick=null;tr.onkeydown=null;tr.onmouseenter=null;tr.onmouseleave=null;tr.onfocus=null;tr.onblur=null;}
     tbody.appendChild(tr);
   });
-  if (document.getElementById('verbCount')) document.getElementById('verbCount').textContent=`${sorted.length} / ${ALL_VERBS.length+B1_VERB_LIST.length}`;
+  if (document.getElementById('verbCount')) document.getElementById('verbCount').textContent=`${sorted.length} / ${ALL_VERBS.length}`;
 }
 
 function hideVerbPreview() {
-  document.querySelector('.verb-preview')?.remove();
+  document.querySelectorAll('.verb-preview-row').forEach(preview=>preview.remove());
 }
-
 function showVerbPreview(v,row) {
   hideVerbPreview();
   if(window.matchMedia('(hover: none)').matches)return;
-  const preview=document.createElement('div');
-  preview.className='verb-preview';
-  preview.setAttribute('role','tooltip');
+  const detail=document.createElement('tr');detail.className='verb-preview-row';
+  const cell=document.createElement('td');cell.colSpan=5;
+  const preview=document.createElement('div');preview.className='verb-preview';preview.setAttribute('role','tooltip');
   preview.innerHTML=`<strong>${v.greek} · ${verbTrans(v)}</strong><div class="verb-preview-grid"><b></b><b>${t('pres_t')}</b><b>${t(v.aoristSupported?'past_t':'past_imperfect')}</b><b>${t('fut_t')}</b>${PERSONS.map((person,i)=>v.impersonal&&i!==2?'':`<span>${practicePersonLabel(v,i)}</span><span>${v.conj_pres?.[i]||'—'}</span><span>${v.conj_past?.[i]||'—'}</span><span>${v.conj_fut?.[i]||'—'}</span>`).join('')}</div><small>${lang==='ru'?'Нажмите на глагол, чтобы открыть страницу с озвучкой':'Click the verb for its full page and audio'}</small>`;
-  document.body.appendChild(preview);
-  const rect=row.getBoundingClientRect();
-  const width=preview.offsetWidth,height=preview.offsetHeight;
-  preview.style.left=`${Math.max(8,Math.min(rect.left,window.innerWidth-width-8))}px`;
-  const top=rect.bottom+6;
-  preview.style.top=`${Math.max(8,Math.min(top+height<=window.innerHeight?top:rect.top-height-6,window.innerHeight-height-8))}px`;
+  cell.appendChild(preview);detail.appendChild(cell);row.after(detail);
 }
-window.addEventListener('scroll',hideVerbPreview,true);
 window.addEventListener('resize',hideVerbPreview);
 window.addEventListener('keydown',event=>{if(event.key==='Escape')hideVerbPreview()});
 
@@ -987,11 +898,10 @@ function openPracticeHelp(item,trigger){
 (() => {
   const nav = document.querySelector('body > nav');
   if (!nav) return;
-  const update = () => { const rect = nav.getBoundingClientRect(); document.documentElement.style.setProperty('--main-nav-height', `${Math.max(0, Math.min(rect.height, rect.bottom))}px`); };
+  const update = () => document.documentElement.style.setProperty('--main-nav-height', getComputedStyle(nav).position === 'sticky' ? `${nav.getBoundingClientRect().height}px` : '0px');
   update();
   if (window.ResizeObserver) new ResizeObserver(update).observe(nav);
   window.addEventListener('resize', update);
-  window.addEventListener('scroll', update, { passive: true });
   // Scores must be outside cards whose backdrop filter creates a fixed-position containing block.
   document.querySelectorAll('#sec-practice .exercise .ex-score').forEach(score => {
     const exercise = score.closest('.exercise');
@@ -999,43 +909,59 @@ function openPracticeHelp(item,trigger){
   });
 })();
 
-// Per-question outcomes are kept in order for the current practice session.
-const practiceRailStates={qScore:[],tScore:[],cjScore:[],ctScore:[],fillScore:[]};
-let answerSoundsEnabled=appStorage.getItem('greekAnswerSounds')!=='off';
-function toggleAnswerSounds(){answerSoundsEnabled=!answerSoundsEnabled;appStorage.setItem('greekAnswerSounds',answerSoundsEnabled?'on':'off');document.querySelectorAll('.answer-sound-toggle').forEach(button=>{button.setAttribute('aria-pressed',String(answerSoundsEnabled));button.textContent=answerSoundsEnabled?(lang==='ru'?'🔊 Звук: вкл.':'🔊 Sound: on'):(lang==='ru'?'🔇 Звук: выкл.':'🔇 Sound: off');});}
-function playAnswerSound(ok,soft=false){if(!answerSoundsEnabled)return;try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const ctx=new C(),gain=ctx.createGain(),now=ctx.currentTime;gain.connect(ctx.destination);gain.gain.setValueAtTime(soft&&!ok?.018:.035,now);gain.gain.exponentialRampToValueAtTime(.001,now+.24);(ok?[660,880]:soft?[440,392]:[350,260]).forEach((frequency,i)=>{const tone=ctx.createOscillator();tone.frequency.value=frequency;tone.connect(gain);tone.start(now+i*.1);tone.stop(now+i*.1+.12);if(i===1)tone.onended=()=>ctx.close();});}catch(_){}}
-function answerProgressHTML(states,current){return trainingProgressHTML(states.filter(value=>value===true||value===false).length,states.length);}
-const practiceReview={tScore:{queue:[],review:false,count:0},cjScore:{queue:[],review:false,count:0},ctScore:{queue:[],review:false,count:0}};
-function resetPracticeReview(id){practiceRailStates[id]=[];practiceReview[id]={queue:[],review:false,count:0};}
-function recordPracticeReview(id,index,ok){const r=practiceReview[id];if(!r.review&&!ok){r.queue.push(index);r.count++;}else if(r.review&&!ok)r.queue.push(index);practiceRailStates[id][index]=ok;}
-function nextPracticeItem(id,index,total){const r=practiceReview[id];if(!r.review&&index+1<total)return index+1;if(r.queue.length){r.review=true;return r.queue.shift();}return null;}
-function trainingProgressHTML(completed,total,review=false){
-  total=Math.max(0,Number(total)||0);completed=Math.max(0,Math.min(total,Number(completed)||0));
-  const ru=lang==='ru',label=(ru?'Выполнено ':'Completed ')+completed+(ru?' из ':' of ')+total;
-  return `<div class="training-progress"><div class="training-progress-heading"><span>${label}${review?(ru?' · повторение':' · review'):''}</span><button type="button" class="answer-sound-toggle" aria-pressed="${answerSoundsEnabled}" onclick="toggleAnswerSounds()">${answerSoundsEnabled?(ru?'🔊 Звук':'🔊 Sound'):(ru?'🔇 Звук':'🔇 Sound')}</button></div><progress max="${total||1}" value="${completed}" aria-label="${label}">${completed} / ${total}</progress></div>`;
-}
-function permanentPracticeHelp(containerId,item){
-  const container=document.getElementById(containerId);if(!container||!item?.v)return;
-  let button=container.querySelector('.permanent-practice-help');
-  if(!button){button=document.createElement('button');button.type='button';button.className='tool-btn permanent-practice-help';const word=container.querySelector('.ex-verb');if(word)word.after(button);else container.appendChild(button);}
-  button.textContent=lang==='ru'?'Справка по глаголу':'Verb reference';button.onclick=()=>openPracticeHelp(item,button);
-}
-
-function renderPracticeProgress(id,total){const el=document.getElementById(id);if(!el)return;const states=practiceRailStates[id]||[];el.innerHTML=trainingProgressHTML(states.filter(value=>value===true||value===false).length,total,practiceReview[id]?.review);}
-function practiceReviewFeedback(id,ok,answer){if(ok)return practiceReview[id].review?(lang==='ru'?'Отлично, теперь получилось!':'Great, you got it this time!'):t('correct');return (lang==='ru'?'Почти! Правильный ответ: ':'Almost! The correct answer: ')+answer+'. '+(lang==='ru'?'Попробуем ещё раз в конце тренировки.':'We will try again at the end.');}
-// The latest result for each task is shown once, including when an answer is corrected.
-function renderSessionScore(id,total,correct,wrong,flashcards=false){
-  const el=document.getElementById(id);if(!el)return;
-  if(id==='qScore'){renderQuizProgress();return;}
-  if(['tScore','cjScore','ctScore'].includes(id)){renderPracticeProgress(id,total);return;}
-  if(!flashcards&&practiceRailStates[id]){const cursors={qScore:()=>qIdx,tScore:()=>tIdx,cjScore:()=>cjIdx,ctScore:()=>ctIdx,fillScore:()=>fIdx};const states=Array.from({length:total},(_,i)=>practiceRailStates[id][i]??null);el.innerHTML=answerProgressHTML(states,cursors[id]());return;}
-  const ru=lang==='ru';
-  el.innerHTML=`<div class="session-score-labels"><span>${ru?'Всего':'Total'}: <strong>${total}</strong></span><span class="session-score-correct">✓ ${flashcards?(ru?'Знаю':'I know'):(ru?'Верно':'Correct')}: <strong>${correct}</strong></span><span class="session-score-wrong">✕ ${flashcards?(ru?'Ещё учу':'Still learning'):(ru?'Ошибки':'Wrong')}: <strong>${wrong}</strong></span></div><div class="session-score-rail" aria-hidden="true"><span class="session-score-bar-correct" style="width:${total?correct/total*100:0}%"></span><span class="session-score-bar-wrong" style="width:${total?wrong/total*100:0}%"></span></div>`;
-}
-
-/* ── Flashcards ──────────────────────────────────── */
+/* ── Illustrated flashcards ── */
+const FC_EXAMPLES={"αγοράζω":{"gr":"Αγοράζω μήλα.","ru":"Я покупаю яблоки.","en":"I buy apples.","scene":"Hermes buys apples at a fruit stand."},"αλλάζω":{"gr":"Αλλάζω μπλούζα.","ru":"Я меняю футболку.","en":"I change my shirt.","scene":"Hermes changes his shirt."},"ανεβαίνω":{"gr":"Ανεβαίνω τις σκάλες.","ru":"Я поднимаюсь по лестнице.","en":"I go up the stairs.","scene":"Hermes climbs up a flight of stairs."},"ανοίγω":{"gr":"Ανοίγω το παράθυρο.","ru":"Я открываю окно.","en":"I open the window.","scene":"Hermes opens a window."},"αργώ":{"gr":"Αργώ στο μάθημα.","ru":"Я опаздываю на занятие.","en":"I am late for class.","scene":"Hermes hurries into class late with a clock visible."},"βάζω":{"gr":"Βάζω το βιβλίο στο τραπέζι.","ru":"Я кладу книгу на стол.","en":"I put the book on the table.","scene":"Hermes places a book on a table."},"βγάζω":{"gr":"Βγάζω το βιβλίο από την τσάντα.","ru":"Я достаю книгу из сумки.","en":"I take the book out of the bag.","scene":"Hermes takes a book out of a bag."},"βγαίνω":{"gr":"Βγαίνω από το σπίτι.","ru":"Я выхожу из дома.","en":"I go out of the house.","scene":"Hermes walks out of the house through a doorway."},"βρίσκω":{"gr":"Βρίσκω τα κλειδιά μου.","ru":"Я нахожу свои ключи.","en":"I find my keys.","scene":"Hermes happily finds keys on a table."},"γίνομαι":{"gr":"Γίνομαι γιατρός.","ru":"Я становлюсь врачом.","en":"I become a doctor.","scene":"Hermes puts on a doctors white coat and stethoscope."},"γράφω":{"gr":"Γράφω ένα μήνυμα.","ru":"Я пишу сообщение.","en":"I write a message.","scene":"Hermes writes a message on a phone."},"διαβάζω":{"gr":"Διαβάζω ένα βιβλίο.","ru":"Я читаю книгу.","en":"I read a book.","scene":"Hermes reads an open book."},"δίνω":{"gr":"Δίνω ένα βιβλίο στη φίλη μου.","ru":"Я даю подруге книгу.","en":"I give my friend a book.","scene":"Hermes hands a book to a woman."},"διψώ":{"gr":"Διψώ και θέλω νερό.","ru":"Я хочу пить и хочу воды.","en":"I am thirsty and want water.","scene":"Thirsty Hermes reaches for a glass of water."},"δουλεύω":{"gr":"Δουλεύω στο γραφείο.","ru":"Я работаю в офисе.","en":"I work in an office.","scene":"Hermes works at an office desk with a computer."},"έρχομαι":{"gr":"Έρχομαι στο σπίτι σου.","ru":"Я прихожу к тебе домой.","en":"I come to your house.","scene":"Hermes arrives and greets a friend at her front door."},"ζητάω / ζητώ":{"gr":"Ζητάω ένα ποτήρι νερό.","ru":"Я прошу стакан воды.","en":"I ask for a glass of water.","scene":"Hermes asks a waiter for a glass of water."},"κάθομαι":{"gr":"Κάθομαι στην καρέκλα.","ru":"Я сижу на стуле.","en":"I sit on the chair.","scene":"Hermes sits on a chair."},"καταλαβαίνω":{"gr":"Καταλαβαίνω την ερώτηση.","ru":"Я понимаю вопрос.","en":"I understand the question.","scene":"Hermes understands a teacher pointing to a question mark."},"κατεβαίνω":{"gr":"Κατεβαίνω τις σκάλες.","ru":"Я спускаюсь по лестнице.","en":"I go down the stairs.","scene":"Hermes walks down a flight of stairs."},"κλέβω":{"gr":"Κλέβει ένα πορτοφόλι.","ru":"Он крадёт кошелёк.","en":"He steals a wallet.","scene":"A sneaky thief takes a wallet from a bag."},"κολυμπάω / κολυμπώ":{"gr":"Κολυμπώ στη θάλασσα.","ru":"Я плаваю в море.","en":"I swim in the sea.","scene":"Hermes swimming in the sea."},"λείπω":{"gr":"Σήμερα λείπω από τη δουλειά.","ru":"Сегодня я отсутствую на работе.","en":"I am absent from work today.","scene":"An empty office desk and a clock, with Hermes resting at home seen in a small thought bubble."},"μαθαίνω":{"gr":"Μαθαίνω ελληνικά.","ru":"Я учу греческий.","en":"I learn Greek.","scene":"Hermes studies Greek from an open book."},"μένω":{"gr":"Μένω σε ένα μικρό σπίτι.","ru":"Я живу в маленьком доме.","en":"I live in a small house.","scene":"Hermes stands in front of a small house."},"μιλάω / μιλώ":{"gr":"Μιλάω με τη φίλη μου.","ru":"Я разговариваю с подругой.","en":"I speak with my friend.","scene":"Hermes talks with a female friend."},"μπαίνω":{"gr":"Μπαίνω στο σπίτι.","ru":"Я вхожу в дом.","en":"I enter the house.","scene":"Hermes enters a house through an open door."},"ξεχνάω / ξεχνώ":{"gr":"Ξεχνάω τα κλειδιά μου.","ru":"Я забываю свои ключи.","en":"I forget my keys.","scene":"Hermes leaves his house while his keys remain on the table behind him."},"παίρνω":{"gr":"Παίρνω το λεωφορείο.","ru":"Я еду на автобусе.","en":"I take the bus.","scene":"Hermes boards a city bus."},"παίρνω μέρος":{"gr":"Παίρνω μέρος στον αγώνα.","ru":"Я участвую в соревновании.","en":"I take part in the race.","scene":"Hermes participates in a running race with several runners."},"παραγγέλνω":{"gr":"Παραγγέλνω έναν καφέ.","ru":"Я заказываю кофе.","en":"I order a coffee.","scene":"Hermes orders a coffee from a waiter."},"περιμένω":{"gr":"Περιμένω το λεωφορείο.","ru":"Я жду автобус.","en":"I wait for the bus.","scene":"Hermes waits at a bus stop while a bus approaches in the distance."},"περνάω / περνώ":{"gr":"Περνάω τον δρόμο.","ru":"Я перехожу дорогу.","en":"I cross the road.","scene":"Hermes crosses a street at a zebra crossing."},"πέφτω":{"gr":"Πέφτω από το ποδήλατο.","ru":"Я падаю с велосипеда.","en":"I fall off the bicycle.","scene":"Hermes gently falls off a bicycle, no injury."},"πίνω":{"gr":"Πίνω ένα ποτήρι νερό.","ru":"Я пью стакан воды.","en":"I drink a glass of water.","scene":"Hermes drinks water from a glass."},"πλένω":{"gr":"Πλένω τα χέρια μου.","ru":"Я мою руки.","en":"I wash my hands.","scene":"Hermes washes his hands at a sink."},"πληρώνω":{"gr":"Πληρώνω τον λογαριασμό.","ru":"Я оплачиваю счёт.","en":"I pay the bill.","scene":"Hermes pays a bill at a cafe counter."},"πονάω / πονώ":{"gr":"Πονάει το κεφάλι μου.","ru":"У меня болит голова.","en":"My head hurts.","scene":"Hermes gently holds his aching head."},"προσέχω":{"gr":"Προσέχω στον δρόμο.","ru":"Я внимателен на дороге.","en":"I am careful on the road.","scene":"Hermes looks both ways before crossing the street."},"σηκώνομαι":{"gr":"Σηκώνομαι από το κρεβάτι.","ru":"Я встаю с кровати.","en":"I get out of bed.","scene":"Hermes gets out of bed in the morning."},"σκέφτομαι":{"gr":"Σκέφτομαι τις διακοπές.","ru":"Я думаю об отпуске.","en":"I think about the holidays.","scene":"Hermes thinking about a beach holiday in a thought bubble."},"στέλνω":{"gr":"Στέλνω ένα μήνυμα.","ru":"Я отправляю сообщение.","en":"I send a message.","scene":"Hermes presses send on a message on his phone."},"συνεχίζω":{"gr":"Συνεχίζω να διαβάζω.","ru":"Я продолжаю читать.","en":"I continue reading.","scene":"Hermes continues reading a book with a bookmark."},"ταξιδεύω":{"gr":"Ταξιδεύω με αεροπλάνο.","ru":"Я путешествую на самолёте.","en":"I travel by plane.","scene":"Hermes travels on an airplane looking out the window."},"τηλεφωνώ":{"gr":"Τηλεφωνώ στη μητέρα μου.","ru":"Я звоню маме.","en":"I call my mother.","scene":"Hermes speaks to his mother on a phone."},"τρέχω":{"gr":"Τρέχω στο πάρκο.","ru":"Я бегаю в парке.","en":"I run in the park.","scene":"Hermes runs through a green park."},"φέρνω":{"gr":"Φέρνω ένα ποτήρι νερό.","ru":"Я приношу стакан воды.","en":"I bring a glass of water.","scene":"Hermes brings a glass of water to a friend."},"φεύγω":{"gr":"Φεύγω από το σπίτι.","ru":"Я ухожу из дома.","en":"I leave the house.","scene":"Hermes leaves his home carrying a bag."},"φοράω / φορώ":{"gr":"Φοράω ένα κόκκινο παλτό.","ru":"Я ношу красное пальто.","en":"I wear a red coat.","scene":"Hermes wears a red coat."},"φτάνω":{"gr":"Φτάνω στο ξενοδοχείο.","ru":"Я приезжаю в отель.","en":"I arrive at the hotel.","scene":"Hermes arrives at a hotel carrying a suitcase."},"φτιάχνω":{"gr":"Φτιάχνω έναν καφέ.","ru":"Я готовлю кофе.","en":"I make a coffee.","scene":"Hermes prepares a cup of coffee."},"χρειάζομαι":{"gr":"Χρειάζομαι βοήθεια.","ru":"Мне нужна помощь.","en":"I need help.","scene":"Hermes asks a friend for help carrying a heavy box."},"ψάχνω":{"gr":"Ψάχνω τα κλειδιά μου.","ru":"Я ищу свои ключи.","en":"I look for my keys.","scene":"Hermes searches a room for his keys."},"βλέπω":{"gr":"Βλέπω τη θάλασσα.","ru":"Я вижу море.","en":"I see the sea.","scene":"Hermes looks at the sea from the shore."},"είμαι":{"gr":"Είμαι μαθητής.","ru":"Я ученик.","en":"I am a student.","scene":"Hermes is a student sitting at a school desk."},"έχω":{"gr":"Έχω μια γάτα.","ru":"У меня есть кошка.","en":"I have a cat.","scene":"Hermes gently holds his pet cat."},"θέλω":{"gr":"Θέλω νερό.","ru":"Я хочу воды.","en":"I want water.","scene":"Hermes wants a glass of water on the table."},"κάνω":{"gr":"Κάνω γυμναστική.","ru":"Я занимаюсь спортом.","en":"I exercise.","scene":"Hermes exercises on a yoga mat."},"λέω":{"gr":"Τι λες;","ru":"Что ты говоришь?","en":"What do you say?","scene":"Hermes listens to a friend who is speaking."},"μπορώ":{"gr":"Μπορώ να βοηθήσω.","ru":"Я могу помочь.","en":"I can help.","scene":"Hermes helps a friend carry a box."},"πηγαίνω":{"gr":"Πηγαίνω στη δουλειά.","ru":"Я иду на работу.","en":"I go to work.","scene":"Hermes walks toward an office building."},"τρώω":{"gr":"Τρώω ψωμί.","ru":"Я ем хлеб.","en":"I eat bread.","scene":"Hermes eats bread."},"ξέρω":{"gr":"Ξέρω ελληνικά.","ru":"Я знаю греческий.","en":"I know Greek.","scene":"Hermes confidently reads a Greek book."}};
+const FC_IMAGE_INDEX={"αγοράζω":"00","αλλάζω":"01","ανεβαίνω":"02","ανοίγω":"03","αργώ":"04","βάζω":"05","βγάζω":"06","βγαίνω":"07","βρίσκω":"08","γίνομαι":"09","γράφω":"10","διαβάζω":"11","δίνω":"12","διψώ":"13","δουλεύω":"14","έρχομαι":"15","ζητάω / ζητώ":"16","κάθομαι":"17","καταλαβαίνω":"18","κατεβαίνω":"19","κλέβω":"20","κολυμπάω / κολυμπώ":"21","λείπω":"22","μαθαίνω":"23","μένω":"24","μιλάω / μιλώ":"25","μπαίνω":"26","ξεχνάω / ξεχνώ":"27","παίρνω":"28","παίρνω μέρος":"29","παραγγέλνω":"30","περιμένω":"31","περνάω / περνώ":"32","πέφτω":"33","πίνω":"34","πλένω":"35","πληρώνω":"36","πονάω / πονώ":"37","προσέχω":"38","σηκώνομαι":"39","σκέφτομαι":"40","στέλνω":"41","συνεχίζω":"42","ταξιδεύω":"43","τηλεφωνώ":"44","τρέχω":"45","φέρνω":"46","φεύγω":"47","φοράω / φορώ":"48","φτάνω":"49","φτιάχνω":"50","χρειάζομαι":"51","ψάχνω":"52","βλέπω":"53","είμαι":"54","έχω":"55","θέλω":"56","κάνω":"57","λέω":"58","μπορώ":"59","πηγαίνω":"60","τρώω":"61","ξέρω":"62"};
+FC_EXAMPLES['κλείνω']={gr:'Κλείνω την πόρτα.',ru:'Я закрываю дверь.',en:'I close the door.'};
+const dancePreview={id:'preview-dance',greek:'χορεύω',past:'χόρεψα',future:'θα χορέψω',aoristSupported:true,russian:'танцевать',english:'to dance',ex_gr:'Χορεύω.',ex_ru:'Я танцую.',ex_en:'I dance.',topics:[],group:'a'};
 let fcDeck = learningVerbs(), fcIdx = 0, fcRevealed = false;
-const fcSessionMarks = new Map();
+let fcPicturesEnabled=appStorage.getItem('flashcards-show-pictures')!=='off';
+const fcSessionMarks=new Map();let fcReviewing=false;
+function renderCombinedProgress(){
+ const el=document.getElementById('fcCombinedProgress');if(!el)return;const ru=lang==='ru',total=fcDeck.length,known=fcDeck.filter(v=>(progress.flashcards?.marks?.[v.id] || fcSessionMarks.get(v.id))==='known').length,learning=fcDeck.filter(v=>(progress.flashcards?.marks?.[v.id] || fcSessionMarks.get(v.id))==='learning').length;
+ const card=total?`${ru?'Карточка':'Card'} ${fcIdx+1} ${ru?'из':'of'} ${total}`:(ru?'Нет карточек':'No cards');
+ const label=ru?`Знаю: ${known} · Повторить: ${learning}`:`Know: ${known} · Review: ${learning}`;
+ const done=total>0&&known+learning===total&&!fcReviewing;
+ el.innerHTML=`<div class="fc-progress-head"><span>${card}</span><span>${label}</span></div><div class="fc-progress-track" role="img" aria-label="${label}"><span class="fc-progress-known" style="width:${total?known/total*100:0}%"></span><span class="fc-progress-learning" style="width:${total?learning/total*100:0}%"></span></div>${done?`<div class="fc-progress-complete">${ru?'Все карточки отмечены!':'All cards marked!'} ${learning?`<button type="button" class="fc-review-btn" onclick="reviewSessionCards()">${ru?'Повторить слова':'Review words'} · ${learning}</button>`:''}</div>`:''}`;
+}
+function reviewSessionCards(){const review=fcDeck.filter(v=>(progress.flashcards?.marks?.[v.id] || fcSessionMarks.get(v.id))==='learning');if(!review.length)return;fcDeck=review;fcIdx=0;fcReviewing=true;renderFC();}
+
+function toggleFCFilters(){const content=document.getElementById('fcFilterContent'),button=document.getElementById('fcFilterToggle'),open=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(open));content.classList.toggle('is-open',open)}
+function keepFCCardVisible(){
+ const card=document.getElementById('fcCard'),progress=document.getElementById('fcCombinedProgress'),bar=document.querySelector('#sec-flashcards .flash-tools'),nav=document.querySelector('body > nav'),controls=document.querySelector('#sec-flashcards .fc-navigation');
+ if(!card||!bar||!nav)return;
+ requestAnimationFrame(()=>{
+  const topInset=Math.max(0,Math.min(nav.getBoundingClientRect().bottom,nav.getBoundingClientRect().height))+bar.getBoundingClientRect().height+10;
+  const cardRect=card.getBoundingClientRect(),progressTop=progress?.getBoundingClientRect().top??cardRect.top,bottom=controls?.getBoundingClientRect().bottom||cardRect.bottom;
+  const mobileNav=document.querySelector('body > nav .nav-links');
+  const bottomInset=mobileNav&&getComputedStyle(mobileNav).position==='fixed'?mobileNav.getBoundingClientRect().height:0;
+  if(progressTop<topInset||bottom>window.innerHeight-bottomInset){
+   const target=window.scrollY+progressTop-topInset;
+   window.scrollTo({top:Math.max(0,target),behavior:'smooth'});
+  }
+ });
+}
+function setFCPictures(enabled){fcPicturesEnabled=enabled;appStorage.setItem('flashcards-show-pictures',enabled?'on':'off');updateFCControls()}
+let fcMeaningIndex=0;
+const fcMeanings=[{image:'close.png',gr:'Κλείνω την πόρτα.',ru:'Я закрываю дверь.',en:'I close the door.',altRu:'Гермес закрывает дверь',altEn:'Hermes closes a door'},{image:'book.png',gr:'Κλείνω ένα δωμάτιο.',ru:'Я бронирую номер.',en:'I book a room.',altRu:'Гермес бронирует номер',altEn:'Hermes books a room'}];
+function renderFCMeaning(){
+ const v=fcDeck[fcIdx];if(!v)return;
+ const demo=v.greek==='κλείνω',dance=v===dancePreview,box=document.getElementById('fcMeanings'),img=document.getElementById('fcPreviewImage'),backImg=document.getElementById('fcBackImage'),imageIndex=FC_IMAGE_INDEX[v.greek],illustration=VERB_ILLUSTRATIONS[v.greek],hasIllustration=demo||dance||!!illustration||imageIndex!==undefined;
+ box.hidden=!demo;img.hidden=!hasIllustration;backImg.hidden=demo||!hasIllustration;
+ const frontImages=document.getElementById('fcFrontImages'), second=document.getElementById('fcPreviewImageSecond');frontImages.hidden=!hasIllustration;second.hidden=!demo;frontImages.classList.toggle('has-two',demo);if(demo){second.src='/assets/flashcard-preview/book.png';second.alt=lang==='ru'?'Гермес бронирует номер':'Hermes books a room';}
+ if(imageIndex!==undefined&&!dance&&!demo){const src='/assets/flashcard-preview/generated-'+imageIndex+'.png';img.src=backImg.src=src;img.alt=backImg.alt=lang==='ru'?FC_EXAMPLES[v.greek].ru:FC_EXAMPLES[v.greek].en;img.onerror=()=>{img.hidden=true;frontImages.hidden=true;};backImg.onerror=()=>{backImg.hidden=true;};}else{img.onerror=null;backImg.onerror=null;}
+ if(dance){img.src=backImg.src='/assets/flashcard-preview/dance.png';img.alt=backImg.alt=lang==='ru'?'Афродита танцует':'Aphrodite is dancing';}
+ if(illustration&&!demo){img.src=backImg.src='/'+illustration.image;img.alt=backImg.alt=lang==='ru'?illustration.ru:illustration.en;img.onerror=()=>{img.hidden=true;frontImages.hidden=true};backImg.onerror=()=>{backImg.hidden=true};}
+ document.getElementById('fcTranslation').hidden=demo;
+ document.querySelector('.fc-example-block').hidden=demo;
+ if(demo){
+  const front=fcMeanings[0];img.src='/assets/flashcard-preview/'+front.image;img.alt=lang==='ru'?front.altRu:front.altEn;
+  box.innerHTML=fcMeanings.map((m,i)=>`<div class="fc-meaning-example"><strong>${(lang==='ru'?['Закрывать','Бронировать']:['Close','Book'])[i]}</strong><img src="/assets/flashcard-preview/${m.image}" alt="${lang==='ru'?m.altRu:m.altEn}"><div class="fc-meaning-greek">${m.gr} <button type="button" class="audio-btn" data-example="${i}" aria-label="${lang==='ru'?'Прослушать предложение':'Listen to the sentence'}">🔊</button></div><div class="fc-meaning-translation">${lang==='ru'?m.ru:m.en}</div></div>`).join('');
+  box.querySelectorAll('[data-example]').forEach(b=>b.addEventListener('click',e=>speakGreek(fcMeanings[Number(b.dataset.example)].gr,e)));
+ }
+ const audio=document.getElementById('fcExampleAudio');audio.setAttribute('aria-label',lang==='ru'?'Прослушать предложение':'Listen to the sentence');audio.onclick=e=>speakGreek(document.getElementById('fcExampleGreek').textContent,e);
+ document.getElementById('fcRevealAction').textContent=lang==='ru'?'Нажмите, чтобы открыть':'Click to reveal';
+}
 
 function renderFC() {
   const restoreKey='greekFlashcardView';
@@ -1043,17 +969,9 @@ function renderFC() {
   try{if(renderFC.restored)sessionStorage.setItem(restoreKey,JSON.stringify({set:selectedLearningSet,topic:document.getElementById('flashTopic').value,group:document.getElementById('flashGroup').value,difficult:difficultMode,verb:fcDeck[fcIdx]?.id}));}catch{}
   fcRevealed = false;
   updateFCControls();
-  const marked = fcDeck.map(card=>progress.flashcards?.marks?.[card.id] || fcSessionMarks.get(card.id));
-  renderSessionScore('fcSessionScore',fcDeck.length,marked.filter(mark=>mark==='known').length,marked.filter(mark=>mark==='learning').length, true);
+  renderCombinedProgress();
   const v = fcDeck[fcIdx];
-  const picture=document.getElementById('fcVerbIllustration');
-  const illustration=v&&typeof VERB_ILLUSTRATIONS!=='undefined'?VERB_ILLUSTRATIONS[v.greek]:null;
-  if(picture){picture.hidden=!illustration;if(illustration){picture.src=illustration.image;picture.alt=lang==='ru'?illustration.ru:illustration.en;}else{picture.removeAttribute('src');picture.alt='';}}
-  const cardControls=document.getElementById('cardPracticeControls');if(cardControls)cardControls.hidden=!v;
-  const cardIntro=document.getElementById('cardPracticeIntro');if(cardIntro)cardIntro.textContent=v?(lang==='ru'?'Выберите игру для глагола ':'Choose a game for ')+v.greek:'';
-  const cardSummary=document.getElementById('cardPracticeSummary');if(cardSummary)cardSummary.textContent=lang==='ru'?'🎯 Тренировать этот глагол':'🎯 Practise this verb';
-  const deckButton=document.getElementById('cardDeckPractice');if(deckButton){deckButton.textContent=lang==='ru'?'Тренировать набор карточек':'Practise this set';deckButton.disabled=fcDeck.length<2;deckButton.hidden=!v;}
-  if(!v){
+  if(!v){ document.getElementById('fcFrontImages').hidden=true;document.getElementById('fcMeanings').hidden=true;document.getElementById('fcPreviewImage').hidden=true;document.getElementById('fcBackImage').hidden=true;
     document.getElementById('fcCounter').textContent='0 / 0';
     document.getElementById('fcVerb').textContent=t('empty_practice');
     document.getElementById('fcCard').classList.remove('revealed');
@@ -1070,10 +988,14 @@ function renderFC() {
   document.getElementById('fcPastLbl').textContent  = t('fc_past') + ' ' + v.past;
   document.getElementById('fcPresLbl').textContent  = t('fc_pres') + ' ' + v.greek;
   document.getElementById('fcFutLbl').textContent   = t('fc_fut')  + ' ' + v.future;
-  document.getElementById('fcExampleGreek').textContent = verbExGreek(v);
-  document.getElementById('fcExample').textContent = verbExTranslation(v);
+  const illustration=VERB_ILLUSTRATIONS[v.greek], example=FC_EXAMPLES[v.greek];
+  document.getElementById('fcExampleGreek').textContent = illustration?.sentence || example?.gr || verbExGreek(v);
+  document.getElementById('fcExample').textContent = illustration?.[lang] || example?.[lang] || verbExTranslation(v);
+  renderFCMeaning();
 
-  document.getElementById('fcNextBtn').textContent  = t('fc_next');
+  document.getElementById('fcNextBtn').textContent = '→';
+  document.getElementById('fcPrevBtn').setAttribute('aria-label',lang==='ru'?'Предыдущая карточка':'Previous card');
+  document.getElementById('fcNextBtn').setAttribute('aria-label',lang==='ru'?'Следующая карточка':'Next card');
   document.getElementById('fcAudioBtn').textContent = t('fc_audio');
   document.getElementById('fcAudioBtn').onclick = event => speakGreek(v.greek,event);
   document.getElementById('markDifficultBtn').classList.toggle('selected',difficultIds.has(v.id));
@@ -1086,6 +1008,7 @@ function fcShow(granted=false) {
   if(!granted&&window.Subscriptions?.use){const card=fcDeck[fcIdx];return Subscriptions.use('cards',Subscriptions.task(card),()=>{if(fcDeck[fcIdx]===card)fcShow(true);});}
   fcRevealed = true;
   document.getElementById('fcCard').classList.add('revealed');
+  keepFCCardVisible();
 
   document.getElementById('fcNextBtn').style.display = 'inline-block';
 }
@@ -1093,8 +1016,7 @@ function fcShow(granted=false) {
 function fcHide() {
   fcRevealed = false;
   document.getElementById('fcCard').classList.remove('revealed');
-
-
+  keepFCCardVisible();
 }
 
 function fcFlip() {
@@ -1105,6 +1027,7 @@ function fcNext() {
   if (fcIdx < fcDeck.length-1) fcIdx++;
   else { fcDeck = [...fcDeck].sort(()=>Math.random()-0.5); fcIdx = 0; }
   renderFC();
+  keepFCCardVisible();
 }
 
 function fcShuffle() {
@@ -1113,6 +1036,7 @@ function fcShuffle() {
 }
 
 function applyFlashFilter() {
+  fcReviewing=false;
   const topic=document.getElementById('flashTopic').value;
   const group=document.getElementById('flashGroup').value;
   const matches=v=>(topic==='all'||(topic.startsWith('verb:')?v.id===topic.slice(5):v.topics.includes(topic)))&&(group==='all'||(group==='special-past'?!v.aoristSupported:group==='irregular'?v.irregular:v.group===group));
@@ -1122,12 +1046,21 @@ function applyFlashFilter() {
 function toggleDifficultMode(){setFCMode(!difficultMode)}
 function updateFCControls(){
   const ru=lang==='ru';
-  const labels={fcAllBtn:ru?'Все слова':'All words',difficultBtn:(ru?'Ещё учу':'Still learning')+' · '+difficultIds.size,fcKnownBtn:ru?'✓ Знаю':'✓ I know',markDifficultBtn:ru?'✕ Ещё учу':'✕ Still learning',fcPrevBtn:ru?'← Назад':'← Back'};
+  const filterTitle=document.getElementById('fcFilterTitle'), filterSummary=document.getElementById('fcFilterSummary'), topic=document.getElementById('flashTopic');
+  if(filterTitle)filterTitle.textContent=ru?'Фильтры':'Filters';
+  if(filterSummary)filterSummary.textContent=(topic?.selectedOptions?.[0]?.textContent||'')+' · '+(ru?(fcPicturesEnabled?'С картинками':'Без картинок'):(fcPicturesEnabled?'With pictures':'Without pictures'));
+  const section=document.getElementById('sec-flashcards');
+  if(section)section.classList.toggle('fc-images-off',!fcPicturesEnabled);
+  for(const [id,enabled,label] of [['fcPicturesOn',true,ru?'С картинками':'With pictures'],['fcPicturesOff',false,ru?'Без картинок':'Without pictures']]){
+    const button=document.getElementById(id);if(button){button.textContent=label;button.classList.toggle('active',fcPicturesEnabled===enabled);button.setAttribute('aria-pressed',String(fcPicturesEnabled===enabled))}
+  }
+
+  const labels={fcAllBtn:ru?'Все слова':'All words',difficultBtn:(ru?'Ещё учу':'Still learning')+' · '+difficultIds.size,fcKnownBtn:ru?'✓ Знаю':'✓ I know',markDifficultBtn:ru?'✕ Ещё учу':'✕ Still learning',fcPrevBtn:'←'};
   for(const [id,text] of Object.entries(labels)){const e=document.getElementById(id);if(e)e.textContent=text}
   for(const [id,selected] of [['fcAllBtn',!difficultMode],['difficultBtn',difficultMode]]){const e=document.getElementById(id);if(e){e.classList.toggle('active',selected);e.setAttribute('aria-pressed',String(selected))}}
 }
 function setFCMode(learning){difficultMode=learning;applyFlashFilter()}
-function fcPrevious(){if(!fcDeck.length)return;fcIdx=(fcIdx+fcDeck.length-1)%fcDeck.length;renderFC()}
+function fcPrevious(){if(!fcDeck.length)return;fcIdx=(fcIdx+fcDeck.length-1)%fcDeck.length;renderFC();keepFCCardVisible()}
 function markCurrentFC(learning){
   const v=fcDeck[fcIdx];if(!v)return;
   fcSessionMarks.set(v.id,learning?'learning':'known');
@@ -1141,6 +1074,7 @@ function toggleCurrentDifficult(){const v=fcDeck[fcIdx];if(v)markCurrentFC(!diff
 
 document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('fcCard')?.addEventListener('click', fcFlip);
+  document.getElementById('fcRevealAction')?.addEventListener('click',e=>{e.stopPropagation();fcShow()});
 });
 
 /* ── Generic scored MC helper ──────────────────────── */
@@ -1168,6 +1102,30 @@ function lockMC(containerId, correctAnswer, chosenBtn) {
   });
 }
 
+const practiceRailStates={qScore:[],tScore:[],cjScore:[],ctScore:[]};
+let answerSoundsEnabled=appStorage.getItem('greekAnswerSounds')!=='off';
+function toggleAnswerSounds(){answerSoundsEnabled=!answerSoundsEnabled;appStorage.setItem('greekAnswerSounds',answerSoundsEnabled?'on':'off');document.querySelectorAll('.answer-sound-toggle').forEach(button=>{button.setAttribute('aria-pressed',String(answerSoundsEnabled));button.textContent=answerSoundsEnabled?(lang==='ru'?'🔊 Звук: вкл.':'🔊 Sound: on'):(lang==='ru'?'🔇 Звук: выкл.':'🔇 Sound: off');});}
+function playAnswerSound(ok,soft=false){if(!answerSoundsEnabled)return;try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const ctx=new C(),gain=ctx.createGain(),now=ctx.currentTime;gain.connect(ctx.destination);gain.gain.setValueAtTime(soft&&!ok?.018:.035,now);gain.gain.exponentialRampToValueAtTime(.001,now+.24);(ok?[660,880]:soft?[440,392]:[350,260]).forEach((frequency,i)=>{const tone=ctx.createOscillator();tone.frequency.value=frequency;tone.connect(gain);tone.start(now+i*.1);tone.stop(now+i*.1+.12);if(i===1)tone.onended=()=>ctx.close();});}catch(_){}}
+
+const practiceReview={tScore:{queue:[],review:false,count:0},cjScore:{queue:[],review:false,count:0},ctScore:{queue:[],review:false,count:0}};
+function resetPracticeReview(id){practiceRailStates[id]=[];practiceReview[id]={queue:[],review:false,count:0};}
+function recordPracticeReview(id,index,ok){const r=practiceReview[id];if(!r.review&&!ok){r.queue.push(index);r.count++;}else if(r.review&&!ok)r.queue.push(index);practiceRailStates[id][index]=ok;}
+function nextPracticeItem(id,index,total){const r=practiceReview[id];if(!r.review&&index+1<total)return index+1;if(r.queue.length){r.review=true;return r.queue.shift();}return null;}
+function trainingProgressHTML(completed,total,review=false){
+  total=Math.max(0,Number(total)||0);completed=Math.max(0,Math.min(total,Number(completed)||0));
+  const ru=lang==='ru',label=(ru?'Выполнено ':'Completed ')+completed+(ru?' из ':' of ')+total;
+  return `<div class="training-progress"><div class="training-progress-heading"><span>${label}${review?(ru?' · повторение':' · review'):''}</span><button type="button" class="answer-sound-toggle" aria-pressed="${answerSoundsEnabled}" onclick="toggleAnswerSounds()">${answerSoundsEnabled?(ru?'🔊 Звук':'🔊 Sound'):(ru?'🔇 Звук':'🔇 Sound')}</button></div><progress max="${total||1}" value="${completed}" aria-label="${label}">${completed} / ${total}</progress></div>`;
+}
+function permanentPracticeHelp(containerId,item){
+  const container=document.getElementById(containerId);if(!container||!item?.v)return;
+  let button=container.querySelector('.permanent-practice-help');
+  if(!button){button=document.createElement('button');button.type='button';button.className='tool-btn permanent-practice-help';const word=container.querySelector('.ex-verb');if(word)word.after(button);else container.appendChild(button);}
+  button.textContent=lang==='ru'?'Справка по глаголу':'Verb reference';button.onclick=()=>openPracticeHelp(item,button);
+}
+
+function renderPracticeProgress(id,total){const el=document.getElementById(id);if(!el)return;const states=practiceRailStates[id]||[];el.innerHTML=trainingProgressHTML(states.filter(value=>value===true||value===false).length,total,practiceReview[id]?.review);}
+function practiceReviewFeedback(id,ok,answer){if(ok)return practiceReview[id].review?(lang==='ru'?'Отлично, теперь получилось!':'Great, you got it this time!'):t('correct');return (lang==='ru'?'Почти! Правильный ответ: ':'Almost! The correct answer: ')+answer+'. '+(lang==='ru'?'Попробуем ещё раз в конце тренировки.':'We will try again at the end.');}
+
 /* ── Quiz (translation) ──────────────────────────── */
 let qDeck=[], qIdx=0, qCorrect=0, qAnswered=false, qDir='gr',qReviewQueue=[],qReviewMode=false,qReviewCount=0;
 function resetQuizReview(){practiceRailStates.qScore=[];qReviewQueue=[];qReviewMode=false;qReviewCount=0;}
@@ -1189,10 +1147,9 @@ function renderQuiz() {
   document.getElementById('qFeedback').className = 'feedback';
   document.getElementById('qFeedback').replaceChildren();
   document.getElementById('qNext').classList.remove('show');
-  renderSessionScore('qScore',qDeck.length,qCorrect,Math.max(0,qIdx+(qAnswered?1:0)-qCorrect));
+  renderQuizProgress();
 
-  const alternatives=[...practicePool,...ALL_VERBS].filter(x=>x.id!==v.id&&x.greek!==v.greek&&verbTrans(x)!==verbTrans(v));
-  const others=alternatives.filter((x,i)=>alternatives.findIndex(other=>other.id===x.id&&verbTrans(other)===verbTrans(x))===i).sort(()=>Math.random()-0.5).filter((x,i,a)=>a.findIndex(other=>verbTrans(other)===verbTrans(x))===i).slice(0,3);
+  const others = practicePool.filter(x=>x!==v).sort(()=>Math.random()-0.5).slice(0,3);
   if (qDir === 'gr') {
     document.getElementById('qPrompt').textContent = t('q_gr_to_lang');
     document.getElementById('qVerb').textContent   = v.greek;
@@ -1216,12 +1173,12 @@ function handleQuizAnswer(btn, chosen, correct, v) {
   if (qAnswered) return; qAnswered = true;
   const ok = chosen === correct;
   if(!qReviewMode){if(ok)qCorrect++;else{qReviewQueue.push(qIdx);qReviewCount++;}}else if(!ok)qReviewQueue.push(qIdx);
-  practiceRailStates.qScore[qIdx]=ok; recordAnswer(v,'translation',ok);
+  practiceRailStates.qScore[qIdx]=ok; playAnswerSound(ok,true); recordAnswer(v,'translation',ok);
   lockMC('qOpts', correct, btn);
   if (!ok) btn.classList.add('wrong');
   renderQuizFeedback(v,ok);
   document.getElementById('qNext').classList.add('show');
-  renderSessionScore('qScore',qDeck.length,qCorrect,Math.max(0,qIdx+(qAnswered?1:0)-qCorrect));
+  renderQuizProgress();
 }
 
 function toggleQDir() {
@@ -1232,6 +1189,7 @@ function toggleQDir() {
 
 function nextQuiz() { if(!qAnswered)return;if(!qReviewMode&&qIdx+1<qDeck.length){qIdx++;renderQuiz();return;}if(qReviewQueue.length){qReviewMode=true;qIdx=qReviewQueue.shift();renderQuiz();return;}showResults('quiz',qCorrect,qDeck.length); }
 
+function answerProgressHTML(states,current){return trainingProgressHTML(states.filter(value=>value===true||value===false).length,states.length);}
 /* ── Matching (verb ↔ translation) ──────────────── */
 let matchSel=null, matchPaired=0, matchTotal=0,matchKeys=[],matchResults={};
 function renderMatchProgress(){const target=document.getElementById('matchScore');if(target)target.innerHTML=trainingProgressHTML(matchKeys.filter(key=>matchResults[key]===true).length,matchKeys.length);}
@@ -1273,11 +1231,11 @@ function handleMatch(el) {
   if (el.dataset.key===matchSel.dataset.key) {
     [el,matchSel].forEach(e=>{ e.classList.remove('selected'); e.classList.add('matched'); });
     matchPaired++;matchResults[matchSel.dataset.key]=true;
-    recordAnswer(ALL_VERBS.find(v=>v.id===el.dataset.key),selectedPracticeTense,true);
+    playAnswerSound(true,true); recordAnswer(ALL_VERBS.find(v=>v.id===el.dataset.key),selectedPracticeTense,true);
     if (matchPaired===matchTotal) { document.getElementById('matchInfo').textContent=t('match_all'); document.getElementById('matchRestart').classList.add('show'); }
   } else {
     matchResults[matchSel.dataset.key]=false;
-    recordAnswer(ALL_VERBS.find(v=>v.id===matchSel.dataset.key),selectedPracticeTense,false);
+    playAnswerSound(false,true); recordAnswer(ALL_VERBS.find(v=>v.id===matchSel.dataset.key),selectedPracticeTense,false);
     [el,matchSel].forEach(e=>e.classList.add('wrong-flash'));
     const old=matchSel;
     setTimeout(()=>{ [el,old].forEach(e=>e.classList.remove('wrong-flash','selected')); },500);
@@ -1312,7 +1270,7 @@ function renderTense() {
   document.getElementById('tSub').textContent    = `(${verbTrans(item.v)})`;
   document.getElementById('tFeedback').className = 'feedback';
   document.getElementById('tNext').classList.remove('show');
-  renderSessionScore('tScore',tItems.length,tCorrect,Math.max(0,tIdx+(tAnswered?1:0)-tCorrect));
+  renderPracticeProgress('tScore',tItems.length);
   const tenseMap = {pres:t('pres_t'), past:t('past_t'), fut:t('fut_t')};
   const correctLabel = tenseMap[item.tense];
   const opts = [t('pres_t'),t('past_t'),t('fut_t')];
@@ -1320,7 +1278,7 @@ function renderTense() {
     if (tAnswered) return; tAnswered=true;
     const ok = chosen===correctLabel;
     if (ok&&!practiceReview.tScore.review) tCorrect++;
-    recordPracticeReview('tScore',tIdx,ok); recordAnswer(item.v,item.tense,ok);
+    recordPracticeReview('tScore',tIdx,ok); playAnswerSound(ok,true); recordAnswer(item.v,item.tense,ok);
     lockMC('tOpts', correctLabel, btn);
     if (!ok) btn.classList.add('wrong');
     const fb=document.getElementById('tFeedback');
@@ -1328,7 +1286,7 @@ function renderTense() {
     fb.textContent = practiceReviewFeedback('tScore',ok,correctLabel);
     if(!ok)addPracticeHelp(fb,item);
     document.getElementById('tNext').classList.add('show');
-    renderSessionScore('tScore',tItems.length,tCorrect,Math.max(0,tIdx+(tAnswered?1:0)-tCorrect));
+    renderPracticeProgress('tScore',tItems.length);
   });
 }
 
@@ -1356,9 +1314,8 @@ function renderConj() {
   document.getElementById('cjPrompt').textContent = t('q_conj');
   document.getElementById('cjVerb').textContent   = `${practicePersonLabel(item.v,item.p)} + ${item.v.greek} · ${t(item.tense+'_t')} (${verbTrans(item.v)})`;
   document.getElementById('cjFeedback').className = 'feedback';
-  const followup=document.getElementById('cjFollowup');followup.hidden=true;followup.replaceChildren();
   document.getElementById('cjNext').classList.remove('show');
-  renderSessionScore('cjScore',cjDeck.length,cjCorrect,Math.max(0,cjIdx+(cjAnswered?1:0)-cjCorrect));
+  renderPracticeProgress('cjScore',cjDeck.length);
   // Wrong options: other persons of same verb + one from another verb
   const forms=item.tense==='pres'?item.v.conj_pres:item.tense==='past'?item.v.conj_past:item.v.conj_fut;
   const wrongPool = [...new Set(forms.filter(form=>form&&form!==item.correct))];
@@ -1370,35 +1327,16 @@ function renderConj() {
     if (cjAnswered) return; cjAnswered=true;
     const ok = chosen===correct;
     if (ok&&!practiceReview.cjScore.review) cjCorrect++;
-    recordPracticeReview('cjScore',cjIdx,ok); recordAnswer(item.v,item.tense,ok);
+    recordPracticeReview('cjScore',cjIdx,ok); playAnswerSound(ok,true); recordAnswer(item.v,item.tense,ok);
     lockMC('cjOpts', correct, btn);
     if (!ok) btn.classList.add('wrong');
     const fb=document.getElementById('cjFeedback');
     fb.className='feedback '+(ok?'correct':'wrong');
     fb.textContent = practiceReviewFeedback('cjScore',ok,correct);
     if(!ok)addPracticeHelp(fb,item);
-    renderConjFollowup(item);
     document.getElementById('cjNext').classList.add('show');
-    renderSessionScore('cjScore',cjDeck.length,cjCorrect,Math.max(0,cjIdx+(cjAnswered?1:0)-cjCorrect));
+    renderPracticeProgress('cjScore',cjDeck.length);
   });
-}
-
-function renderConjFollowup(item) {
-  const ru=lang==='ru',box=document.getElementById('cjFollowup');
-  box.replaceChildren();box.hidden=false;
-  const answer=document.createElement('p');answer.textContent=(ru?'Правильная форма: ':'Correct form: ')+item.correct;box.append(answer);
-  const audio=document.createElement('button');audio.type='button';audio.className='tool-btn';audio.textContent=ru?'🔊 Послушать ещё раз':'🔊 Listen again';audio.onclick=event=>speakGreek(item.correct,event);box.append(audio);
-  const repeat=document.createElement('p');repeat.textContent=ru?'Повтори форму вслух.':'Repeat the form aloud.';box.append(repeat);
-  const details=document.createElement('details');const summary=document.createElement('summary');summary.textContent=ru?'Составить предложение с этой формой':'Make a sentence with this form';details.append(summary);
-  const label=document.createElement('label');label.textContent=ru?'Напиши своё предложение по-гречески:':'Write your sentence in Greek:';
-  const input=document.createElement('textarea');input.rows=2;input.lang='el';label.append(input);details.append(label);
-  const model=document.createElement('details');const modelLabel=document.createElement('summary');modelLabel.textContent=ru?'Показать подсказку':'Show a hint';model.append(modelLabel);
-  const hint=document.createElement('p');const persons=['Εγώ','Εσύ','Αυτός','Εμείς','Εσείς','Αυτοί'];
-  const form=item.correct.split(/\s*\/\s*/)[0],example=item.v.ex_gr||'';
-  const words=s=>s.toLocaleLowerCase('el').normalize('NFC').replace(/[^\p{L}\p{M}\s]/gu,' ').replace(/\s+/g,' ').trim();
-  const hasExample=example&&(` ${words(example)} `).includes(` ${words(form)} `);
-  hint.textContent=hasExample?example:(item.v.impersonal?'':persons[item.p]+' ')+form+' …';hint.lang='el';model.append(hint);details.append(model);
-  const self=document.createElement('p');self.textContent=hasExample?(ru?'Сравни со своим предложением: возможны и другие варианты.':'Compare with your sentence: other answers are possible.'):(ru?'Это начало предложения: добавь слова по смыслу и проверь себя.':'This is a sentence starter: add words that make sense and review your answer.');details.append(self);box.append(details);
 }
 
 function nextConj() {const next=nextPracticeItem('cjScore',cjIdx,cjDeck.length);if(next===null)showResults('conj',cjCorrect,cjDeck.length);else{cjIdx=next;renderConj();}}
@@ -1446,7 +1384,8 @@ function buildFillItems() {
   }));
   return items.sort(()=>Math.random()-0.5);
 }
-function initFill() { practiceRailStates.fillScore=[]; cancelAutoAdvance(); fDeck=buildFillItems().slice(0,SESSION_SIZE); fIdx=0; fCorrect=0; fAnswered=false; fStates=[]; renderFill(); }
+function renderFillProgress(){const el=document.getElementById('fillScore');if(!el)return;const states=Array.from({length:fDeck.length},(_,i)=>fStates[i]?.solved?true:fStates[i]?.attempted?false:null);el.innerHTML=answerProgressHTML(states,fIdx);}
+function initFill() { cancelAutoAdvance(); fDeck=buildFillItems().slice(0,SESSION_SIZE); fIdx=0; fCorrect=0; fAnswered=false; fStates=[]; renderFill(); }
 
 function renderFill() {
   const item=fDeck[fIdx], state=fStates[fIdx]||{};
@@ -1473,7 +1412,7 @@ function renderFill() {
   document.getElementById('fillPrev').disabled=fIdx===0;
   document.getElementById('fillCheck').textContent=t(state.attempted&&!state.solved?'try_again':'check');
   document.getElementById('fillCheck').disabled=Boolean(state.solved);
-  renderSessionScore('fillScore',fDeck.length,fStates.filter(x=>x?.solved).length,fStates.filter(x=>x?.result&&!x.solved).length);
+  renderFillProgress();
 }
 
 function checkFill(granted=false) {
@@ -1481,7 +1420,7 @@ function checkFill(granted=false) {
   const item=fDeck[fIdx], state=fStates[fIdx]||(fStates[fIdx]={});
   if(!granted&&window.Subscriptions?.use)return Subscriptions.use('fill',Subscriptions.task(item),()=>{if(fDeck[fIdx]===item)checkFill(true);});
   const result=checkStr(input.value,item.answer), ok=result==='correct';
-  practiceRailStates.fillScore[fIdx]=ok; recordAnswer(item.v,item.tense,ok); if(ok)fCorrect++;
+  playAnswerSound(ok,true); recordAnswer(item.v,item.tense,ok); if(ok)fCorrect++;
   state.attempted=true; state.input=input.value; state.result=result; state.solved=ok;
   renderFill();
   if(ok)scheduleAutoAdvance('fill',fIdx,nextFill); else { input.focus(); input.select(); }
@@ -1531,12 +1470,12 @@ function renderChange() {
   document.getElementById('ctForm').textContent   = `${item.person} ${item.form}`;
   document.getElementById('ctFeedback').className = 'feedback';
   document.getElementById('ctNext').classList.remove('show');
-  renderSessionScore('ctScore',ctDeck.length,ctCorrect,Math.max(0,ctIdx+(ctAnswered?1:0)-ctCorrect));
+  renderPracticeProgress('ctScore',ctDeck.length);
   renderMC(item.opts, item.answer, 'ctOpts', (btn, chosen, correct) => {
     if (ctAnswered) return; ctAnswered=true;
     const ok = chosen===correct;
     if (ok&&!practiceReview.ctScore.review) ctCorrect++;
-    recordPracticeReview('ctScore',ctIdx,ok); recordAnswer(item.v,item.tense,ok);
+    recordPracticeReview('ctScore',ctIdx,ok); playAnswerSound(ok,true); recordAnswer(item.v,item.tense,ok);
     lockMC('ctOpts', correct, btn);
     if (!ok) btn.classList.add('wrong');
     const fb=document.getElementById('ctFeedback');
@@ -1544,7 +1483,7 @@ function renderChange() {
     fb.textContent = practiceReviewFeedback('ctScore',ok,correct);
     if(!ok)addPracticeHelp(fb,item);
     document.getElementById('ctNext').classList.add('show');
-    renderSessionScore('ctScore',ctDeck.length,ctCorrect,Math.max(0,ctIdx+(ctAnswered?1:0)-ctCorrect));
+    renderPracticeProgress('ctScore',ctDeck.length);
   });
 }
 
@@ -1565,6 +1504,8 @@ function situationLineTranslation(item,lineIndex){
   return match?.[lang]||'';
 }
 const situationAnswers=item=>item.answers||[item.answer];
+// Extra choices for the breakfast dialogue: other dialogues keep their existing choices.
+const situationChoices=item=>{const answers=situationAnswers(item);const extras=item.full?.some(line=>line.includes('Έναν καφέ και ένα τοστ'))?['χυμό','ζάχαρη']:[];return [...answers,...extras.filter(word=>!answers.includes(word))]};
 function initSituation(){
   cancelAutoAdvance();
   const categories=Object.keys(SITUATION_LABELS).filter(cat=>situationCategory==='all'||cat===situationCategory);
@@ -1572,7 +1513,6 @@ function initSituation(){
   const topic=document.getElementById('practiceTopic')?.value||'all';
   const matching=SITUATIONS.filter(item=>{
     if(item.verbIds)return item.verbIds.some(id=>allowedIds.has(id));
-    if(cardPracticeContext||window.TeacherLessons?.current())return false;
     if(selectedLearningSet==='additional')return false;
     if(topic.startsWith('verb:')||topic==='mistakes')return false;
     if(topic!=='all')return item.cat===(A2_TOPIC_TO_SITUATION[topic]||topic);
@@ -1580,12 +1520,6 @@ function initSituation(){
   });
   situationDeck=categories.flatMap(cat=>matching.filter(item=>item.cat===cat));
   situationIdx=0; situationCorrect=0; situationAnswered=false; situationStates=[]; situationSelectedWord=null;
-  if(!situationDeck.length){
-    document.getElementById('practiceMessage').textContent=lang==='ru'?'Для этих глаголов пока нет предложений. Выберите другой вид практики.':'No sentences for these verbs yet. Choose another practice mode.';
-    document.getElementById('practiceMessage').className='setup-message show';
-    document.getElementById('ex-situation').classList.remove('active');
-    return;
-  }
   renderSituation();
 }
 function changeSituationTopic(category){situationCategory=category;initSituation();}
@@ -1597,12 +1531,12 @@ function situationState(){
   const state=situationStates[situationIdx]||(situationStates[situationIdx]={});
   if(!state.slots)state.slots=situationAnswers(situationDeck[situationIdx]).map(()=>null);
   if(!state.inputs)state.inputs=situationAnswers(situationDeck[situationIdx]).map(()=>"");
-  if(!state.bankOrder)state.bankOrder=situationAnswers(situationDeck[situationIdx]).map((_,i)=>i).sort(()=>Math.random()-.5);
+  if(!state.bankOrder)state.bankOrder=situationChoices(situationDeck[situationIdx]).map((_,i)=>i).sort(()=>Math.random()-.5);
   return state;
 }
 function placeSituationWord(slot,word){
-  const state=situationState(), answers=situationAnswers(situationDeck[situationIdx]);
-  if(state.solved||!Number.isInteger(slot)||slot<0||slot>=answers.length||!Number.isInteger(word)||word<0||word>=answers.length)return;
+  const state=situationState(), answers=situationAnswers(situationDeck[situationIdx]), choices=situationChoices(situationDeck[situationIdx]);
+  if(state.solved||!Number.isInteger(slot)||slot<0||slot>=answers.length||!Number.isInteger(word)||word<0||word>=choices.length)return;
   state.slots=state.slots.map(value=>value===word?null:value);
   state.slots[slot]=word;state.attempted=false;situationSelectedWord=null;
   renderSituation(true);
@@ -1621,7 +1555,7 @@ function renderSituation(preserveAudio=false){
   let item=situationDeck[situationIdx];
   if(!item&&situationCategory!=='all'){situationCategory='all';initSituation();return;}
   if(!item)return;
-  const state=situationState(),answers=situationAnswers(item),drag=situationMode==='drag';
+  const state=situationState(),answers=situationAnswers(item),choices=situationChoices(item),drag=situationMode==='drag';
   situationAnswered=Boolean(state.solved);
   const topic=document.getElementById('situationTopic');
   topic.innerHTML='<option value="all">'+t('topic_all')+'</option>'+Object.entries(SITUATION_LABELS).map(([cat,label])=>`<option value="${cat}">${label[lang==='ru'?1:0]}</option>`).join('');
@@ -1641,17 +1575,27 @@ function renderSituation(preserveAudio=false){
   document.getElementById('situationPrompt').textContent=item.kind==='context'?situationText('Complete the sentence for this situation.','Дополните фразу для этой ситуации.'):t('situation_prompt');
   document.getElementById('situationContext').textContent=`${SITUATION_LABELS[item.cat][lang==='ru'?1:0]} · ${lang==='en'?item.en:item.ru}`;
   document.getElementById('situationInstructions').textContent=drag
-    ?situationText('Drag words into the gaps, or select a word and then a gap. Select a filled gap to clear it.','Перетащите слова в пропуски или нажмите на слово, затем на пропуск. Нажмите на заполненный пропуск, чтобы очистить его.')
+    ?situationText('Drag words into the gaps, or select a word and then a gap. Select a filled gap to clear it.','Выберите слово и нажмите на пропуск.')
     :situationText('Type each missing word directly into its gap.','Введите каждое пропущенное слово прямо в соответствующий пропуск.');
   let gap=0;
   document.getElementById('situationDialogue').innerHTML=item.lines.map((line,lineIndex)=>'<p tabindex="0"><span class="situation-speaker">'+item.speakers[item.lineSpeakers[lineIndex]][lang]+'</span>'+line.replaceAll('___',()=>{
-    const slot=gap++, value=state.solved?answers[slot]:(drag&&state.slots[slot]!==null?answers[state.slots[slot]]:'');
+    const slot=gap++, value=state.solved?answers[slot]:(drag&&state.slots[slot]!==null?choices[state.slots[slot]]:'');
     if(!drag){
       const answerWidth=Math.max(9,answers[slot].length+3);
       return `<input class="situation-inline-input${state.solved?' correct':state.attempted?' wrong':''}" style="--answer-width:${answerWidth}ch" data-input-slot="${slot}" value="${escapeSituationValue(state.inputs[slot]||'')}" ${state.solved?'readonly':''} autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="${situationText('Gap','Пропуск')} ${slot+1}" placeholder="${slot+1} …">`;
     }
     return `<button type="button" class="situation-blank ${value?'filled':''}" data-slot="${slot}" ${state.solved?'disabled':''} aria-label="${situationText('Gap','Пропуск')} ${slot+1}">${value||String(slot+1)+' …'}</button>`;
   })+(()=>{const translation=situationLineTranslation(item,lineIndex);return translation?`<span class="situation-line-translation">${escapeSituationValue(translation)}</span>`:'';})()+'</p>').join('');
+  if(state.solved){
+    const rows=document.getElementById('situationDialogue').querySelectorAll(':scope > p');
+    rows.forEach((row,lineIndex)=>{const full=item.full?.[lineIndex];if(!full)return;const button=document.createElement('button');button.type='button';button.className='situation-line-audio';button.textContent=lang==='ru'?'🔊 Послушать':'🔊 Listen';button.setAttribute('aria-label',lang==='ru'?'Послушать реплику':'Listen to this line');button.onclick=event=>speakGreek(full.replace(/^—\s*/,''),event);row.append(button)});
+  }
+  if(item.lines.some(line=>line.includes('Τι ώρα ξυπνάς τις καθημερινές;'))){
+    const box=document.createElement('div');box.className='situation-extra-lines';
+    const lines=[['— Τι ώρα αρχίζεις τη δουλειά;','Во сколько ты начинаешь работу?','What time do you start work?'],['— Αρχίζω στις εννιά.','Я начинаю в девять.','I start at nine.'],['— Τι κάνεις μετά τη δουλειά;','Что ты делаешь после работы?','What do you do after work?'],['— Γυρίζω σπίτι και ξεκουράζομαι.','Я возвращаюсь домой и отдыхаю.','I go home and rest.']];
+    const heading=document.createElement('strong');heading.textContent=lang==='ru'?'Ещё фразы по теме':'More phrases on this topic';box.append(heading);
+    lines.forEach(([greek,ru,en])=>{const p=document.createElement('p');const phrase=document.createElement('span');phrase.textContent=greek+' ';const button=document.createElement('button');button.type='button';button.className='audio-btn';button.textContent='🔊';button.setAttribute('aria-label',lang==='ru'?'Прослушать фразу':'Listen to the phrase');button.onclick=event=>speakGreek(greek.replace(/^—\s*/,''),event);const translation=document.createElement('span');translation.className='situation-line-translation';translation.textContent=lang==='ru'?ru:en;p.append(phrase,button,translation);box.append(p)});document.getElementById('situationDialogue').append(box);
+  }
   document.getElementById('situationDialogue').querySelectorAll('[data-slot]').forEach(button=>{
     button.onclick=()=>selectSituationGap(Number(button.dataset.slot));
     button.ondragover=event=>{if(drag&&!state.solved)event.preventDefault();};
@@ -1663,7 +1607,7 @@ function renderSituation(preserveAudio=false){
   });
   const bank=document.getElementById('situationWordBank');bank.hidden=!drag;
   bank.setAttribute('aria-label',situationText('Words for the gaps','Слова для пропусков'));
-  bank.innerHTML=drag?state.bankOrder.map(index=>`<button type="button" class="tool-btn situation-word ${situationSelectedWord===index?'active':''}" data-word="${index}" draggable="${!state.solved}" aria-pressed="${situationSelectedWord===index}" ${state.solved||state.slots.includes(index)?'disabled':''}>${answers[index]}</button>`).join(''):'';
+  bank.innerHTML=drag?state.bankOrder.map(index=>`<button type="button" class="tool-btn situation-word ${situationSelectedWord===index?'active':''}" data-word="${index}" draggable="${!state.solved}" aria-pressed="${situationSelectedWord===index}" ${state.solved||state.slots.includes(index)?'disabled':''}>${escapeSituationValue(choices[index])}</button>`).join(''):'';
   bank.querySelectorAll('[data-word]').forEach(button=>{
     button.onclick=()=>selectSituationWord(Number(button.dataset.word));
     button.ondragstart=event=>{event.dataTransfer.setData('text/plain',button.dataset.word);event.dataTransfer.effectAllowed='move';};
@@ -1677,6 +1621,8 @@ function renderSituation(preserveAudio=false){
   audio.hidden=!recordingReady;
   dialogueAudio=recordingReady?audio:null;
   if(!preserveAudio)voiceStatus.textContent=recordingReady?'':situationText('The recording needs updating for this dialogue.','Запись этого диалога нужно обновить.');
+  if(item.id==='preview-introduction'){voiceStatus.textContent='';const listen=document.createElement('button');listen.type='button';listen.className='tool-btn';listen.textContent=situationText('🔊 Listen to the dialogue','🔊 Послушать диалог');listen.onclick=event=>speakGreek(item.full.join(' ').replaceAll('—',''),event);voiceStatus.append(listen)}
+  const topicControl=topic.closest('label');if(topicControl)topicControl.hidden=item.id==='preview-introduction';
   audio.onerror=()=>{voiceStatus.textContent=situationText('Could not load the dialogue. Please try again.','Не удалось загрузить диалог. Попробуйте ещё раз.');};
   document.getElementById('situationAccentTip').textContent=accentHelpText();
   document.getElementById('situationAccentTip').hidden=drag;
@@ -1688,17 +1634,19 @@ function renderSituation(preserveAudio=false){
   document.getElementById('situationCheck').textContent=t(state.attempted&&!state.solved?'try_again':'check');
   document.getElementById('situationCheck').disabled=Boolean(state.solved);
   document.getElementById('situationPrev').disabled=situationIdx===0;
+  document.getElementById('situationPrev').textContent=situationText('← Previous dialogue','← Предыдущий диалог');
   const categoryItems=situationDeck.filter(other=>other.cat===item.cat), number=categoryItems.indexOf(item)+1;
   document.getElementById('situationNext').textContent=number===categoryItems.length&&situationIdx<situationDeck.length-1?situationText('Next situation →','Следующая ситуация →'):t('next');
   document.getElementById('situationNext').classList.toggle('show',Boolean(state.solved));
   const score=document.getElementById('situationScore');
   score.innerHTML=trainingProgressHTML(categoryItems.filter(other=>situationStates[situationDeck.indexOf(other)]?.solved).length,categoryItems.length);
-  document.getElementById('ex-situation').prepend(score);
+  const phraseBack=document.querySelector('#ex-situation .phrase-return');
+  if(phraseBack&&!phraseBack.hidden)phraseBack.after(score);else document.getElementById('ex-situation').prepend(score);
 }
 function checkSituation(granted=false){
   if(situationAnswered)return;
-  const item=situationDeck[situationIdx],state=situationState(),answers=situationAnswers(item);
-  const given=situationMode==='drag'?state.slots.map(index=>index===null?'':answers[index]).join(' '):state.inputs.join(' ');
+  const item=situationDeck[situationIdx],state=situationState(),answers=situationAnswers(item),choices=situationChoices(item);
+  const given=situationMode==='drag'?state.slots.map(index=>index===null?'':choices[index]).join(' '):state.inputs.join(' ');
   if(situationMode==='drag'?state.slots.some(index=>index===null):state.inputs.some(value=>!value.trim()))return;
   if(!granted&&window.Subscriptions?.use){const task=Subscriptions.task(item);return Subscriptions.use('situation',task,()=>{if(situationDeck[situationIdx]===item)checkSituation(true);});}
   const result=checkStr(given,item.answer),ok=result==='correct';
@@ -1842,25 +1790,25 @@ function updatePracticeSetup(type=document.getElementById('practiceType').value)
 }
 
 function setupControls() {
-  renderHome();
   const intro=document.getElementById('practiceDashboardIntro');
   if(intro)intro.textContent=lang==='ru'?'Выбери упражнение и начни заниматься.':'Choose an exercise and start practising.';
   const back=document.getElementById('practiceBack');
   if(back)back.textContent=lang==='ru'?'← Все упражнения':'← All exercises';
-  const labels={practiceConjugationIntro:['Выбери вид задания.','Choose an exercise.'],practiceConjChoice:['Выбрать форму','Choose a form'],practiceConjDescription:['Выбери правильную форму для лица и времени.','Choose the correct form for a person and tense.'],practiceFormsChoice:['Три времени для одного лица','Three tenses for one person'],practiceFormsDescription:['Напиши две другие формы того же лица.','Write the other two forms for the same person.'],practiceExamCheckLabel:['Быстрая проверка твоей готовности к экзамену','Quick exam readiness check'],practiceExamPrepLabel:['Подготовка к A2','Prepare for A2']};
-  Object.entries(labels).forEach(([id,values])=>{const el=document.getElementById(id);if(el)el.textContent=values[lang==='ru'?0:1];});
   renderLearningSetControl();
   const translation=document.getElementById('verbTranslation');
-  const translations=[...new Set(dictionaryVerbs().map(verbTrans))].sort((a,b)=>a.localeCompare(b,lang));
+  const translations=[...new Set(learningVerbs().map(verbTrans))].sort((a,b)=>a.localeCompare(b,lang));
   fillSelect(translation,[['all',lang==='ru'?'Перевод: А–Я':'Translation: A–Z'],...translations.map(value=>[value,value])],translation?.value||'all');
   translation?.setAttribute('aria-label',lang==='ru'?'Выбрать перевод по алфавиту':'Choose translation alphabetically');
   const group=document.getElementById('verbGroup');
-  const count=key=>key==='special-past'?dictionaryVerbs().filter(v=>!v.aoristSupported).length:key==='irregular'?dictionaryVerbs().filter(v=>v.irregular).length:dictionaryVerbs().filter(v=>v.group===key).length;
-  fillSelect(group,[['all',`${t('filter_all')} (${dictionaryVerbs().length})`],['a',`${t('group_a')} (${count('a')})`],['b1',`${t('group_b1')} (${count('b1')})`],['b2',`${t('group_b2')} (${count('b2')})`],['omai',`${t('group_omai')} (${count('omai')})`],['irregular',`${t('group_irregular')} (${count('irregular')})`],['special-past',`${t('group_special_past')} (${count('special-past')})`]],group?.value||'all');
+  const count=key=>key==='special-past'?learningVerbs().filter(v=>!v.aoristSupported).length:key==='irregular'?learningVerbs().filter(v=>v.irregular).length:learningVerbs().filter(v=>v.group===key).length;
+  fillSelect(group,[['all',`${t('filter_all')} (${learningVerbs().length})`],['a',`${t('group_a')} (${count('a')})`],['b1',`${t('group_b1')} (${count('b1')})`],['b2',`${t('group_b2')} (${count('b2')})`],['omai',`${t('group_omai')} (${count('omai')})`],['irregular',`${t('group_irregular')} (${count('irregular')})`],['special-past',`${t('group_special_past')} (${count('special-past')})`]],group?.value||'all');
   const topicOptions=[['all',t('topic_all')],...TOPICS.map(topic=>[topic.id,topic[lang]])];
   const targetVerb=ALL_VERBS.find(v=>v.id===new URLSearchParams(location.search).get('verb'));
   if(targetVerb)topicOptions.push(['verb:'+targetVerb.id, targetVerb.greek+' · '+verbTrans(targetVerb)]);
-  const flash=document.getElementById('flashTopic'); fillSelect(flash,topicOptions,flash?.value||'all');
+  const flash=document.getElementById('flashTopic');
+  const flashTopics=[topicOptions[0],...TOPICS.map(topic=>({topic,count:learningVerbs().filter(v=>v.topics.includes(topic.id)).length})).filter(item=>item.count>0).map(({topic,count})=>[topic.id,`${topic[lang]} (${count})`])];
+  if(targetVerb&&learningVerbs().some(v=>v.id===targetVerb.id))flashTopics.push(['verb:'+targetVerb.id,targetVerb.greek+' · '+verbTrans(targetVerb)]);
+  fillSelect(flash,flashTopics,flash?.value||'all');
   const groupOptions=[['all',t('filter_all')],['a',t('group_a')],['b1',t('group_b1')],['b2',t('group_b2')],['omai',t('group_omai')],['irregular',t('group_irregular')],['special-past',t('group_special_past')]];
   const flashGroup=document.getElementById('flashGroup'); fillSelect(flashGroup,groupOptions,flashGroup?.value||'all');
   const pTopic=document.getElementById('practiceTopic'); fillSelect(pTopic,[...topicOptions,['mistakes',t('my_mistakes')]],pTopic?.value||'all');
@@ -1896,7 +1844,7 @@ function startConfiguredPractice() {
 /* ── Init ─────────────────────────────────────────── */
 document.addEventListener('DOMContentLoaded', async ()=>{
   // Translate the shell before network requests, including when storage is unavailable.
-  document.querySelectorAll('[data-i18n]').forEach(el=>{ el.textContent=t(el.dataset.i18n).replace('{count}',ALL_VERBS.length+B1_VERB_LIST.length); });
+  document.querySelectorAll('[data-i18n]').forEach(el=>{ el.textContent=t(el.dataset.i18n).replace('{count}',ALL_VERBS.length); });
   document.getElementById('langBtn').textContent=t('lang_toggle');
   document.querySelector('.wrap').inert = true;
   document.querySelector('nav').inert = true;
@@ -1922,14 +1870,13 @@ document.addEventListener('DOMContentLoaded', async ()=>{
     }
     const section=new URLSearchParams(location.search).get('section');
     if(['verbs','flashcards','practice','phrases'].includes(section) && !accountRoute())switchSection(section, {restore:true});
-    else if((!section||section==='home')&&!accountRoute()&&!new URLSearchParams(location.search).has('teacher'))showHome(new URLSearchParams(location.search).get('view')||'home');
   }
   if(!('speechSynthesis' in window)) document.querySelectorAll('.audio-btn').forEach(button=>button.hidden=true);
   updateAccessibleNames();
   showStorageNotice();
   document.getElementById('langBtn').textContent=t('lang_toggle');
   // apply initial i18n
-  document.querySelectorAll('[data-i18n]').forEach(el=>{ el.textContent=t(el.dataset.i18n).replace('{count}',ALL_VERBS.length+B1_VERB_LIST.length); });
+  document.querySelectorAll('[data-i18n]').forEach(el=>{ el.textContent=t(el.dataset.i18n).replace('{count}',ALL_VERBS.length); });
   document.querySelectorAll('[data-i18n-ph]').forEach(el=>{ el.placeholder=t(el.dataset.i18nPh); });
   if(isExamPage())initExamPage();
   if(!isExamPage()&&new URLSearchParams(location.search).get('exercise')==='situation')openPracticeExercise('situation');
@@ -1940,8 +1887,10 @@ document.addEventListener('DOMContentLoaded', async ()=>{
     document.getElementById('practiceType').value='forms';
     startConfiguredPractice();
   }
-  window.TeacherLessons?.mount();
-  if(!accountRoute() && new URLSearchParams(location.search).get('onboarding')==='1')setTimeout(()=>startOnboarding(true),0);
+  const directOlympus = !isExamPage() && new URLSearchParams(location.search).get('view') === 'olympus';
+  if(directOlympus && !accountRoute()){
+    showOlympus();
+  } else if(!accountRoute() && window.StudyLevel?.current() !== 'b1')setTimeout(()=>startOnboarding(new URLSearchParams(location.search).get('onboarding')==='1'),0);
 });
 
 // Flush account-scoped learning data before moving between the two trainers.
@@ -1964,3 +1913,120 @@ async function refreshSharedLearning(){
 }
 window.addEventListener?.('pageshow',event=>{if(event.persisted)refreshSharedLearning();});
 window.addEventListener?.('focus',refreshSharedLearning);
+
+/* Home page and provisional Ελληνικά Α΄ lesson selections, layered on live release. */
+(() => {
+  const params=new URLSearchParams(location.search);
+  const home=()=>!document.body.dataset.page && !accountRoute() && (!params.get('section')||params.get('section')==='home');
+  let selectingHomeLevel=false;
+  const originalSwitchSection=switchSection;
+  switchSection=function(id,options){if(selectingHomeLevel&&document.body.classList.contains('home-landing'))return;return originalSwitchSection(id,options)};
+  document.addEventListener('click',event=>{if(event.target.closest('nav .level-options button')&&document.body.classList.contains('home-landing')){selectingHomeLevel=true;queueMicrotask(()=>{selectingHomeLevel=false})}},true);
+  const originalOnboarding=startOnboarding;
+  startOnboarding=function(replay=false){if(home()&&!replay&&params.get('onboarding')!=='1')return;return originalOnboarding(replay)};
+  const ru=()=>document.documentElement.lang!=='en';
+  const pick=(a,b)=>ru()?a:b;
+  const level=()=>{const current=window.StudyLevel?.current();if(current==='a2'||current==='b1')return current;return params.get('level')==='b1'?'b1':'a2'};
+  const route=(section,lesson,from)=>{const p=new URLSearchParams({section,level:level()});if(lesson)p.set('lesson',lesson);if(from)p.set('from',from);return 'index.html?'+p};
+  const lessonLabels=['Знакомство','Где ты живёшь?','Семья и профессия','Языки','Повторение','Транспорт','Повседневность','Покупки','Магазины','Повторение','Жильё','Поездки','Истории из жизни','Таверна и планы','Повторение','Досуг и отпуск','Работа','У врача','Госуслуги','Повторение'];
+  function card(label,detail,icon,href){const a=document.createElement('a');a.className='home-new-card';a.href=href;const img=document.createElement('span');img.className='home-new-icon';img.setAttribute('aria-hidden','true');img.textContent=icon;const text=document.createElement('span');text.className='home-new-card-copy';const strong=document.createElement('strong');strong.textContent=label;const small=document.createElement('small');small.textContent=detail;text.append(strong,small);const arrow=document.createElement('span');arrow.className='home-new-arrow';arrow.textContent='→';arrow.setAttribute('aria-hidden','true');a.append(img,text,arrow);return a}
+  function openView(view){const url=new URL(location.href);url.searchParams.set('section','home');url.searchParams.set('level',level());if(view)url.searchParams.set('view',view);else url.searchParams.delete('view');history.pushState(null,'',url);params.set('section','home');if(view)params.set('view',view);else params.delete('view');renderHome();window.scrollTo(0,0)}
+  function navCard(label,detail,icon,fn){const a=card(label,detail,icon,'#');a.addEventListener('click',e=>{e.preventDefault();fn()});return a}
+  function renderHome(){const el=document.getElementById('homeLanding');if(!el||!home())return;document.body.classList.add('home-landing');el.hidden=false;const isB1=level()==='b1', view=params.get('view')||'', lesson=params.get('lessonHome')||'', titles={verbs:pick('Глаголы','Verbs'),lessons:pick('Лексика по урокам учебника','Textbook vocabulary by lesson'),unit:pick('Урок','Lesson')+' '+lesson};
+    if(view){el.innerHTML='';const back=document.createElement('button');back.className='home-new-back';back.type='button';back.textContent=pick('← На главную','← Home');back.onclick=()=>{params.delete('lessonHome');openView('')};el.append(back);const heading=document.createElement('h1');heading.textContent=titles[view]||titles.lessons;el.append(heading);const intro=document.createElement('p');intro.className='home-new-intro';intro.textContent=view==='verbs'?pick('Выбери, как заниматься','Choose how to practise'):pick('Предварительные подборки глаголов по урокам.','For now, these are preliminary verb lists by lesson.');el.append(intro);const grid=document.createElement('div');grid.className='home-new-grid home-new-subgrid';el.append(grid);
+      if(view==='verbs'){grid.append(card(pick('Список глаголов','Verb list'),pick('Поиск, перевод и формы','Search, meaning and forms'),'📖',route('verbs',null,'verbs')),card(pick('Карточки','Flashcards'),pick('Учи и переворачивай','Learn and flip'),'🃏',route('flashcards',null,'verbs')),card(pick('Практика','Practice'),isB1?pick('B1 · скоро','B1 · coming soon'):pick('Тренируй глаголы','Practise verbs'),'🎯',route('practice',null,'verbs')))}
+      else if(view==='unit'&&/^([1-9]|1\d|20)$/.test(lesson)&&!isB1){const prev=pick('Глаголы урока · предварительно','Lesson verbs · preliminary');grid.append(card(pick('Все глаголы урока','Lesson verbs'),prev,'📖',route('verbs',lesson)),card(pick('Карточки','Flashcards'),prev,'🃏',route('flashcards',lesson)),card(pick('Игры','Games'),prev,'🎯',route('practice',lesson)))}
+      else if(isB1){intro.textContent=pick('Уроки по учебнику Ελληνικά Α΄ относятся к A2. Материалы B1 готовятся.','Ελληνικά Α΄ lessons are for A2. B1 material is coming soon.')}
+      else {for(let n=1;n<=20;n++){grid.append(navCard(pick('Урок ','Lesson ')+n,ru()?lessonLabels[n-1]:pick('', 'Preliminary list'),'📚',()=>location.assign(route('verbs',String(n),'lessons'))))}}return;}
+    params.delete('lessonHome');el.innerHTML='';const hero=document.createElement('div');hero.className='home-new-hero';const copy=document.createElement('div');copy.innerHTML='<p class="home-new-brand">GREEK MASTER</p><h1></h1><p class="home-new-description"></p><p class="home-new-slogan"></p>';copy.querySelector('h1').textContent=pick('Греческий для жизни и экзамена','Greek for life and exams');copy.querySelector('.home-new-description').textContent=pick('Всё для подготовки к экзамену по греческому — в одном тренажёре','Everything for your Greek exam in one trainer.');copy.querySelector('.home-new-slogan').textContent=pick('Подготовься к экзамену по греческому быстрее с GreekMaster.','Prepare for your Greek exam faster with GreekMaster.');const img=document.createElement('img');img.src='assets/landing/cyprus-campus-levels.png';img.alt=pick('Ученики с результатами A2 и B1 на фоне университета','Learners with A2 and B1 results outside the university');hero.append(copy,img);el.append(hero);const levels=document.createElement('div');levels.className='home-new-levels';const levelCaption=document.createElement('span');levelCaption.textContent=pick('Ваш уровень','Your level');levels.append(levelCaption);for(const v of ['a2','b1']){const a=document.createElement('a');a.href='?section=home&level='+v;a.textContent=v.toUpperCase();a.setAttribute('aria-current',String(v===level()));levels.append(a)}el.append(levels);const grid=document.createElement('div');grid.className='home-new-grid';el.append(grid);
+    grid.append(navCard(pick('Глаголы','Verbs'),isB1?pick('B1 · скоро','B1 · coming soon'):pick('Карточки · учи · играй · переворачивай','Cards · learn · play · flip'),'📖',()=>openView('verbs')),navCard(pick('Лексика по урокам учебника','Textbook vocabulary by lesson'),pick('Выбирай урок · тренируй лексику · быстрее запоминай','Choose a lesson · practise vocabulary · remember faster'),'📚',()=>openView('lessons')),card(pick('Фразы для жизни','Everyday phrases'),isB1?pick('B1 · скоро','B1 · coming soon'):pick('Кафе · врач · документы','Café · doctor · documents'),'💬',route('phrases')),card(pick('Практика','Practice'),isB1?pick('B1 · скоро','B1 · coming soon'):pick('Готовься к экзамену в короткие сроки','Prepare for the exam in a short time'),'🧩',route('practice')),card(pick('Тест-драйв экзамена','Exam test drive'),isB1?pick('B1 · скоро','B1 · coming soon'):pick('Быстро проверь свою готовность','Quickly check your readiness'),'🎯',isB1?route('exam'):'assessment.html'),card(pick('Грамматика','Grammar'),isB1?pick('B1 · скоро','B1 · coming soon'):pick('Повторяй только то, что нужно тебе','Review just what you need'),'✍️',isB1?route('exam'):'exam.html?module=grammar&level=a2'));
+  }
+  document.addEventListener('DOMContentLoaded',()=>{if(home()){renderHome();document.querySelector('.level-menu')?.addEventListener('click',e=>{if(e.target.closest('.level-options button'))queueMicrotask(()=>{params.set('level',level());renderHome()})});document.querySelectorAll('.nav-link').forEach(x=>x.classList.remove('active'));const logo=document.querySelector('nav .nav-logo');if(logo){logo.style.cursor='pointer';logo.setAttribute('role','link');logo.setAttribute('tabindex','0');logo.addEventListener('click',()=>location.assign('index.html?section=home&level='+level()));logo.addEventListener('keydown',e=>{if(e.key==='Enter')logo.click()})}document.addEventListener('click',e=>{if(e.target.closest('nav .nav-links .nav-link')){document.body.classList.remove('home-landing');document.getElementById('homeLanding').hidden=true}},true)}
+    if(level()==='a2'){for(const id of ['sec-verbs','sec-flashcards','sec-practice']){const section=document.getElementById(id);if(!section)continue;const label=document.createElement('label');label.className='home-lesson-filter';label.dataset.lessonFilter='true';label.textContent=pick('Уроки','Lessons');const select=document.createElement('select');select.className='phrase-select';const all=document.createElement('option');all.value='';all.textContent=pick('Все уроки','All lessons');select.append(all);for(let n=1;n<=20;n++){const opt=document.createElement('option');opt.value=String(n);opt.textContent=pick('Урок ','Lesson ')+n+' · '+(ru()?lessonLabels[n-1]:'Ελληνικά Α΄');select.append(opt)}select.value=params.get('lesson')||'';select.onchange=()=>{const url=new URL(location.href);if(select.value)url.searchParams.set('lesson',select.value);else url.searchParams.delete('lesson');url.searchParams.delete('exercise');url.searchParams.delete('verb');location.assign(url)};label.append(select);section.prepend(label)}}
+  });
+  new MutationObserver(()=>{if(home())renderHome();document.querySelectorAll('[data-lesson-filter]').forEach(label=>{const select=label.querySelector('select');label.firstChild.textContent=pick('Уроки','Lessons');select.options[0].text=pick('Все уроки','All lessons');for(let n=1;n<=20;n++)select.options[n].text=pick('Урок ','Lesson ')+n+' · '+(ru()?lessonLabels[n-1]:'Ελληνικά Α΄')})}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  window.addEventListener('popstate',()=>{if(home()||new URLSearchParams(location.search).get('section')==='home')location.reload()});
+})();
+
+/* Local navigation review: preserve the current site's sections and context. */
+(() => {
+  let cardContext=null;
+  const text=(r,e)=>lang==='ru'?r:e;
+  const currentLevel=()=>window.StudyLevel?.current()==='b1'?'b1':'a2';
+  const go=(section,lesson,from)=>{const p=new URLSearchParams({section,level:currentLevel()});if(lesson)p.set('lesson',lesson);if(from)p.set('from',from);return 'index.html?'+p};
+  function refreshLinks(){const query=new URLSearchParams(location.search),from=query.get('from'),lesson=query.get('lesson');
+    for(const id of ['verbs','flashcards','practice','phrases']){const a=document.getElementById('navContextBack-'+id);if(!a)continue;
+      if(from==='lessons'&&lesson&&id!=='verbs'){a.textContent=text('← К глаголам урока','← Back to lesson verbs');a.href=go('verbs',lesson,'lessons')}
+      else if(from==='lessons'){a.textContent=text('← К выбору урока','← Back to lessons');a.href='?section=home&level='+currentLevel()+'&view=lessons'}
+      else if(from==='verbs'){a.textContent=text('← К глаголам','← Back to verbs');a.href='?section=home&level='+currentLevel()+'&view=verbs'}
+      else {a.textContent=text('← На главную','← Home');a.href='?section=home&level='+currentLevel()}}
+    const links=document.getElementById('lessonQuickLinks');if(links){links.hidden=!lesson;if(lesson){const [cards,practice]=links.querySelectorAll('a');cards.textContent=text('Карточки урока →','Lesson flashcards →');cards.href=go('flashcards',lesson,'lessons');practice.textContent=text('Практика урока →','Lesson practice →');practice.href=go('practice',lesson,'lessons')}}
+    const btn=document.getElementById('trainCurrentCard');if(btn)btn.textContent=text('🎯 Спряжение этого глагола →','🎯 Practise this verb →');
+    const back=document.getElementById('navCardReturn');if(back)back.textContent=text('← К карточке','← Back to card');
+    const placeholder=document.querySelector('.study-level-placeholder');const pb=placeholder?.querySelector('.context-back');if(pb){pb.textContent=from==='verbs'?text('← К глаголам','← Back to verbs'):text('← На главную','← Home');pb.href='?section=home&level=b1'+(from==='verbs'?'&view=verbs':'')}
+  }
+  const oldSwitch=switchSection;
+  switchSection=function(id,opts){const result=oldSwitch(id,opts);if(id!=='practice'&&id!=='flashcards')cardContext=null;requestAnimationFrame(refreshLinks);return result};
+  function returnCard(){if(!cardContext)return;const saved=cardContext;cardContext=null;document.getElementById('navCardReturn').hidden=true;switchSection('flashcards');fcDeck=saved.deck;fcIdx=saved.index;renderFC();if(saved.revealed){fcRevealed=true;document.getElementById('fcCard').classList.add('revealed')}requestAnimationFrame(()=>window.scrollTo({top:saved.scroll,behavior:'instant'}))}
+  document.addEventListener('DOMContentLoaded',()=>{
+    for(const id of ['verbs','flashcards','practice','phrases']){const section=document.getElementById('sec-'+id);if(!section)continue;const a=document.createElement('a');a.className='context-back';a.id='navContextBack-'+id;section.prepend(a)}
+    const verbSection=document.getElementById('sec-verbs');if(verbSection){const quick=document.createElement('div');quick.id='lessonQuickLinks';quick.className='context-lesson-links';quick.hidden=true;quick.append(document.createElement('a'),document.createElement('a'));verbSection.querySelector('.context-back').after(quick)}
+    const area=document.querySelector('#sec-flashcards .fc-area');const fc=document.getElementById('fcCard');if(area&&fc){const button=document.createElement('button');button.type='button';button.id='trainCurrentCard';button.className='tool-btn context-train-card';button.onclick=()=>{const verb=fcDeck[fcIdx];if(!verb?.conj_pres)return;cardContext={deck:[...fcDeck],index:fcIdx,revealed:fcRevealed,scroll:window.scrollY};switchSection('practice');practicePool=[verb];selectedPracticeTense='mixed';document.getElementById('sec-practice').classList.add('practice-exercise-open');switchExercise('forms');document.getElementById('navCardReturn').hidden=false;window.scrollTo({top:0,behavior:'instant'})};fc.after(button)}
+    const practice=document.getElementById('sec-practice');if(practice){const button=document.createElement('button');button.type='button';button.id='navCardReturn';button.className='tool-btn context-card-return';button.hidden=true;button.onclick=returnCard;practice.prepend(button)}
+    const placeholder=document.querySelector('.study-level-placeholder');if(placeholder){const a=document.createElement('a');a.className='context-back';placeholder.prepend(a)}
+    document.addEventListener('click',event=>{const nav=event.target.closest('nav .nav-links .nav-link');if(!nav)return;cardContext=null;const back=document.getElementById('navCardReturn');if(back)back.hidden=true;const url=new URL(location.href);url.searchParams.delete('from');history.replaceState(history.state,'',url);requestAnimationFrame(refreshLinks)},true);
+    refreshLinks();
+  });
+  new MutationObserver(refreshLinks).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})();
+
+/* Local-only UX review of the verb sections. */
+(() => {
+ const tr=(ru,en)=>lang==='ru'?ru:en;
+ function summaryText(){const lesson=new URLSearchParams(location.search).get('lesson');return tr('Фильтры','Filters')+(lesson?' · '+tr('Урок ','Lesson ')+lesson:'')}
+ function makeSettings(section, content){const details=document.createElement('details');details.className='verb-ux-settings';const summary=document.createElement('summary');summary.textContent=summaryText();details.append(summary,content);const back=section.querySelector(':scope > .context-back');if(back)back.after(details);else section.prepend(details);return details}
+ function makeSet(){const label=document.createElement('label');label.className='verb-ux-field';const caption=document.createElement('span');caption.dataset.uxCaption='set';caption.textContent=tr('Набор глаголов','Verb set');const clone=document.createElement('select');clone.className='phrase-select';const original=document.getElementById('learningSet');const sync=()=>{clone.replaceChildren(...[...original.options].map(o=>o.cloneNode(true)));clone.value=original.value};sync();new MutationObserver(sync).observe(original,{childList:true,subtree:true,attributes:true});clone.addEventListener('change',()=>{original.value=clone.value;setLearningSet(clone.value);document.querySelectorAll('.verb-ux-field select').forEach(e=>{if(e.dataset.uxSet==='1')e.value=clone.value})});clone.dataset.uxSet='1';label.append(caption,clone);return label}
+ function wrapExisting(el,captionRu,captionEn){const label=document.createElement('label');label.className='verb-ux-field';const caption=document.createElement('span');caption.textContent=tr(captionRu,captionEn);caption.dataset.uxRu=captionRu;caption.dataset.uxEn=captionEn;label.append(caption,el);return label}
+ document.addEventListener('DOMContentLoaded',()=>{
+   document.getElementById('trainCurrentCard')?.remove();
+   const header=document.querySelector('.wrap > header');if(header)header.classList.add('verb-ux-original-header');
+   const verbs=document.getElementById('sec-verbs'), verbTools=verbs?.querySelector('.verb-tools');
+   if(verbs&&verbTools){const inner=document.createElement('div');inner.className='verb-ux-fields';inner.append(makeSet());const lesson=verbs.querySelector('.home-lesson-filter');if(lesson)inner.append(lesson);const group=document.getElementById('verbGroup'),trans=document.getElementById('verbTranslation');if(group)inner.append(wrapExisting(group,'Тип глагола','Verb type'));if(trans)inner.append(wrapExisting(trans,'Перевод','Translation'));const details=makeSettings(verbs,inner);const quick=verbs.querySelector('#lessonQuickLinks');if(quick&&!quick.hidden)quick.after(details)}
+   const cards=document.getElementById('sec-flashcards'),area=cards?.querySelector('.fc-area');
+   if(cards&&area){const bar=area.querySelector('.flash-tools'),contents=document.getElementById('fcFilterContent'),lesson=cards.querySelector('.home-lesson-filter');if(bar&&contents){const details=document.createElement('details');details.className='verb-ux-settings card-ux-settings';const summary=document.createElement('summary');summary.textContent=summaryText();const choices=document.createElement('div');choices.className='card-ux-choices';if(lesson)choices.append(lesson);choices.append(makeSet());bar.before(choices,details);summary.textContent=tr('Дополнительные настройки','More options');details.append(summary,bar);const topic=document.getElementById('flashTopic');if(topic)contents.prepend(wrapExisting(topic,'Тема','Topic'));const shuffle=area.querySelector('.fc-shuffle-btn');if(shuffle)contents.append(shuffle)}const nav=area.querySelector('.fc-navigation'),marks=area.querySelector('.fc-marks');if(nav&&marks)marks.before(nav);const count=document.getElementById('fcCounter');if(count)count.hidden=true}
+   const practice=document.getElementById('sec-practice');if(practice){const inner=document.createElement('div');inner.className='verb-ux-fields';inner.append(makeSet());const lesson=practice.querySelector('.home-lesson-filter');if(lesson)inner.append(lesson);makeSettings(practice,inner)}
+ });
+ new MutationObserver(()=>{document.querySelectorAll('.verb-ux-settings>summary').forEach(x=>x.textContent=x.parentElement.classList.contains('card-ux-settings')?tr('Дополнительные настройки','More options'):summaryText());document.querySelectorAll('[data-ux-caption="set"]').forEach(x=>x.textContent=tr('Набор глаголов','Verb set'));document.querySelectorAll('[data-ux-ru]').forEach(x=>x.textContent=lang==='ru'?x.dataset.uxRu:x.dataset.uxEn)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})();
+/* Local preview of suggested practice improvements. */
+(()=>{
+ const pick=(ru,en)=>lang==='ru'?ru:en;
+ const supported={food:'food',travel:'travel',shopping:'shopping',health:'doctor',doctor:'doctor',hotel:'hotel',visa:'visa',lost:'lost',work:'work',social:'social',daily:'daily'};
+ let timer=null,end=0,count=0;
+ document.addEventListener('DOMContentLoaded',()=>{
+  const area=document.querySelector('#sec-flashcards .fc-area');
+  if(area){
+   const panel=document.createElement('div');panel.className='quick-round';
+   const button=document.createElement('button');button.type='button';button.className='tool-btn';
+   const status=document.createElement('span');status.setAttribute('aria-live','polite');
+   const update=()=>{button.textContent=timer?pick('Остановить','Stop'):pick('Быстрый раунд · 1 мин','Quick round · 1 min');};
+   const stop=(finished=false)=>{clearInterval(timer);timer=null;status.textContent=finished?pick(`Время вышло · отмечено ${count}`,`Time is up · marked ${count}`):'';update();};
+   button.onclick=()=>{if(timer){stop();return}count=0;end=Date.now()+60000;status.textContent='1:00';timer=setInterval(()=>{const s=Math.max(0,Math.ceil((end-Date.now())/1000));status.textContent=`0:${String(s).padStart(2,'0')}`;if(!s)stop(true)},250);update();};
+   for(const id of ['fcKnownBtn','markDifficultBtn'])document.getElementById(id)?.addEventListener('click',()=>{if(timer)count++});
+   panel.append(button,status);area.querySelector('.fc-marks')?.after(panel);update();
+   const example=document.createElement('div');example.className='verb-example-game';const launch=document.createElement('button');launch.type='button';launch.className='tool-btn';launch.textContent=pick('Глагол в предложении','Verb in a sentence');const game=document.createElement('div');game.hidden=true;launch.onclick=()=>{const v=fcDeck[fcIdx],item=v&&FC_EXAMPLES[v.greek];game.replaceChildren();game.hidden=false;if(!item){game.textContent=pick('Для этого глагола задание пока готовится.','An example for this verb is coming soon.');return}const prompt=document.createElement('p');prompt.textContent=pick('Выбери перевод: ','Choose the translation: ')+item.gr;game.append(prompt);const key=lang==='ru'?'ru':'en';const options=[item,...Object.values(FC_EXAMPLES).filter(x=>x.gr!==item.gr&&x[key]!==item[key]).sort(()=>Math.random()-.5).slice(0,2)].sort(()=>Math.random()-.5);const feedback=document.createElement('p');feedback.setAttribute('aria-live','polite');options.forEach(choice=>{const answer=document.createElement('button');answer.type='button';answer.className='tool-btn';answer.textContent=choice[key];answer.onclick=()=>{feedback.textContent=choice===item?pick('Верно!','Correct!'):pick('Попробуй ещё раз','Try again');};game.append(answer)});game.append(feedback)};example.append(launch,game);panel.after(example);for(const id of ['fcPrevBtn','fcNextBtn','fcKnownBtn','markDifficultBtn'])document.getElementById(id)?.addEventListener('click',()=>{game.hidden=true});
+   document.addEventListener('visibilitychange',()=>{if(timer&&document.hidden)stop()});
+  }
+  const phrases=document.getElementById('sec-phrases');
+  if(phrases){
+   const button=document.createElement('button');button.className='phrase-practice-link tool-btn';button.type='button';button.textContent=pick('Тренировать фразы →','Practise these phrases →');
+   const info=document.createElement('p');info.className='phrase-practice-note';info.textContent=pick('Попробуй фразы в похожей ситуации','Try the phrases in a related situation');
+   phrases.querySelector('.phrases-controls')?.after(info,button);
+   const sync=()=>{const cat=supported[document.getElementById('phraseSelect').value||phraseCategory];button.hidden=!cat;info.hidden=!cat;};
+   document.getElementById('phraseSelect').addEventListener('change',sync);sync();
+   const back=document.createElement('button');back.type='button';back.className='tool-btn phrase-return';back.hidden=true;back.textContent=pick('← К фразам','← Back to phrases');document.getElementById('ex-situation').prepend(back);
+   back.onclick=()=>{back.hidden=true;switchSection('phrases');window.scrollTo({top:0,behavior:'instant'});};
+   button.onclick=()=>{const cat=supported[document.getElementById('phraseSelect').value||phraseCategory];if(!cat)return;switchSection('practice');openPracticeExercise('situation');situationCategory=cat;initSituation();back.hidden=false;};
+  }
+ });
+})();

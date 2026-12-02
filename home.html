@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f1e9">
+
+<title>GreekMaster — греческий для жизни и экзамена</title>
+<style>
+/* ═══ Шрифты проекта ═══ */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf) format('truetype')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf) format('truetype')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf) format('truetype')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:800;font-display:swap;src:url(assets/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZg.ttf) format('truetype')}
+@font-face{font-family:'Noto Serif';font-style:normal;font-weight:700;font-stretch:normal;font-display:swap;src:url(assets/fonts/ga6iaw1J5X9T9RW6j9bNVls-hfgvz8JcMofYTa32J4wsL2JAlAhZT1ejwA.ttf) format('truetype')}
+
+/* ═══ Токены — копия из style.css, без изменений ═══ */
+:root{
+  color-scheme: only light;
+  --bg: #f4f1e9;
+  --surface: rgba(255,255,255,0.88);
+  --surface-strong: #fffdf8;
+  --surface-hover: rgba(13,94,175,0.08);
+  --border: rgba(13,94,175,0.18);
+  --accent: #0d5eaf;
+  --accent2: #247fc5;
+  --copper: #b87333;
+  --text: #17324d;
+  --muted: #63778a;
+  --correct: #237a57;
+  --wrong: #bd4c4c;
+  --radius: 20px;
+  --shadow: 0 18px 48px rgba(30,65,96,0.12);
+  --nav-h: 62px;
+}
+html[data-theme="dark"]{
+  color-scheme: dark;
+  --bg: #101a27;
+  --surface: rgba(27,42,57,.94);
+  --surface-strong: #1c2b3b;
+  --surface-hover: rgba(103,181,235,.12);
+  --border: rgba(126,190,235,.22);
+  --accent: #5eb2eb;
+  --accent2: #82caf5;
+  --copper: #d49a61;
+  --text: #eef6fb;
+  --muted: #a9bbc9;
+  --correct: #79d5a5;
+  --wrong: #ff9a9a;
+  --shadow: 0 18px 48px rgba(0,0,0,.26);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(circle at 8% 6%,rgba(13,94,175,.07),transparent 36%),
+    radial-gradient(circle at 92% 94%,rgba(184,115,51,.07),transparent 34%);
+  color:var(--text);
+  font:15px/1.6 'Inter',sans-serif;
+  min-height:100vh;
+}
+html[data-theme="dark"] body{
+  background-image:
+    radial-gradient(circle at 10% 8%,rgba(50,128,184,.23),transparent 34%),
+    radial-gradient(circle at 88% 90%,rgba(30,82,126,.18),transparent 32%);
+}
+button,a{font:inherit;color:inherit;cursor:pointer;border:0;background:none;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+img{max-width:100%;display:block}
+
+/* ═══ Каркас ═══ */
+.app{display:flex;flex-direction:column;min-height:100vh}
+.topbar{
+  display:flex;align-items:center;gap:10px;
+  padding:10px 16px;padding-top:max(10px,env(safe-area-inset-top));
+  border-bottom:1px solid var(--border);
+  background:var(--surface);backdrop-filter:blur(10px);
+  position:sticky;top:0;z-index:30;
+}
+.brand{display:flex;align-items:center;gap:7px;font-weight:700;font-size:14px}
+.brand .flag{font-size:17px}
+.spacer{flex:1}
+.ibtn{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:17px;color:var(--muted)}
+.ibtn:hover{background:var(--surface-hover);color:var(--text)}
+main{flex:1;width:100%;max-width:760px;margin:0 auto;padding:18px 16px calc(var(--nav-h) + 34px)}
+
+/* ═══ Навигация ═══ */
+.nav{
+  position:fixed;left:0;right:0;bottom:0;z-index:30;
+  height:calc(var(--nav-h) + env(safe-area-inset-bottom));
+  padding-bottom:env(safe-area-inset-bottom);
+  display:flex;background:var(--surface-strong);
+  border-top:1px solid var(--border);
+}
+.nav button{
+  flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:3px;font-size:10.5px;color:var(--muted);min-height:44px;line-height:1.25;
+}
+.nav button .ni{font-size:19px;line-height:1}
+.nav button[aria-current="page"]{color:var(--accent);font-weight:700}
+
+/* ═══ Герой ═══ */
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.5px;color:var(--copper)}
+h1{
+  font-size:clamp(28px,6vw,54px);font-weight:800;line-height:1.2;margin:6px 0 8px;
+  background:linear-gradient(120deg,var(--accent) 12%,var(--accent2) 62%,var(--copper));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.slogan{font-size:16px;color:var(--muted);line-height:1.55}
+.hero-img{
+  border-radius:var(--radius);margin:14px 0 0;border:1px solid var(--border);
+  box-shadow:var(--shadow);width:100%;height:auto;
+}
+
+/* ═══ Уровень ═══ */
+.levels{display:flex;align-items:center;gap:8px;margin:18px 0 14px;flex-wrap:wrap}
+.levels>span{font-size:13px;font-weight:600;color:var(--muted)}
+.lvl{
+  min-height:40px;padding:0 20px;border-radius:100px;border:1px solid var(--border);
+  background:var(--surface);font-size:14px;font-weight:700;color:var(--muted);
+}
+.lvl[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.lvl.soon{opacity:.6}
+
+/* ═══ Единственная акцентная кнопка ═══ */
+.cta{
+  display:flex;align-items:center;justify-content:center;gap:9px;width:100%;
+  min-height:56px;border-radius:var(--radius);background:var(--accent);color:#fff;
+  font-size:17px;font-weight:700;box-shadow:var(--shadow);
+}
+.cta:hover{background:var(--accent2)}
+.cta-note{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+
+/* ═══ Карточки ═══ */
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+.sec-title{font-size:11px;font-weight:700;letter-spacing:1.5px;color:var(--muted);margin:26px 0 10px}
+
+.prog-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+.prog-top b{font-size:15px}
+.prog-val{font-size:24px;font-weight:800;line-height:1}
+.bar{height:10px;border-radius:100px;background:var(--surface-hover);overflow:hidden;border:1px solid var(--border)}
+.bar i{display:block;height:100%;border-radius:100px;transition:width .4s ease}
+.zone-ok .prog-val{color:var(--correct)}
+.zone-ok .bar i{background:var(--correct)}
+.zone-mid .prog-val{color:var(--copper)}
+.zone-mid .bar i{background:var(--copper)}
+.zone-low .prog-val{color:var(--wrong)}
+.zone-low .bar i{background:var(--wrong)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:10px}
+.legend i{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:5px}
+.prog-facts{display:flex;gap:18px;margin-top:12px;flex-wrap:wrap}
+.prog-facts div{font-size:13px;color:var(--muted)}
+.prog-facts strong{display:block;font-size:19px;font-weight:700;color:var(--text)}
+.next-step{
+  margin-top:12px;padding-top:12px;border-top:1px solid var(--border);
+  font-size:13.5px;color:var(--muted);
+}
+.next-step b{color:var(--text)}
+
+/* ═══ Олимп ═══ */
+.olympus{
+  display:flex;align-items:center;gap:14px;width:100%;text-align:left;
+  background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--copper);
+  border-radius:var(--radius);padding:14px 16px;margin-top:12px;
+}
+.olympus:hover{background:var(--surface-hover)}
+.olympus img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none;border:1px solid var(--border)}
+.olympus b{display:block;font-size:15px}
+.olympus small{color:var(--muted);font-size:13px}
+.olympus .arrow{margin-left:auto;color:var(--copper);font-size:18px}
+
+/* ═══ Разделы ═══ */
+.grid{display:grid;gap:10px}
+@media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+.tile{
+  display:flex;align-items:center;gap:13px;text-align:left;width:100%;
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:14px;min-height:72px;
+}
+.tile:hover{border-color:var(--accent);background:var(--surface-hover)}
+.tile .ti{width:44px;height:44px;border-radius:14px;flex:none;display:grid;place-items:center;font-size:21px;background:var(--surface-hover)}
+.tile .tc{flex:1;min-width:0}
+.tile strong{display:block;font-size:15px;line-height:1.3}
+.tile small{color:var(--muted);font-size:13px;line-height:1.45;display:block;margin-top:2px}
+.tile .ta{color:var(--muted);font-size:17px;flex:none}
+
+/* ═══ Диалог ═══ */
+.scrim{position:fixed;inset:0;background:rgba(23,50,77,.5);z-index:60;display:none;align-items:flex-end;justify-content:center}
+.scrim.open{display:flex}
+html[data-theme="dark"] .scrim{background:rgba(0,0,0,.6)}
+.sheet{
+  background:var(--surface-strong);width:100%;max-width:560px;
+  border-radius:var(--radius) var(--radius) 0 0;
+  padding:18px 18px calc(22px + env(safe-area-inset-bottom));
+  max-height:88vh;overflow:auto;box-shadow:var(--shadow);
+}
+@media(min-width:600px){.scrim{align-items:center;padding:20px}.sheet{border-radius:var(--radius)}}
+.sheet-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:4px}
+.sheet-top h2{font-size:20px;font-weight:700}
+.sheet p.hint{color:var(--muted);font-size:13px;margin-bottom:14px}
+
+/* Покровители с кольцами */
+.gods{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(min-width:460px){.gods{grid-template-columns:repeat(4,1fr)}}
+.god{text-align:center;font-size:11px;color:var(--muted);line-height:1.3}
+.god .ring{position:relative;width:100%;aspect-ratio:1;margin-bottom:6px}
+.god .ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.god .ring img{
+  position:absolute;inset:12%;width:76%;height:76%;
+  border-radius:50%;object-fit:cover;
+}
+.god .pct{display:block;font-weight:700;color:var(--text);font-size:12px}
+.god .nm{display:block;font-size:10.5px}
+.god.dim img{filter:grayscale(1);opacity:.45}
+
+/* Настройки */
+.set{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--border)}
+.set:last-of-type{border-bottom:0}
+.set b{font-size:15px;display:block}
+.set small{color:var(--muted);font-size:13px;display:block;margin-top:1px}
+.sw{width:50px;height:30px;border-radius:100px;background:var(--border);position:relative;flex:none;transition:background .2s}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:var(--surface-strong);transition:transform .2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.sw[aria-checked="true"]{background:var(--accent)}
+.sw[aria-checked="true"]::after{transform:translateX(20px)}
+
+/* ═══ Компьютер ═══ */
+@media(min-width:900px){
+  .app{flex-direction:row}
+  .side{
+    width:224px;flex:none;position:sticky;top:0;height:100vh;
+    padding:18px 12px;border-right:1px solid var(--border);
+    display:flex;flex-direction:column;gap:16px;background:var(--surface);
+  }
+  .side .topbar{position:static;border:0;background:none;padding:0 6px;backdrop-filter:none}
+  .nav{position:static;height:auto;flex-direction:column;border:0;background:none;padding:0;gap:3px}
+  .nav button{flex:none;flex-direction:row;justify-content:flex-start;gap:12px;font-size:14.5px;padding:11px 13px;border-radius:14px;line-height:1.3}
+  .nav button[aria-current="page"]{background:var(--surface-hover)}
+  .nav button .ni{font-size:17px}
+  .content{flex:1;min-width:0}
+  main{padding:28px 32px 56px}
+  .mobile-only{display:none}
+}
+@media(max-width:899px){.side{display:none}}
+
+.flag-note{margin-top:26px;padding:13px 15px;border-radius:14px;border:1px dashed var(--border);color:var(--muted);font-size:12.5px;line-height:1.55}
+.flag-note a{color:var(--accent);text-decoration:underline}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.text-link{font-size:14px;color:var(--accent);text-decoration:underline;text-underline-offset:3px;padding:5px 0}.footer-actions{display:flex;flex-wrap:wrap;gap:14px;margin:6px 0 10px}.profile-avatar{width:38px;height:38px;object-fit:contain;background:var(--surface-strong);border-radius:50%;border:1px solid var(--border)}.skill-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}.skill-item{padding:10px 0}.skill-item strong{display:block;font-size:23px;margin:4px 0;color:var(--text)}.skill-item small{font-size:13px;color:var(--muted)}.skill-item.low strong,.skill-item.low small{color:var(--wrong)}.skill-item.good small{color:var(--correct)}.bar{border:0}.bar i{background:var(--accent)}.skill-item.low .bar i{background:var(--wrong)}.skill-item.good .bar i{background:var(--correct)}#welcomeDialog{margin:auto;width:min(520px,calc(100% - 28px));max-height:90vh;overflow-y:auto;border:1px solid var(--border);border-radius:20px;padding:24px;background:var(--surface-strong);color:var(--text)}#welcomeDialog::backdrop{background:rgba(23,50,77,.5)}.welcome-hermes{height:130px;width:100%;object-fit:contain;margin:10px 0}.welcome-copy{color:var(--muted);margin:12px 0 18px;font-size:15px}.choice-list{display:grid;gap:10px;margin-bottom:18px}.choice{padding:13px;border:1px solid var(--border);border-radius:14px;text-align:left;background:var(--surface)}.choice[aria-pressed=true],.avatar-choice[aria-pressed=true]{border:2px solid var(--accent);background:var(--surface-hover)}.choice small{display:block;color:var(--muted);font-size:13px}.avatar-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 20px}.avatar-choice{padding:9px;border:1px solid var(--border);border-radius:14px;background:var(--surface);font-size:13px}.avatar-choice img{width:100%;height:110px;object-fit:contain}.welcome-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:16px}.welcome-actions .cta{width:auto;padding:0 20px;font-size:15px;min-height:46px}.hint-line{font-size:13px;color:var(--muted);margin-top:14px}.god .ring img{object-fit:contain;border-radius:0}.god .nm{font-size:12px}.god .ring{max-width:100px;margin:auto}.status-message{color:var(--wrong)}
+
+body{font-size:17px}.local-tag{padding:5px 16px;text-align:center;background:var(--text);color:var(--surface-strong);font-size:12px}.route-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}.route-head h1{font-size:32px;margin:0;color:var(--text);background:none;-webkit-text-fill-color:var(--text)}.back-link{display:inline-block;color:var(--accent);font-size:16px;margin-bottom:18px}.tile strong{font-size:18px}.tile small{font-size:15px}.tile{min-height:88px}.sec-title{font-size:13px}.home-title{font-size:34px;letter-spacing:-1px}.home-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}.home-top img{height:80px;width:70px;object-fit:contain}.home-top h1{font-size:32px}.countdown{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px;margin-bottom:18px;color:var(--accent);font-size:18px}.countdown strong{font-size:26px}.session-title{font-size:22px;line-height:1.35;margin-bottom:8px}.training-card{padding:22px;margin-bottom:24px}.training-card .cta{margin-top:16px}.training-card .text-link{display:block;margin:10px auto 0}.skill-grid{gap:12px 24px}.skill-item span{font-size:17px}.skill-item strong{font-size:26px}.prog-top b{font-size:22px}.subtle{font-size:15px;color:var(--muted)}.mini-label{font-size:13px;color:var(--copper)}.toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px}.toolbar select,.field{font:inherit;background:var(--surface-strong);color:var(--text);border:1px solid var(--border);padding:12px;border-radius:12px;max-width:100%;width:100%}.toolbar label{flex:1;min-width:180px}.tool-button{padding:11px 16px;border:1px solid var(--border);border-radius:12px;background:var(--surface);font-size:16px}.exercise-card{padding:24px}.exercise-card h2{font-size:26px;margin:15px 0}.answer-list{display:grid;gap:12px;margin:20px 0}.answer-list button,.answer-list a{padding:14px;border:1px solid var(--border);border-radius:12px;text-align:left;background:var(--surface);font-size:18px}.answer-list button:disabled{opacity:.6;cursor:default}.feedback{min-height:30px;font-size:17px;margin:15px 0}.flashcard{text-align:center;min-height:260px;display:grid;align-content:center;gap:20px}.flashcard h2{font-size:32px}.flashcard p{font-size:22px}.word-row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--border);font-size:18px}.word-row:last-child{border:0}.word-row small{color:var(--muted);font-size:16px}.breadcrumb{font-size:15px;color:var(--muted);margin:0 0 15px}.word-form{display:grid;gap:12px}.word-form label{display:grid;gap:6px}.dialog-form{display:grid;gap:14px;margin-top:18px}.dialog-form input{font:inherit;padding:12px;background:var(--surface-strong);color:var(--text);border:1px solid var(--border);border-radius:10px}.welcome-copy{font-size:18px}.choice{font-size:18px;padding:16px}.welcome-actions .cta{font-size:18px}.hero-img,.slogan{display:none}.nav button{font-size:13px}.nav button .ni{font-size:22px}.cards-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}.save-pill{font-size:13px;color:var(--muted)}.saved-word{padding:12px 0;border-bottom:1px solid var(--border)}.saved-word strong{font-size:19px}.saved-word span{display:block;color:var(--muted)}.goal-controls{display:flex;gap:10px;align-items:center}.goal-controls select{font:inherit;background:var(--surface);border:1px solid var(--border);border-radius:12px;color:var(--text);padding:9px}.main-footer{display:flex;gap:18px;flex-wrap:wrap;margin-top:24px;padding-top:16px;border-top:1px solid var(--border)}.result-actions{display:grid;gap:12px}.form-hint{margin-bottom:20px;font-size:15px;color:var(--muted)}.god-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.god-grid img{height:120px;width:100%;object-fit:contain}.god-grid p{text-align:center}.local-placeholder{padding:22px;font-size:18px}button:disabled{cursor:default}.card a:not(.tile){color:var(--accent)}
+@media(min-width:900px){.nav button{font-size:16px}.skill-grid{grid-template-columns:repeat(4,1fr)}main{max-width:940px}.grid{grid-template-columns:1fr 1fr}.side{width:210px}}
+@media(max-width:600px){.home-top h1{font-size:29px}.home-top img{width:55px;height:65px}.prog-top b{font-size:21px}.route-head h1{font-size:29px}.nav button{font-size:11px}.countdown{font-size:16px}.countdown strong{font-size:23px}.training-card{padding:18px}.skill-grid{gap:10px 24px}.skill-item{padding:8px 0}.local-tag{font-size:11px}.flashcard{min-height:220px}.exercise-card{padding:18px}.avatar-choice img{height:90px}#welcomeDialog{padding:20px}.welcome-hermes{height:95px}.welcome-actions .cta{width:100%}.choice-list{margin-top:18px}}
+
+.home-hero{margin-bottom:24px}.home-hero h1{font-size:clamp(30px,4.2vw,52px);line-height:1.15;max-width:900px;margin:12px 0 22px}.home-hero-image{display:block;width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--border)}.home-hero-slogan{font-size:clamp(18px,2vw,24px);line-height:1.45;color:var(--muted);margin:20px 0 0}.olympus img{width:64px;height:76px;object-fit:contain;object-position:center;border:0;border-radius:0}.olympus{gap:18px;padding:18px 22px}.olympus b{font-size:20px}.olympus small{display:block;font-size:16px;margin-top:8px}
+</style>
+</head>
+<body>
+
+<div class="app">
+  <aside class="side">
+    <div class="topbar">
+      <div class="brand"><span class="flag">🇬🇷</span> ελληνικά <span id="sideLvl">A2</span></div>
+    </div>
+    <nav class="nav" id="navDesk" aria-label="Разделы"></nav>
+    <div style="margin-top:auto;display:flex;gap:6px">
+      <button class="ibtn avatar-button" data-action="profile" aria-label="Мой персонаж и аккаунт"><img class="profile-avatar" src="assets/olympus/characters/apprentice.png" alt="Твой персонаж"></button><button class="ibtn" data-action="settings" aria-label="Настройки">⚙️</button>
+      <button class="ibtn" data-action="theme" aria-label="Тёмная тема" id="themeDesk">🌙</button>
+    </div>
+  </aside>
+
+  <div class="content">
+    <header class="topbar mobile-only">
+      <div class="brand"><span class="flag">🇬🇷</span> ελληνικά <span id="topLvl">A2</span></div>
+      <div class="spacer"></div>
+      <button class="ibtn" data-action="theme" aria-label="Тёмная тема" id="themeMob">🌙</button>
+      <button class="ibtn avatar-button" data-action="profile" aria-label="Мой персонаж и аккаунт"><img class="profile-avatar" src="assets/olympus/characters/apprentice.png" alt="Твой персонаж"></button><button class="ibtn" data-action="settings" aria-label="Настройки">⚙️</button>
+    </header>
+
+    <main>
+      <p class="eyebrow">GREEK MASTER</p>
+      <h1>Греческий для жизни и экзамена</h1>
+      <p class="slogan">Подготовься к экзамену по греческому быстрее с GreekMaster.</p>
+      <img class="hero-img" src="assets/preview/cyprus-campus-levels.jpg" alt="Люди с документами на Кипре">
+
+      <div class="levels" role="group" aria-label="Выберите уровень">
+        <span>Ваш уровень</span>
+        <button class="lvl" aria-pressed="true" data-level="A2">A2</button>
+        <button class="lvl soon" aria-pressed="false" data-level="B1">B1</button>
+      </div>
+
+      <button class="cta" data-action="training">Начать тренировку</button>
+      <p class="cta-note" id="trainingNote">Короткая практика · без обязательной регистрации</p>
+
+      <p class="sec-title" id="progressTitle">ВАШИ ЗНАНИЯ</p>
+      <section class="card" aria-label="Прогресс знаний"><div class="prog-top"><b id="progressHeading">Результаты проверок A2</b></div><div class="skill-grid" id="skillGrid"></div></section>
+      <button class="olympus" data-action="olympus">
+        <img src="assets/preview/gods/hermes.png" alt="">
+        <span>
+          <b>Мой Олимп</b>
+          
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </button>
+
+      <p class="sec-title">РАЗДЕЛЫ</p>
+      <div class="grid" id="tiles"></div>
+
+      <div class="flag-note"><p id="saveMessage">Прогресс сохраняется в этом браузере.</p><div class="footer-actions"><button class="text-link" data-action="profile">Про аккаунт</button><button class="text-link" data-action="onboarding">Знакомство с Гермесом</button><a href="/">Текущая главная</a></div><p>Альтернативная главная · учебные результаты не являются официальной оценкой экзамена.</p></div>
+    </main>
+
+    <nav class="nav mobile-only" id="navMob" aria-label="Разделы"></nav>
+  </div>
+</div>
+
+<div class="scrim" id="olympusScrim" role="dialog" aria-modal="true" aria-label="Мой Олимп">
+  <div class="sheet">
+    <div class="sheet-top">
+      <h2>Мой Олимп</h2>
+      <button class="ibtn" data-action="close" aria-label="Закрыть">✕</button>
+    </div>
+    <p class="hint">Боги отмечают учебные достижения. Персонаж остаётся в аватаре. Коллекция не заменяет оценку знаний; уже полученные награды сохраняются.</p>
+    <div class="gods" id="gods"></div>
+  </div>
+</div>
+
+<div class="scrim" id="setScrim" role="dialog" aria-modal="true" aria-label="Настройки">
+  <div class="sheet">
+    <div class="sheet-top">
+      <h2>Настройки</h2>
+      <button class="ibtn" data-action="close" aria-label="Закрыть">✕</button>
+    </div>
+    <p class="hint">Предпочтения этой альтернативной страницы. Настройки упражнений пока меняются в самом тренажёре.</p>
+    <div id="sets"></div>
+  </div>
+</div>
+
+<dialog id="welcomeDialog" aria-label="Знакомство с Гермесом"><div class="sheet-top"><h2 id="welcomeTitle"></h2><button class="ibtn" data-action="dismiss-welcome" aria-label="Закрыть">✕</button></div><div id="welcomeBody"></div></dialog>
+<script src="home-data.js"></script>
+<script src="home.js?v=20261202-links2"></script>
+</body>
+</html>

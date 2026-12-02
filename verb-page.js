@@ -70,13 +70,13 @@ function renderVerbPage(){
     if(v.impersonal)person=pageLang==='ru'?'Безличная форма':'Impersonal form';
     const present=v.conj_pres[i] || '—', past=v.conj_past[i] || '—', future=v.conj_fut[i] || '—';
     const speech=[person,present,past,future].filter(form=>form!=='—').join('|');
-    return `<tr><td class="td-person">${person}<span class="person-translation"> — ${v.impersonal?'—':pageLang==='ru'?['я','ты','он / она','мы','вы','они'][i]:['I','you','he / she','we','you','they'][i]}</span></td><td data-label="${pageT('pres_t')}">${present}</td><td data-label="${pastLabel}">${past}</td><td data-label="${pageT('fut_t')}">${future}</td><td class="td-listen"><button class="audio-btn row-audio" title="${pageT('listen_row')}" aria-label="${pageT('listen_row')}" data-speech="${speech}">🔊 <span>${pageT('listen')}</span></button></td></tr>`;
+    return `<tr><td class="td-person">${person}<span class="person-translation"> — ${pageLang==='ru'?['я','ты','он / она','мы','вы','они'][i]:['I','you','he / she','we','you','they'][i]}</span></td><td data-label="${pageT('pres_t')}">${present}</td><td data-label="${pastLabel}">${past}</td><td data-label="${pageT('fut_t')}">${future}</td><td class="td-listen"><button class="audio-btn row-audio" title="${pageT('listen_row')}" aria-label="${pageT('listen_row')}" data-speech="${speech}">🔊 <span>${pageT('listen')}</span></button></td></tr>`;
   }).join('');
   document.getElementById('verbDetail').innerHTML=`
     <header class="verb-detail-head"><div><h1>${v.greek} <button class="audio-btn" id="headAudio" aria-label="${pageT('fc_audio')}">🔊</button></h1><p>${translation}</p></div></header>
     <a class="tool-btn verb-practice-link" href="index.html?section=practice&exercise=forms&verb=${encodeURIComponent(v.id)}">${pageLang==='ru'?'Тренировать формы':'Practice forms'} →</a>
     <div class="verb-badges"><span>${group}</span>${v.irregular?`<span>${pageT('irregular_label')}</span>`:''}</div>
-    ${!v.impersonal&&[v.conj_pres,v.conj_fut,...(v.aoristSupported?[v.conj_past]:[])].some(forms=>forms.some(form=>!form))?`<p class="tense-note">${pageT('forms_unavailable')}</p>`:''}
+    ${[v.conj_pres,v.conj_fut,...(v.aoristSupported?[v.conj_past]:[])].some(forms=>forms.some(form=>!form))?`<p class="tense-note">${pageT('forms_unavailable')}</p>`:''}
     <details class="verb-sound-settings"><summary>🔊 ${pageLang==='ru'?'Настройки звука':'Audio settings'}</summary><div class="speech-speed"><span>${pageT('audio_speed')}</span><button class="tool-btn speech-speed-btn" data-speed="slow">${pageT('audio_slow')}</button><button class="tool-btn speech-speed-btn" data-speed="normal">${pageT('audio_normal')}</button></div>
     </details><div class="tbl-wrap"><table class="conjugation-table"><thead><tr><th></th><th>${pageT('pres_t')}</th><th>${pastLabel}</th><th>${pageT('fut_t')}</th><th>${pageT('listen')}</th></tr></thead><tbody>${rows}</tbody></table></div>`;
   document.getElementById('headAudio').onclick=e=>speakPageGreek(v.greek,e);

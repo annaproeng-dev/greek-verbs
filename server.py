@@ -23,7 +23,18 @@ class Handler(SimpleHTTPRequestHandler, AuthHandler):
     def end_headers(self):
         if urlsplit(self.path).path != '/api/auth':
             self.send_header('Cache-Control', 'no-cache')
+        page = urlsplit(self.path).path
         for key, value in SECURITY_HEADERS.items():
+            if page == '/archetypes.html':
+                if key == 'X-Frame-Options':
+                    value = 'SAMEORIGIN'
+                elif key == 'Content-Security-Policy':
+                    value = value.replace("frame-ancestors 'none'", "frame-ancestors 'self'")
+            elif page == '/assessment.html':
+                if key == 'Permissions-Policy':
+                    value = value.replace('microphone=()', 'microphone=(self)')
+                elif key == 'Content-Security-Policy':
+                    value = value.replace("media-src 'self'", "media-src 'self' blob:")
             self.send_header(key, value)
         super().end_headers()
 
