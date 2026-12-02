@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-24",
+  "url": "https://greekmaster.com/",
+  "status": "published-and-verified",
+  "counts": {
+    "core": 112,
+    "additional": 84,
+    "total": 196,
+    "contextSituations": 202
+  },
+  "backup": "/var/backups/greek-vocabulary-before.1jpUij",
+  "files": {
+    "data.js": "653f5fd15398bca87bc4298873ef6a6eafe8825f7cf87b341db8fcd3d08d4e7c",
+    "app.js": "17b7882fd98a138fc63b48769435e148c56aabced7d183d71fe80b72bd7f0fd7",
+    "index.html": "38ec6b3c91dbe34e33eff1630b6c1a32808b4dc203b22b01ae5a03e884ec6fe7",
+    "style.css": "dfc1b38b435abf3b17de10baf02beb7ef87dded99a43fa80cb62d4b226b0bb60",
+    "verb-page.js": "e81162650e4189f80fe784007f8da0dc1b0986af92aa7b8067e7c7565e22f6af",
+    "verb.html": "9e8fe5da2a9e44ac7098ee23c2d22150e147ab1956343cf0cf14602b826ef0e8",
+    "same-person.js": "828f1ef5f5aa355608205b8385b77add3197c74fc896c6bdc4b25d60e7b7fb1d",
+    "server.py": "77db7fc9336700ee58faa532dfe5d44af30e0313cdedbb2a0fd72ab76bc24d73"
+  },
+  "audioFiles": 202,
+  "verification": [
+    "release vocabulary and learning-set tests",
+    "HTTP hashes match published files",
+    "browser verified both sets, new situations and κρατάω",
+    "contextual M4A audio returns 200 audio/mp4"
+  ],
+  "deferred": "New flashcard design and picture exercises are deferred to the next session.",
+  "sourceNote": "Release replays only vocabulary changes on the production baseline. Workspace has other unpublished changes; do not deploy the entire workspace without reconciling them."
+}

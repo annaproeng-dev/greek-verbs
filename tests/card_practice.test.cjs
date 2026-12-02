@@ -1,0 +1,22 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const elements=new Map();
+const el=id=>{if(!elements.has(id))elements.set(id,{id,value:'all',textContent:'',hidden:false,dataset:{},className:'',classList:{add(){},remove(){},toggle(){},contains(){return false}},setAttribute(){},removeAttribute(){},appendChild(){},replaceChildren(){},querySelector(){return null},querySelectorAll(){return []}});return elements.get(id)};
+const scope=vm.createContext({assert,console,URL,location:{href:'http://localhost:8000/?section=flashcards',search:'?section=flashcards',hostname:'localhost'},history:{state:null,replaceState(){},pushState(){}},localStorage:{getItem(){return null},setItem(){}},window:{scrollY:317,scrollTo(){},addEventListener(){},TeacherLessons:null},document:{body:{dataset:{}},getElementById:el,addEventListener(){},querySelector(){return null},querySelectorAll(){return []}},requestAnimationFrame(f){f()},setTimeout(){},clearTimeout(){}});
+for(const file of ['data.js','b1-vocabulary.js','app.js'])vm.runInContext(fs.readFileSync(file,'utf8'),scope,{filename:file});
+vm.runInContext(`
+  let switched='';switchSection=id=>{switched=id;if(id!=='practice'){cardPracticeContext=null;updateCardPracticeBanner()}};
+  let started='';switchExercise=id=>{started=id};
+  renderFC=()=>{};
+  const one=ALL_VERBS.find(v=>v.greek==='τρέχω'),two=ALL_VERBS.find(v=>v.greek==='βγαίνω');
+  fcDeck=[one,two];fcIdx=0;fcRevealed=true;
+  startCardPractice('conj');assert.equal(switched,'practice');assert.equal(started,'conj');assert.equal(practicePool.length,1);assert.equal(practicePool[0].id,one.id);
+  assert.equal(cardPracticeContext.revealed,true);assert.equal(cardPracticeContext.index,0);
+  returnToPracticeCard();assert.equal(switched,'flashcards');assert.equal(fcDeck[fcIdx].id,one.id);assert.equal(fcRevealed,true);assert.equal(cardPracticeContext,null);
+  fcDeck=[one,two];fcIdx=1;startCardDeckPractice();assert.equal(cardPracticeContext.pool.length,2);openPracticeExercise('match');assert.equal(started,'match');assert.equal(practicePool.length,2);
+  cardPracticeContext={scope:'single',pool:[one]};practicePool=[one];selectedPracticeTense='mixed';
+  assert(buildTItems().length>0);assert(buildCjItems().length>0);assert(buildChangeItems().length>0);
+  assert(buildTItems().every(q=>q.v.id===one.id));assert(buildCjItems().every(q=>q.v.id===one.id));assert(buildChangeItems().every(q=>q.v.id===one.id));
+  let options=[];renderMC=(opts)=>{options=opts};renderSessionScore=()=>{};
+  qDeck=[one];qIdx=0;qDir='gr';renderQuiz();assert(options.length>=3);assert(options.includes(verbTrans(one)));
+`,scope);
+console.log('Card practice keeps the chosen verb, set, card state and useful answer choices: OK');

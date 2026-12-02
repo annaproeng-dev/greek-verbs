@@ -7,7 +7,7 @@ const assert = require('node:assert/strict');
 function context() {
   const nodes = new Map();
   const node = id => {
-    if (!nodes.has(id)) nodes.set(id, {textContent: '', dataset: {}, reset() {this.resets = (this.resets || 0) + 1;}, setAttribute() {}, classList: {remove() {}, add() {}, toggle() {}}});
+    if (!nodes.has(id)) nodes.set(id, {textContent: '', dataset: {}, reset() {this.resets = (this.resets || 0) + 1;}, setAttribute() {}, classList: {remove() {}, add() {}, toggle() {}, contains() {return false;}}});
     return nodes.get(id);
   };
   const scope = vm.createContext({
@@ -16,8 +16,8 @@ function context() {
     normalizeProgress() {},
     LearningStore: {flush: async () => {}, load: async () => {throw Error('storage_unavailable');}},
     document: {getElementById: node, querySelector: node, querySelectorAll: () => [], body: {classList: {remove() {}, add() {}}}},
-    location: {hash: '', reload() {scope.reloads++;}}, reloads: 0,
-    window: {}, console, setTimeout, clearTimeout, AbortController,
+    location: {hash: '', search: '', reload() {scope.reloads++;}}, reloads: 0,
+    window: {}, console, setTimeout, clearTimeout, AbortController, URLSearchParams,
     appStorage: {setItem() {}, getItem() {return null;}}, ALL_VERBS: [],
     applyFlashFilter() {}, switchExercise() {}, switchSection() {},
   });
@@ -67,6 +67,17 @@ async function run() {
   vm.runInContext('routeAccount()', scope);
   assert.equal(scope.document.getElementById('authForm').resets, 1);
   results.push('Leaving the auth page clears hidden credential fields');
+
+  scope = context();
+  scope.location.search = '?section=practice';
+  scope.switchSection = (section, options) => {scope.restoredSection = section; scope.restoreMode = options.restore;};
+  vm.runInContext('routeAccount()', scope);
+  assert.equal(scope.restoredSection, 'practice');
+  assert.equal(scope.restoreMode, true);
+  scope.location.search = '?section=unknown';
+  vm.runInContext('routeAccount()', scope);
+  assert.equal(scope.restoredSection, 'verbs');
+  results.push('History restores the requested learning section and rejects unknown sections');
   return results;
 }
 

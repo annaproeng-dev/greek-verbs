@@ -8,6 +8,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from api.auth import handler as AuthHandler, SECURITY_HEADERS
+from api.ideas import handler as IdeasHandler
 
 ROOT = Path(__file__).resolve().parent
 ROUTES = json.loads((ROOT / 'routes.json').read_text())
@@ -15,6 +16,7 @@ PUBLIC_FILES = json.loads((ROOT / 'public-files.json').read_text())
 
 
 class Handler(SimpleHTTPRequestHandler, AuthHandler):
+    extensions_map = {**SimpleHTTPRequestHandler.extensions_map, ".m4a": "audio/mp4"}
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(ROOT), **kwargs)
 
@@ -36,7 +38,7 @@ class Handler(SimpleHTTPRequestHandler, AuthHandler):
     def public_path(self):
         path = unquote(urlsplit(self.path).path)
         public_files = {'/'} | {'/' + name for name in PUBLIC_FILES['files']}
-        asset = path.startswith('/assets/') and Path(path).suffix.lower() in {'.png', '.jpg', '.jpeg', '.webp', '.svg', '.wav', '.mp3', '.ogg', '.woff2', '.woff', '.ttf'}
+        asset = path.startswith('/assets/') and Path(path).suffix.lower() in {'.png', '.jpg', '.jpeg', '.webp', '.svg', '.wav', '.mp3', '.m4a', '.ogg', '.woff2', '.woff', '.ttf'}
         candidate = ROOT / path.lstrip('/')
         if any(part.startswith('.') for part in path.split('/') if part) or not (path in public_files or asset):
             return False
@@ -48,6 +50,8 @@ class Handler(SimpleHTTPRequestHandler, AuthHandler):
             return
         if urlsplit(self.path).path == '/api/auth':
             return AuthHandler.do_GET(self)
+        if urlsplit(self.path).path == '/api/ideas':
+            return IdeasHandler.do_GET(self)
         route = ROUTES.get(urlsplit(self.path).path)
         if route:
             self.path = '/' + route['file']
@@ -70,6 +74,8 @@ class Handler(SimpleHTTPRequestHandler, AuthHandler):
             return
         if urlsplit(self.path).path == '/api/auth':
             return AuthHandler.do_POST(self)
+        if urlsplit(self.path).path == '/api/ideas':
+            return IdeasHandler.do_POST(self)
         self.send_error(404)
 
     def list_directory(self, path):

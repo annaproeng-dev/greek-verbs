@@ -14,8 +14,8 @@ const base=process.env.EXAM_TEST_URL||'http://localhost:8000';
  const page=await context.newPage();
  const ready=async p=>p.waitForFunction(()=>typeof accountReady!=='undefined'&&accountReady&&!document.querySelector('.wrap').inert);
  await page.goto(base+'/exam.html');await ready(page);await page.evaluate(()=>setLang('ru'));
- assert.equal(await page.locator('.exam-skill-card').count(),6);
- for(const module of ['pictures','speaking','reading','writing','phrases','verbs']){
+ assert.equal(await page.locator('.exam-skill-card').count(),7);
+ for(const module of ['pictures','speaking','reading','writing','phrases','verbs','grammar']){
   await page.evaluate(m=>examOpen(m),module);await page.waitForTimeout(30);assert(await page.locator('#examRoot h1').innerText());
  }
  await page.evaluate(()=>examOpen('pictures'));
@@ -64,12 +64,12 @@ const base=process.env.EXAM_TEST_URL||'http://localhost:8000';
  await page.locator('#sec-auth .account-back').click();await page.waitForSelector('#sec-exam.active');
  await page.evaluate(()=>examHome());await page.screenshot({path:'/tmp/a2-home-desktop.png',fullPage:true});
  await page.setViewportSize({width:390,height:844});await page.screenshot({path:'/tmp/a2-home-mobile.png',fullPage:true});
- for(const module of ['pictures','speaking','reading','writing','phrases','verbs','mock']){
+ for(const module of ['pictures','speaking','reading','writing','phrases','verbs','grammar','mock']){
   await page.evaluate(m=>examOpen(m),module);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'Overflow in '+module);
  }
  await page.evaluate(()=>toggleTheme());await page.screenshot({path:'/tmp/a2-dark-mobile.png',fullPage:true});await page.evaluate(()=>toggleTheme());
  assert.deepEqual(errors,[]);
- console.log('A2: six modules, shared counters across tabs, draft persistence, 18 audio examples, self-review, complete practice exam, Olympus and mobile views OK');
+ console.log('A2: seven modules, shared counters across tabs, draft persistence, 18 audio examples, self-review, complete practice exam, Olympus and mobile views OK');
  await browser.close();
 })().catch(e=>{console.error(e);process.exit(1)});

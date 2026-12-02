@@ -51,7 +51,8 @@
   refresh();
 })();
 
-// Level picker is the last item in the learning navigation.
+
+// A compact level picker is the last item in the learning navigation.
 (() => {
   const rail=document.querySelector('body > nav .nav-links');if(!rail)return;
   const holder=document.createElement('div');holder.className='level-menu';
@@ -69,12 +70,25 @@
   function render(){
     const ru=document.documentElement.lang==='ru';icon.textContent=current.toUpperCase();caption.textContent=ru?'Уровень ▴':'Level ▴';
     toggle.setAttribute('aria-label',(ru?'Уровень ':'Level ')+current.toUpperCase());
-    buttons.a2.textContent=ru?'A2 · базовый':'A2 · elementary';buttons.b1.textContent=ru?'B1 · скоро':'B1 · coming soon';
+    buttons.a2.textContent=ru?'A2 · базовый':'A2 · elementary';buttons.b1.textContent=ru?'B1 · глаголы':'B1 · verbs';
     for(const level of ['a2','b1'])buttons[level].setAttribute('aria-pressed',String(level===current));
-    placeholder.hidden=current!=='b1';document.body.classList.toggle('study-level-b1',current==='b1');
+    placeholder.hidden=current!=='b1'||document.body.classList.contains('landing-active');document.body.classList.toggle('study-level-b1',current==='b1');
+    const vocabulary=document.getElementById('b1Vocabulary');
+    const showVocabulary=current==='b1'&&section==='verbs'&&Boolean(vocabulary);
+    if(vocabulary){placeholder.append(vocabulary);vocabulary.hidden=!showVocabulary;if(showVocabulary){vocabulary.open=true;window.renderB1VerbList?.();}}
+    placeholder.classList.toggle('has-vocabulary',showVocabulary);
+    const showCards=current==='b1'&&section==='flashcards'&&typeof window.renderB1Flashcards==='function';
+    let cards=document.getElementById('b1Flashcards');
+    if(showCards){cards=window.renderB1Flashcards();placeholder.append(cards);}
+    if(cards)cards.hidden=!showCards;
+    placeholder.classList.toggle('has-flashcards',showCards);
+    description.hidden=showVocabulary||showCards;
+
     eyebrow.textContent=ru?'УРОВЕНЬ B1':'B1 LEVEL';title.textContent=names[section][ru?0:1]+' B1';description.textContent=ru?'Скоро здесь появятся материалы для B1. Мы уже готовимся к работе над этим разделом.':'B1 materials are coming soon. We will be working on this section next.';
-    if(current==='b1')for(const [id] of Object.entries(names))document.getElementById('nav-'+id)?.classList.toggle('active',id===section);
+    if(document.body.classList.contains('landing-active'))rail.querySelectorAll('.nav-link').forEach(link=>link.classList.remove('active'));
+    else if(current==='b1')for(const [id] of Object.entries(names))document.getElementById('nav-'+id)?.classList.toggle('active',id===section);
     const logo=document.querySelector('body > nav .nav-logo');if(logo?.lastChild?.nodeType===3)logo.lastChild.textContent=' '+current.toUpperCase();
+    if(document.body.classList.contains('landing-active'))window.renderHome?.();
   }
   function select(level,push=false){
     current=level==='b1'?'b1':'a2';try{localStorage.setItem('greekStudyLevel',current);}catch{}
@@ -90,12 +104,24 @@
   rail.addEventListener('click',event=>{
     const link=event.target.closest('.nav-link');if(current!=='b1'||!link||link.parentElement!==rail)return;
     event.preventDefault();event.stopImmediatePropagation();section=link.id.replace('nav-','');
+    if(section==='verbs'&&!document.getElementById('b1Vocabulary')){location.href='index.html?section=verbs&level=b1';return;}
     const url=new URL(location.href);url.searchParams.set('section',section);url.searchParams.set('level','b1');history.pushState(history.state,'',url);render();
   },true);
   document.addEventListener('click',event=>{if(!holder.contains(event.target)){menu.hidden=true;toggle.setAttribute('aria-expanded','false');}});
   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!menu.hidden){menu.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.focus();}});
-  window.StudyLevel={current:()=>current};
+  window.StudyLevel={current:()=>current,refresh:render,setHomeLevel:level=>{select(level,false);const url=new URL(location.href);url.searchParams.set('section','home');url.searchParams.set('level',current);history.replaceState(history.state,'',url);},select:level=>{
+    if(current==='a2')section=document.querySelector('.nav-links > .nav-link.active')?.id.replace('nav-','')||section;
+    const url=new URL(location.href);url.searchParams.set('section',section);history.replaceState(history.state,'',url);
+    select(level,true);
+  }};
   window.addEventListener('popstate',()=>{const params=new URLSearchParams(location.search);section=names[params.get('section')]?params.get('section'):document.body.dataset.page==='exam'?'exam':'verbs';select(params.get('level')||'a2');});
   new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   select(new URLSearchParams(location.search).get('level')||stored()||'a2');
 })();
+
+// Keep the new navigation across local prototype and existing training screens.
+if (['127.0.0.1','localhost','::1'].includes(location.hostname)) {
+  const previewNavigation=document.createElement('script');
+  previewNavigation.src='local-navigation.js?v=20261201-1';
+  document.head.append(previewNavigation);
+}

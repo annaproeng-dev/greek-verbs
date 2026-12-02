@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script src="https://telegram.org/js/telegram-web-app.js"></script>
-<script src="telegram-miniapp.js?v=20261202-cards2" defer></script>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="telegram-miniapp.js?v=20261125-expand1" defer></script>
   <meta name="theme-color" content="#f4f1e9">
   <meta name="color-scheme" content="only light">
   <meta charset="UTF-8" />
@@ -29,10 +29,11 @@
   <link rel="icon" href="favicon.svg?v=olympus" type="image/svg+xml" sizes="any" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=olympus" sizes="180x180" />
   <script src="theme.js?v=20261104-light-fix1"></script>
-  <link rel="stylesheet" href="style.css?v=20261128-lessons1" />
+  <link rel="stylesheet" href="style.css?v=20261125-home-cards5" />
 <link rel="stylesheet" href="exam.css?v=20261109-exam1">
   <link rel="stylesheet" href="legal.css?v=20261110-footer1">
-  <script src="legal.js?v=20261110-footer1" defer></script>
+  <script src="legal.js?v=20261125-teacher3" defer></script>
+  <link rel="stylesheet" href="teacher-lessons.css?v=20261125-6" />
 </head>
 <body>
 
@@ -41,7 +42,7 @@
 
 <!-- ── Navigation ──────────────────────────────── -->
 <nav>
-  <a class="nav-logo" href="/?section=home" aria-label="На главную" style="text-decoration:none">🇬🇷 <span>ελληνικά</span> A2</a>
+  <button type="button" class="nav-logo" onclick="showHome()" aria-label="На главную">🇬🇷 <span>ελληνικά</span> A2</button>
   <div class="nav-links" role="navigation" aria-label="Learning sections">
     <button class="nav-link active" id="nav-verbs"      onclick="switchSection('verbs')"     ><span class="nav-icon" aria-hidden="true">📖</span><span class="nav-label" data-i18n="nav_verbs">Verbs</span></button>
     <button class="nav-link"        id="nav-flashcards" onclick="switchSection('flashcards')"><span class="nav-icon" aria-hidden="true">🃏</span><span class="nav-label" data-i18n="nav_flash">Flashcards</span></button>
@@ -50,23 +51,22 @@
     <a class="nav-link" id="nav-exam" href="exam.html" onclick="event.preventDefault();navigateLearningPage(this.href)"><span class="nav-icon" aria-hidden="true">🏛️</span><span class="nav-label" data-i18n="nav_exam">Exam A2</span></a>
   </div>
   <div class="nav-settings">
-    <button class="lang-btn" id="archetypeBtn" type="button" onclick="openArchetypeQuest()" aria-label="Задания героев" title="Задания героев">🎭</button>
-    <button class="lang-btn" id="olympusBtn" onclick="showOlympus()" aria-label="My Olympus">🏛️</button>
+    <a class="teacher-entry" href="/?section=flashcards&amp;teacher=1" data-teacher-entry>Учителям</a>
     <details class="nav-more">
       <summary aria-label="Settings"><span aria-hidden="true">⚙️</span></summary>
       <div class="nav-more-panel">
+    <button class="lang-btn" id="olympusBtn" onclick="showOlympus()" aria-label="My Olympus">🏛️</button>
     <button class="lang-btn theme-btn" id="themeBtn" onclick="toggleTheme()" type="button" aria-label="Switch to dark theme" aria-pressed="false">🌙</button>
     <button class="lang-btn" id="langBtn" onclick="toggleLang()">EN</button>
     <a class="nav-link nav-pricing" href="/pricing" data-i18n="nav_pricing">Тарифы</a>
       </div>
     </details>
-    <button class="account-button" id="accountBtn" onclick="navigateAccount(currentUser ? 'profile' : 'login')" aria-label="Log in">Log in</button>
+    <button class="account-button" id="accountBtn" hidden onclick="navigateAccount(currentUser ? 'profile' : 'login')" aria-label="Log in">Log in</button>
   </div>
 </nav>
 
 <p id="learningNotice" class="learning-notice" role="alert" hidden></p>
 <div class="wrap">
-  <main id="homeLanding" class="home-new" hidden></main>
   <header>
     <h1 data-i18n="page_title">Greek Verbs</h1>
     <p class="subtitle" data-i18n="subtitle">Greek verbs A2 · present, past, simple future</p>
@@ -76,6 +76,35 @@
       <p id="learningSetHint"></p>
     </div>
   </header>
+
+  <main class="site-home" id="siteHome" hidden>
+    <div id="homeMainView">
+    <div class="home-copy">
+      <p class="home-eyebrow">GREEK MASTER</p>
+      <h1 id="homeTitle">Греческий для жизни и экзамена</h1>
+      <p id="homeDescription">Глаголы, фразы и подготовка к экзамену — в удобном темпе.</p>
+    </div>
+    <div class="home-level" role="group" id="homeLevelGroup" aria-label="Выберите уровень">
+      <span id="homeLevelLabel">Ваш уровень</span>
+      <button type="button" data-home-level="a2" onclick="chooseHomeLevel('a2')">A2</button>
+      <button type="button" data-home-level="b1" onclick="chooseHomeLevel('b1')">B1</button>
+    </div>
+    <div class="home-grid">
+      <button type="button" onclick="showHomeView('verbs')"><span aria-hidden="true">📖</span><span class="home-card-copy"><strong id="homeVerbs">Глаголы</strong><small id="homeVerbsDetail">Карточки · учи · играй · переворачивай</small></span><span class="home-arrow" aria-hidden="true">→</span></button>
+      <button type="button" onclick="showHomeView('lessons')"><span aria-hidden="true">📚</span><span class="home-card-copy"><strong id="homeLessons">Лексика по урокам учебника</strong><small id="homeLessonsDetail">Выбирай урок · тренируй лексику · быстрее запоминай</small></span><span class="home-arrow" aria-hidden="true">→</span></button>
+      <button type="button" onclick="openHomeSection('phrases')"><span aria-hidden="true">💬</span><span class="home-card-copy"><strong id="homePhrases">Фразы для жизни</strong><small id="homePhrasesDetail">Кафе · врач · документы</small></span><span class="home-arrow" aria-hidden="true">→</span></button>
+      <button type="button" onclick="openHomeSection('practice')"><span aria-hidden="true">🧩</span><span class="home-card-copy"><strong id="homePractice">Практика</strong><small id="homePracticeDetail">Выбирай упражнение · тренируйся</small></span><span class="home-arrow" aria-hidden="true">→</span></button>
+      <button type="button" onclick="openHomeTestDrive()"><span aria-hidden="true">🎯</span><span class="home-card-copy"><strong id="homeTestDrive">Тест-драйв экзамена</strong><small id="homeTestDriveDetail">Быстро проверь свою готовность</small></span><span class="home-arrow" aria-hidden="true">→</span></button>
+      <button type="button" onclick="openHomeGrammar()"><span aria-hidden="true">✍️</span><span class="home-card-copy"><strong id="homeGrammar">Грамматика</strong><small id="homeGrammarDetail">Повторяй только то, что нужно тебе</small></span><span class="home-arrow" aria-hidden="true">→</span></button>
+    </div>
+    </div>
+    <div id="homeInnerView" class="home-inner-view" hidden>
+      <button type="button" class="tool-btn home-inner-back" id="homeInnerBack" onclick="showHome()">← На главную</button>
+      <h1 id="homeInnerTitle"></h1><p id="homeInnerDescription"></p>
+      <div id="homeInnerOptions" class="home-inner-options"></div>
+      <p id="homeInnerNotice" class="home-inner-notice" role="status" hidden></p>
+    </div>
+  </main>
 
   <!-- ══ VERBS TABLE ════════════════════════════════ -->
   <div class="section active" id="sec-verbs">
@@ -101,59 +130,88 @@
         <tbody id="verbTbody"></tbody>
       </table>
     </div>
+    <details class="b1-vocabulary" id="b1Vocabulary" hidden>
+      <summary><span id="b1ListTitle">Глаголы B1</span> · <span id="b1ListTotal">79</span></summary>
+      <p id="b1ListNote"></p>
+      <div class="learning-set-control">
+        <label id="b1LearningSetLabel" for="b1LearningSet">Учебный набор</label>
+        <select id="b1LearningSet" class="tool-input" onchange="renderB1VerbList()"></select>
+      </div>
+      <div class="verb-tools">
+        <select id="b1VerbGroup" class="phrase-select" onchange="renderB1VerbList()"></select>
+        <input id="b1VerbSearch" class="tool-input" type="search" oninput="renderB1VerbList()" aria-label="Поиск глаголов B1" />
+        <select id="b1VerbTranslation" class="phrase-select" onchange="renderB1VerbList()"></select>
+        <span class="verb-count" id="b1ListCount" aria-live="polite"></span>
+      </div>
+      <div id="b1VerbList" class="tbl-wrap b1-forms-table"></div>
+      <p id="b1ListEmpty" hidden></p>
+    </details>
   </div>
 
   <!-- ══ FLASHCARDS ══════════════════════════════════ -->
   <div class="section" id="sec-flashcards">
     <div class="fc-area">
       <div class="flash-tools">
-        <button class="fc-filter-toggle" id="fcFilterToggle" type="button" aria-expanded="false" aria-controls="fcFilterContent" onclick="toggleFCFilters()"><span id="fcFilterTitle"></span><span id="fcFilterSummary"></span><span aria-hidden="true">⌄</span></button>
-        <div class="fc-filter-content" id="fcFilterContent">
         <select id="flashTopic" data-i18n-aria="select_topic" class="phrase-select" onchange="applyFlashFilter()"></select>
         <select id="flashGroup" data-i18n-aria="grammar_group" class="phrase-select" onchange="applyFlashFilter()"></select>
         <button class="tool-btn" id="fcAllBtn" onclick="setFCMode(false)"></button>
         <button class="tool-btn" id="difficultBtn" onclick="setFCMode(true)"></button>
-        <div class="fc-picture-options" role="group" aria-label="Картинки / Pictures"><button class="tool-btn" id="fcPicturesOn" type="button" onclick="setFCPictures(true)"></button><button class="tool-btn" id="fcPicturesOff" type="button" onclick="setFCPictures(false)"></button></div>
-        </div>
       </div>
-      <div id="fcCombinedProgress" class="fc-combined-progress" aria-live="polite"></div>
+      <div class="ex-score fc-session-score" id="fcSessionScore" aria-live="polite"></div>
       <div class="fc-card" id="fcCard">
-        <div class="fc-front-only"><div class="fc-front-images" id="fcFrontImages" hidden><img class="fc-preview-image" id="fcPreviewImage" alt="" hidden><img class="fc-preview-image" id="fcPreviewImageSecond" alt="" hidden></div>
+        <div class="fc-front-only">
+          <img id="fcVerbIllustration" class="verb-card-illustration" alt="" hidden>
           <div class="fc-front-label" id="fcFrontLabel">Greek · Present tense</div>
           <div class="fc-verb" id="fcVerb"></div>
           <button class="audio-btn" id="fcAudioBtn" type="button">🔊 Listen to Greek</button>
-          <button type="button" class="fc-reveal-action" id="fcRevealAction"></button>
+          <div class="fc-hint-click" data-i18n="fc_hint">click to reveal</div>
         </div>
         <div class="fc-back-content">
-          <img class="fc-preview-image fc-back-image" id="fcBackImage" alt="" hidden>
+          <div class="fc-back-label" data-i18n="fc_back_label">Translation</div>
           <div class="fc-translation" id="fcTranslation"></div>
-          <div class="fc-meanings" id="fcMeanings" hidden></div>
           <div class="fc-tense-row">
             <span class="fc-tense-chip chip-past"    id="fcPastLbl"></span>
             <span class="fc-tense-chip chip-present" id="fcPresLbl"></span>
             <span class="fc-tense-chip chip-future"  id="fcFutLbl"></span>
           </div>
           <div class="fc-example-block">
-            <div class="fc-example-greek"><span id="fcExampleGreek"></span> <button type="button" id="fcExampleAudio" class="audio-btn">🔊</button></div>
+            <div class="fc-example-greek" id="fcExampleGreek"></div>
             <div class="fc-example" id="fcExample"></div>
           </div>
         </div>
+      </div>
+      <div class="card-practice-controls" id="cardPracticeControls">
+        <details id="cardPracticeMenu">
+          <summary id="cardPracticeSummary">🎯 Тренировать этот глагол</summary>
+          <p id="cardPracticeIntro"></p>
+          <div class="card-practice-games">
+            <button type="button" class="tool-btn" onclick="startCardPractice('quiz')" data-i18n="sub_quiz">Перевод</button>
+            <button type="button" class="tool-btn" onclick="startCardPractice('tense')" data-i18n="sub_tense">Определить время</button>
+            <button type="button" class="tool-btn" onclick="startCardPractice('change')" data-i18n="sub_change">Изменить время</button>
+            <button type="button" class="tool-btn" onclick="startCardPractice('conj')" data-i18n="sub_conj">Спряжение</button>
+            <button type="button" class="tool-btn" onclick="startCardPractice('forms')" data-i18n="sub_forms">Спряжение в одном лице</button>
+          </div>
+        </details>
+      </div>
+      <div class="fc-btn-row fc-navigation">
+        <button class="fc-show-btn" id="fcPrevBtn" onclick="fcPrevious()"></button>
+        <div class="fc-counter" id="fcCounter" aria-live="polite">1 / 10</div>
+        <button class="fc-next-btn" id="fcNextBtn" onclick="fcNext()"></button>
       </div>
       <div class="fc-btn-row fc-marks">
         <button class="fc-show-btn fc-known" id="fcKnownBtn" onclick="markCurrentFC(false)"></button>
         <button class="fc-show-btn fc-learning" id="markDifficultBtn" onclick="markCurrentFC(true)"></button>
       </div>
-      <div class="fc-btn-row fc-navigation">
-        <button class="fc-show-btn" id="fcPrevBtn" onclick="fcPrevious()"></button>
-        <div class="fc-counter" id="fcCounter" hidden>1 / 10</div>
-        <button class="fc-next-btn" id="fcNextBtn" onclick="fcNext()"></button>
-      </div>
+      <button type="button" class="tool-btn card-deck-practice" id="cardDeckPractice" onclick="startCardDeckPractice()">Тренировать набор карточек</button>
       <button class="fc-shuffle-btn" onclick="fcShuffle()" data-i18n="fc_shuffle">🔀 Shuffle</button>
     </div>
   </div>
 
   <!-- ══ PRACTICE ════════════════════════════════════ -->
   <div class="section" id="sec-practice">
+    <div id="cardPracticeBanner" class="card-practice-banner" hidden>
+      <strong id="cardPracticeBannerText"></strong><button type="button" class="tool-btn" id="cardPracticeReturn" onclick="returnToPracticeCard()">← К карточке</button>
+    </div>
     <div class="practice-setup" id="practiceSetup" hidden>
       <strong data-i18n="practice_setup">Practice setup</strong>
       <div class="setup-grid">
@@ -171,11 +229,22 @@
       <button class="sub-tab" id="subtab-match" onclick="openPracticeExercise('match')"><span class="practice-card-icon" aria-hidden="true">🧩</span><span data-i18n="sub_match">Matching</span><span class="practice-card-arrow" aria-hidden="true">→</span></button>
       <button class="sub-tab" id="subtab-tense" onclick="openPracticeExercise('tense')"><span class="practice-card-icon" aria-hidden="true">🕒</span><span data-i18n="sub_tense">Tense ID</span><span class="practice-card-arrow" aria-hidden="true">→</span></button>
       <button class="sub-tab" id="subtab-change" onclick="openPracticeExercise('change')"><span class="practice-card-icon" aria-hidden="true">🔄</span><span data-i18n="sub_change">Change Tense</span><span class="practice-card-arrow" aria-hidden="true">→</span></button>
-      <button class="sub-tab" id="subtab-conj" onclick="openPracticeExercise('conj')"><span class="practice-card-icon" aria-hidden="true">✍️</span><span data-i18n="sub_conj">Conjugation</span><span class="practice-card-arrow" aria-hidden="true">→</span></button>
-      <button class="sub-tab" id="subtab-forms" onclick="openPracticeExercise('forms')"><span class="practice-card-icon" aria-hidden="true">📚</span><span data-i18n="sub_forms">Времена в одном лице</span><span class="practice-card-arrow" aria-hidden="true">→</span></button>
+      <button class="sub-tab" id="subtab-conj" onclick="showConjugationChoices()"><span class="practice-card-icon" aria-hidden="true">✍️</span><span data-i18n="sub_conj">Conjugation</span><span class="practice-card-arrow" aria-hidden="true">→</span></button>
+      <button class="sub-tab" id="subtab-forms" hidden onclick="openPracticeExercise('forms')"><span data-i18n="sub_forms">Времена в одном лице</span></button>
       <button class="sub-tab" id="subtab-situation" onclick="openPracticeExercise('situation')"><span class="practice-card-icon" aria-hidden="true">🎭</span><span data-i18n="sub_situation">Situations</span><span class="practice-card-arrow" aria-hidden="true">→</span></button>
+      <button class="sub-tab" onclick="switchSection('flashcards')"><span class="practice-card-icon" aria-hidden="true">🃏</span><span data-i18n="nav_flash">Flashcards</span><span class="practice-card-arrow" aria-hidden="true">→</span></button>
+      <button class="sub-tab" id="practiceExamCheck" type="button" onclick="openQuickAssessment()"><span class="practice-card-icon" aria-hidden="true">🎯</span><span id="practiceExamCheckLabel">Быстрая проверка к экзамену</span><span class="practice-card-arrow" aria-hidden="true">→</span></button>
+      <button class="sub-tab" id="practiceExamPrep" type="button" onclick="navigateLearningPage('exam.html')"><span class="practice-card-icon" aria-hidden="true">🏛️</span><span id="practiceExamPrepLabel">Подготовка к A2</span><span class="practice-card-arrow" aria-hidden="true">→</span></button>
       <button class="sub-tab" id="subtab-fill" hidden style="display:none" onclick="switchExercise('fill')" data-i18n="sub_fill">Missing letters</button>
       <button class="sub-tab" hidden id="subtab-image" onclick="switchExercise('image')" data-i18n="sub_image">Images</button>
+    </div>
+    <div id="practiceConjugationChoices" class="practice-conjugation-choices" hidden>
+      <h2 data-i18n="sub_conj">Conjugation</h2>
+      <p id="practiceConjugationIntro"></p>
+      <div class="practice-choice-grid">
+        <button class="tool-btn practice-choice" type="button" onclick="openPracticeExercise('conj')"><strong id="practiceConjChoice"></strong><span id="practiceConjDescription"></span></button>
+        <button class="tool-btn practice-choice" type="button" onclick="openPracticeExercise('forms')"><strong id="practiceFormsChoice"></strong><span id="practiceFormsDescription"></span></button>
+      </div>
     </div>
 
     <!-- Quiz -->
@@ -229,7 +298,8 @@
         <div class="ex-verb"   id="cjVerb" style="font-size:20px;line-height:1.4"></div>
         <div class="opts-grid" id="cjOpts"></div>
         <div class="feedback"  id="cjFeedback" role="status" aria-live="polite"></div>
-        <button class="ex-next-btn" id="cjNext" onclick="nextConj()">Next →</button>
+        <div id="cjFollowup" class="conj-followup" hidden></div>
+        <button class="ex-next-btn" id="cjNext" onclick="nextConj()" data-i18n="next">Next →</button>
         <div class="ex-score"  id="cjScore"></div>
       </div>
     </div>
@@ -277,6 +347,7 @@
     <div class="exercise" id="ex-situation">
       <div class="situation-card">
         <div class="situation-header">
+          <button class="exercise-back" id="situationPrev" type="button" onclick="previousSituation()" data-i18n="previous">← Previous</button>
           <div class="situation-context" id="situationContext"></div>
           <div class="ex-score" id="situationScore"></div>
         </div>
@@ -306,7 +377,6 @@
             </div>
           </div>
           <div class="feedback" id="situationFeedback" role="status" aria-live="polite"></div>
-          <button class="exercise-back situation-previous" id="situationPrev" type="button" onclick="previousSituation()">← Предыдущий диалог</button>
         </div>
       </div>
     </div>
@@ -416,22 +486,22 @@
 </div><!-- /wrap -->
 
 <dialog id="verbDialog" class="verb-dialog"><div id="verbDialogContent"></div></dialog>
-<dialog id="archetypeDialog" class="verb-dialog archetype-dialog"><button class="dialog-close" type="button" onclick="archetypeDialog.close()" aria-label="Закрыть">×</button><iframe id="archetypeFrame" title="Задания героев"></iframe></dialog>
 <dialog id="olympusDialog" class="verb-dialog olympus-dialog"><div id="olympusContent"></div></dialog>
 <dialog id="rewardDialog" class="verb-dialog reward-dialog"><div id="rewardContent"></div></dialog>
 <dialog id="onboardingDialog" class="verb-dialog onboarding-dialog" aria-labelledby="onboardingTitle"><div id="onboardingContent"></div></dialog>
 
 
-<script src="data.js?v=20261124-vocabulary1"></script>
+<script src="data.js?v=20261124-vocabulary-local1"></script>
 <script src="storage.js?v=20261110-legal2"></script>
-<script src="subscriptions.js"></script>
-<script src="auth.js?v=20261202-cards2"></script>
-<script src="onboarding-demos.js?v=20261120-release1"></script>
-<script src="same-person.js?v=20261124-practice-cards1"></script>
-<script src="app.js?v=20261202-cards2"></script>
+<script src="subscriptions.js?v=20261125-home-preview3"></script>
+<script src="auth.js?v=20261125-home-sections1"></script>
+<script src="onboarding-demos.js?v=20261120-sessions1"></script>
+<script src="same-person.js?v=20261124-vocabulary-local1"></script>
+<script src="b1-vocabulary.js?v=20261125-forms2"></script>
+<script src="app.js?v=20261126-practice-navigation1"></script>
+<script src="teacher-lessons.js?v=20261125-5"></script>
 <script src="account-privacy.js?v=20261110-legal2" defer></script>
-<script src="navigation.js?v=20261124-levels1" defer></script>
-<script src="phrase-workout.js?v=20261128-lessons1"></script>
-<script src="phrase-cards.js?v=20261128-lessons1"></script>
-<script src="site-navigation.js?v=20261202-links2" defer></script></body>
+<script src="navigation.js?v=20261201-localnav" defer></script>
+<script src="local-navigation.js?v=20261202-restore1" defer></script>
+</body>
 </html>

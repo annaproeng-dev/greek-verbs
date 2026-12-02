@@ -19,6 +19,8 @@ from urllib.parse import parse_qs, quote, urlsplit
 
 from api.legal import CONFIG, MANIFEST, validate_acceptance, record_acceptance, user_payload, cleanup_expired
 
+ACCOUNTS_ENABLED = False  # Restore together with window.ACCOUNTS_ENABLED in data.js.
+
 ITERATIONS = 600_000
 SESSION_AGE = CONFIG['retention']['sessionDays'] * 24 * 60 * 60
 COOKIE = '__Host-greek_session' if os.environ.get('VERCEL') else 'greek_session'
@@ -28,7 +30,7 @@ SECURITY_HEADERS = {
     'Referrer-Policy': 'no-referrer',
     'Permissions-Policy': 'camera=(), microphone=(), geolocation=()',
     # Existing UI uses inline event handlers. Inline script blocks remain blocked.
-    'Content-Security-Policy': "default-src 'self'; script-src 'self'; script-src-attr 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'",
+    'Content-Security-Policy': "default-src 'self'; script-src 'self' https://telegram.org; script-src-attr 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'",
 }
 
 
@@ -61,6 +63,7 @@ def database():
         execute("CREATE TABLE IF NOT EXISTS user_roles (user_id TEXT PRIMARY KEY REFERENCES users(id), role TEXT NOT NULL CHECK (role IN ('owner', 'user')))")
         execute("INSERT INTO user_roles (user_id, role) SELECT id, 'user' FROM users WHERE 1=1 ON CONFLICT (user_id) DO NOTHING")
         execute("CREATE TABLE IF NOT EXISTS subscriptions (user_id TEXT PRIMARY KEY REFERENCES users(id), plan TEXT NOT NULL CHECK (plan IN ('plus', 'pro')), expires_at BIGINT NOT NULL)")
+        execute('CREATE TABLE IF NOT EXISTS promo_grants (user_id TEXT PRIMARY KEY REFERENCES users(id), code TEXT NOT NULL, expires_at BIGINT NOT NULL)')
         execute('CREATE TABLE IF NOT EXISTS practice_access (owner TEXT PRIMARY KEY, data TEXT NOT NULL, updated_at BIGINT NOT NULL)')
         execute('CREATE TABLE IF NOT EXISTS learning (owner TEXT PRIMARY KEY, data TEXT NOT NULL, revision BIGINT NOT NULL)')
         execute('CREATE TABLE IF NOT EXISTS learning_metadata (owner TEXT PRIMARY KEY, generation TEXT NOT NULL, imports TEXT NOT NULL, migration_closed INTEGER NOT NULL, updated_at BIGINT NOT NULL)')
@@ -201,8 +204,11 @@ class handler(BaseHTTPRequestHandler):
             self.reply(400, {'error': 'invalid_request'})
             return
         action = parse_qs(urlsplit(self.path).query).get('action', [''])[0]
-        if action not in ('login', 'register', 'logout', 'request_reset', 'reset_password', 'accept_legal', 'export_data', 'delete_account', 'logout_all', 'learning', 'admin_users', 'admin_subscription', 'practice_access'):
+        if action not in ('login', 'register', 'logout', 'request_reset', 'reset_password', 'accept_legal', 'export_data', 'delete_account', 'logout_all', 'learning', 'admin_users', 'admin_subscription', 'practice_access', 'redeem_promo'):
             self.reply(404, {'error': 'not_found'})
+            return
+        if not ACCOUNTS_ENABLED and action in ('register', 'login', 'request_reset', 'reset_password'):
+            self.reply(403, {'error': 'accounts_disabled'})
             return
         reset_email = None
         try:
@@ -233,6 +239,9 @@ class handler(BaseHTTPRequestHandler):
                             for user in users:
                                 user['subscription'] = subscription_payload(execute, user['id'], now)
                             result = (200, {'users': users}, None)
+                elif action == 'redeem_promo':
+                    from api.subscriptions import redeem_promo
+                    result = redeem_promo(self, execute, payload, now)
                 elif action == 'practice_access':
                     from api.access import access_request
                     result = access_request(self, execute, payload, now)
@@ -273,7 +282,7 @@ class handler(BaseHTTPRequestHandler):
                             execute('DELETE FROM practice_access WHERE owner = ?', ('user:' + account[0],))
                             execute('DELETE FROM learning WHERE owner = ?', ('user:' + account[0],))
                             execute('DELETE FROM learning_metadata WHERE owner = ?', ('user:' + account[0],))
-                            for table in ('sessions', 'password_reset_tokens', 'legal_acceptances', 'subscriptions', 'user_roles'):
+                            for table in ('sessions', 'password_reset_tokens', 'legal_acceptances', 'promo_grants', 'subscriptions', 'user_roles'):
                                 execute('DELETE FROM ' + table + ' WHERE user_id = ?', (account[0],))
                             # Security counters are pseudonymous and expire after the fixed rate-limit window.
                             execute('DELETE FROM users WHERE id = ?', (account[0],))

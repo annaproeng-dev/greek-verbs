@@ -1,3 +1,5 @@
+// Set to true to restore account screens and subscription gates.
+window.ACCOUNTS_ENABLED = false;
 /* Storage is optional: keep the current session usable when the browser blocks it. */
 const appStorage = {
   unavailable: false,
@@ -1908,7 +1910,7 @@ const I18N = {
     search_verbs:'Search Greek or translation…', filter_all:'All verbs', group_a:'Α΄ conjugation', group_b1:'Β΄ conjugation — Type 1', group_b2:'Β΄ conjugation — Type 2', group_omai:'Verbs in -ομαι', group_irregular:'Irregular verbs', group_special_past:'Special past forms',
     topic_all:'All topics', difficult_only:'Difficult cards', mark_difficult:'Mark as difficult', unmark_difficult:'Remove from difficult',
     practice_setup:'Practice setup', select_topic:'Topic', select_tense:'Tense', select_exercise:'Exercise', start_practice:'Start practice', my_mistakes:'My mistakes', mixed:'Mixed', empty_practice:'Not enough validated material for this selection. Try another topic or tense.',
-    progress_title:'Progress', sessions:'sessions', accuracy:'accuracy', mistakes:'difficult verbs', correct_answers:'correct answers', streak_days:'day streak', missed_days:'missed days', progress_rule:'One session = 10 checked answers. Missed days are counted from your first day of practice.', close:'Close', examples:'Examples', grammar_group:'Grammar group', irregular_label:'Irregular', aorist_unavailable:'No distinct aorist is taught for this verb; the common past form shown separately is imperfect.', forms_unavailable:'A dash means this form has not yet been verified. Only available forms are used in practice.',
+    progress_title:'Progress', sessions:'sessions', accuracy:'accuracy', mistakes:'difficult verbs', correct_answers:'correct answers', streak_days:'day streak', progress_rule:'One session = 10 checked answers.', close:'Close', examples:'Examples', grammar_group:'Grammar group', irregular_label:'Irregular', aorist_unavailable:'No distinct aorist is taught for this verb; the common past form shown separately is imperfect.', forms_unavailable:'A dash means this form has not yet been verified. Only available forms are used in practice.',
   },
   ru: {
     page_title:'Греческие глаголы', document_title:'Греческие глаголы A2 — Тренажёр',
@@ -1949,7 +1951,7 @@ const I18N = {
     search_verbs:'Поиск по-гречески или по переводу…', filter_all:'Все глаголы', group_a:'Α΄ спряжение', group_b1:'Β΄ спряжение — тип 1', group_b2:'Β΄ спряжение — тип 2', group_omai:'Глаголы на -ομαι', group_irregular:'Неправильные глаголы', group_special_past:'Особые формы прошедшего',
     topic_all:'Все темы', difficult_only:'Трудные карточки', mark_difficult:'Отметить как трудную', unmark_difficult:'Убрать из трудных',
     practice_setup:'Настройка практики', select_topic:'Тема', select_tense:'Время', select_exercise:'Упражнение', start_practice:'Начать', my_mistakes:'Мои ошибки', mixed:'Смешанная практика', empty_practice:'Для этого выбора пока недостаточно проверенного материала. Выберите другую тему или время.',
-    progress_title:'Прогресс', sessions:'сессий', accuracy:'точность', mistakes:'трудных глаголов', correct_answers:'верных ответов', streak_days:'дней подряд', missed_days:'пропущено дней', progress_rule:'Одна сессия = 10 проверенных ответов. Пропущенные дни считаются с первого дня занятий.', close:'Закрыть', examples:'Примеры', grammar_group:'Группа', irregular_label:'Неправильный', aorist_unavailable:'Для этого глагола отдельный аорист не изучается; распространённая прошедшая форма относится к имперфекту.', forms_unavailable:'Прочерк означает, что форма пока не проверена. В упражнения попадают только доступные формы.',
+    progress_title:'Прогресс', sessions:'сессий', accuracy:'точность', mistakes:'трудных глаголов', correct_answers:'верных ответов', streak_days:'дней подряд', progress_rule:'Одна сессия = 10 проверенных ответов.', close:'Закрыть', examples:'Примеры', grammar_group:'Группа', irregular_label:'Неправильный', aorist_unavailable:'Для этого глагола отдельный аорист не изучается; распространённая прошедшая форма относится к имперфекту.', forms_unavailable:'Прочерк означает, что форма пока не проверена. В упражнения попадают только доступные формы.',
   }
 };
 

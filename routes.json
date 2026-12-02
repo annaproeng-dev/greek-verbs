@@ -26,9 +26,5 @@
   "/ideas": {
     "view": "ideas",
     "file": "ideas.html"
-  },
-  "/": {
-    "view": "home",
-    "file": "home.html"
   }
 }

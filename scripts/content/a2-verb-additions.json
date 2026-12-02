@@ -1,0 +1,5945 @@
+[
+  {
+    "greek": "κρατάω / κρατώ",
+    "past": "κράτησα",
+    "future": "θα κρατήσω",
+    "russian": "держать, сохранять",
+    "english": "to hold, keep",
+    "conj_pres": [
+      "κρατάω",
+      "κρατάς",
+      "κρατάει",
+      "κρατάμε",
+      "κρατάτε",
+      "κρατάνε"
+    ],
+    "conj_past": [
+      "κράτησα",
+      "κράτησες",
+      "κράτησε",
+      "κρατήσαμε",
+      "κρατήσατε",
+      "κράτησαν"
+    ],
+    "conj_fut": [
+      "θα κρατήσω",
+      "θα κρατήσεις",
+      "θα κρατήσει",
+      "θα κρατήσουμε",
+      "θα κρατήσετε",
+      "θα κρατήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "daily",
+      "home"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} λουλούδια.",
+    "ex_ru": "Я держу цветы.",
+    "ex_en": "I am holding flowers.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ακούω",
+    "past": "άκουσα",
+    "future": "θα ακούσω",
+    "russian": "слушать, слышать",
+    "english": "to listen, hear",
+    "conj_pres": [
+      "ακούω",
+      "ακούς",
+      "ακούει",
+      "ακούμε",
+      "ακούτε",
+      "ακούνε"
+    ],
+    "conj_past": [
+      "άκουσα",
+      "άκουσες",
+      "άκουσε",
+      "ακούσαμε",
+      "ακούσατε",
+      "άκουσαν"
+    ],
+    "conj_fut": [
+      "θα ακούσω",
+      "θα ακούσεις",
+      "θα ακούσει",
+      "θα ακούσουμε",
+      "θα ακούσετε",
+      "θα ακούσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "social",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} μουσική.",
+    "ex_ru": "Я слушаю музыку.",
+    "ex_en": "I listen to music.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "κοιτάζω",
+    "past": "κοίταξα",
+    "future": "θα κοιτάξω",
+    "russian": "смотреть",
+    "english": "to look",
+    "conj_pres": [
+      "κοιτάζω",
+      "κοιτάζεις",
+      "κοιτάζει",
+      "κοιτάζουμε",
+      "κοιτάζετε",
+      "κοιτάζουν"
+    ],
+    "conj_past": [
+      "κοίταξα",
+      "κοίταξες",
+      "κοίταξε",
+      "κοιτάξαμε",
+      "κοιτάξατε",
+      "κοίταξαν"
+    ],
+    "conj_fut": [
+      "θα κοιτάξω",
+      "θα κοιτάξεις",
+      "θα κοιτάξει",
+      "θα κοιτάξουμε",
+      "θα κοιτάξετε",
+      "θα κοιτάξουν"
+    ],
+    "group": "a",
+    "topics": [
+      "daily",
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τον χάρτη.",
+    "ex_ru": "Я смотрю на карту.",
+    "ex_en": "I look at the map.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "δείχνω",
+    "past": "έδειξα",
+    "future": "θα δείξω",
+    "russian": "показывать",
+    "english": "to show",
+    "conj_pres": [
+      "δείχνω",
+      "δείχνεις",
+      "δείχνει",
+      "δείχνουμε",
+      "δείχνετε",
+      "δείχνουν"
+    ],
+    "conj_past": [
+      "έδειξα",
+      "έδειξες",
+      "έδειξε",
+      "δείξαμε",
+      "δείξατε",
+      "έδειξαν"
+    ],
+    "conj_fut": [
+      "θα δείξω",
+      "θα δείξεις",
+      "θα δείξει",
+      "θα δείξουμε",
+      "θα δείξετε",
+      "θα δείξουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το εισιτήριο.",
+    "ex_ru": "Я показываю билет.",
+    "ex_en": "I show the ticket.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "αφήνω",
+    "past": "άφησα",
+    "future": "θα αφήσω",
+    "russian": "оставлять, позволять",
+    "english": "to leave, let",
+    "conj_pres": [
+      "αφήνω",
+      "αφήνεις",
+      "αφήνει",
+      "αφήνουμε",
+      "αφήνετε",
+      "αφήνουν"
+    ],
+    "conj_past": [
+      "άφησα",
+      "άφησες",
+      "άφησε",
+      "αφήσαμε",
+      "αφήσατε",
+      "άφησαν"
+    ],
+    "conj_fut": [
+      "θα αφήσω",
+      "θα αφήσεις",
+      "θα αφήσει",
+      "θα αφήσουμε",
+      "θα αφήσετε",
+      "θα αφήσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "daily",
+      "home"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} ένα μήνυμα.",
+    "ex_ru": "Я оставляю сообщение.",
+    "ex_en": "I leave a message.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "πιάνω",
+    "past": "έπιασα",
+    "future": "θα πιάσω",
+    "russian": "хватать, ловить",
+    "english": "to catch, grasp",
+    "conj_pres": [
+      "πιάνω",
+      "πιάνεις",
+      "πιάνει",
+      "πιάνουμε",
+      "πιάνετε",
+      "πιάνουν"
+    ],
+    "conj_past": [
+      "έπιασα",
+      "έπιασες",
+      "έπιασε",
+      "πιάσαμε",
+      "πιάσατε",
+      "έπιασαν"
+    ],
+    "conj_fut": [
+      "θα πιάσω",
+      "θα πιάσεις",
+      "θα πιάσει",
+      "θα πιάσουμε",
+      "θα πιάσετε",
+      "θα πιάσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "daily",
+      "picnic"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την μπάλα.",
+    "ex_ru": "Я ловлю мяч.",
+    "ex_en": "I catch the ball.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "χάνω",
+    "past": "έχασα",
+    "future": "θα χάσω",
+    "russian": "терять, проигрывать",
+    "english": "to lose",
+    "conj_pres": [
+      "χάνω",
+      "χάνεις",
+      "χάνει",
+      "χάνουμε",
+      "χάνετε",
+      "χάνουν"
+    ],
+    "conj_past": [
+      "έχασα",
+      "έχασες",
+      "έχασε",
+      "χάσαμε",
+      "χάσατε",
+      "έχασαν"
+    ],
+    "conj_fut": [
+      "θα χάσω",
+      "θα χάσεις",
+      "θα χάσει",
+      "θα χάσουμε",
+      "θα χάσετε",
+      "θα χάσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "lost",
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το λεωφορείο.",
+    "ex_ru": "Я не успеваю на автобус.",
+    "ex_en": "I miss the bus.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "βρίσκομαι",
+    "past": "βρέθηκα",
+    "future": "θα βρεθώ",
+    "russian": "находиться",
+    "english": "to be located",
+    "conj_pres": [
+      "βρίσκομαι",
+      "βρίσκεσαι",
+      "βρίσκεται",
+      "βρισκόμαστε",
+      "βρίσκεστε",
+      "βρίσκονται"
+    ],
+    "conj_past": [
+      "βρέθηκα",
+      "βρέθηκες",
+      "βρέθηκε",
+      "βρεθήκαμε",
+      "βρεθήκατε",
+      "βρέθηκαν"
+    ],
+    "conj_fut": [
+      "θα βρεθώ",
+      "θα βρεθείς",
+      "θα βρεθεί",
+      "θα βρεθούμε",
+      "θα βρεθείτε",
+      "θα βρεθούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "travel",
+      "hotel"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} μπροστά στο ξενοδοχείο.",
+    "ex_ru": "Я нахожусь перед отелем.",
+    "ex_en": "I am in front of the hotel.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "γυρίζω",
+    "past": "γύρισα",
+    "future": "θα γυρίσω",
+    "russian": "возвращаться, поворачивать",
+    "english": "to return, turn",
+    "conj_pres": [
+      "γυρίζω",
+      "γυρίζεις",
+      "γυρίζει",
+      "γυρίζουμε",
+      "γυρίζετε",
+      "γυρίζουν"
+    ],
+    "conj_past": [
+      "γύρισα",
+      "γύρισες",
+      "γύρισε",
+      "γυρίσαμε",
+      "γυρίσατε",
+      "γύρισαν"
+    ],
+    "conj_fut": [
+      "θα γυρίσω",
+      "θα γυρίσεις",
+      "θα γυρίσει",
+      "θα γυρίσουμε",
+      "θα γυρίσετε",
+      "θα γυρίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "daily",
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} στο σπίτι στις έξι.",
+    "ex_ru": "Я возвращаюсь домой в шесть.",
+    "ex_en": "I return home at six.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "επιστρέφω",
+    "past": "επέστρεψα",
+    "future": "θα επιστρέψω",
+    "russian": "возвращаться, возвращать",
+    "english": "to return",
+    "conj_pres": [
+      "επιστρέφω",
+      "επιστρέφεις",
+      "επιστρέφει",
+      "επιστρέφουμε",
+      "επιστρέφετε",
+      "επιστρέφουν"
+    ],
+    "conj_past": [
+      "επέστρεψα",
+      "επέστρεψες",
+      "επέστρεψε",
+      "επιστρέψαμε",
+      "επιστρέψατε",
+      "επέστρεψαν"
+    ],
+    "conj_fut": [
+      "θα επιστρέψω",
+      "θα επιστρέψεις",
+      "θα επιστρέψει",
+      "θα επιστρέψουμε",
+      "θα επιστρέψετε",
+      "θα επιστρέψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "travel",
+      "shopping"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το βιβλίο στη βιβλιοθήκη.",
+    "ex_ru": "Я возвращаю книгу в библиотеку.",
+    "ex_en": "I return the book to the library.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "αρχίζω",
+    "past": "άρχισα",
+    "future": "θα αρχίσω",
+    "russian": "начинать",
+    "english": "to begin",
+    "conj_pres": [
+      "αρχίζω",
+      "αρχίζεις",
+      "αρχίζει",
+      "αρχίζουμε",
+      "αρχίζετε",
+      "αρχίζουν"
+    ],
+    "conj_past": [
+      "άρχισα",
+      "άρχισες",
+      "άρχισε",
+      "αρχίσαμε",
+      "αρχίσατε",
+      "άρχισαν"
+    ],
+    "conj_fut": [
+      "θα αρχίσω",
+      "θα αρχίσεις",
+      "θα αρχίσει",
+      "θα αρχίσουμε",
+      "θα αρχίσετε",
+      "θα αρχίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "daily"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το μάθημα στις εννιά.",
+    "ex_ru": "Я начинаю урок в девять.",
+    "ex_en": "I start the lesson at nine.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ξεκινάω / ξεκινώ",
+    "past": "ξεκίνησα",
+    "future": "θα ξεκινήσω",
+    "russian": "начинать, отправляться",
+    "english": "to start, set off",
+    "conj_pres": [
+      "ξεκινάω",
+      "ξεκινάς",
+      "ξεκινάει",
+      "ξεκινάμε",
+      "ξεκινάτε",
+      "ξεκινάνε"
+    ],
+    "conj_past": [
+      "ξεκίνησα",
+      "ξεκίνησες",
+      "ξεκίνησε",
+      "ξεκινήσαμε",
+      "ξεκινήσατε",
+      "ξεκίνησαν"
+    ],
+    "conj_fut": [
+      "θα ξεκινήσω",
+      "θα ξεκινήσεις",
+      "θα ξεκινήσει",
+      "θα ξεκινήσουμε",
+      "θα ξεκινήσετε",
+      "θα ξεκινήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "travel",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} για το σχολείο.",
+    "ex_ru": "Я отправляюсь в школу.",
+    "ex_en": "I set off for school.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "τελειώνω",
+    "past": "τελείωσα",
+    "future": "θα τελειώσω",
+    "russian": "заканчивать",
+    "english": "to finish",
+    "conj_pres": [
+      "τελειώνω",
+      "τελειώνεις",
+      "τελειώνει",
+      "τελειώνουμε",
+      "τελειώνετε",
+      "τελειώνουν"
+    ],
+    "conj_past": [
+      "τελείωσα",
+      "τελείωσες",
+      "τελείωσε",
+      "τελειώσαμε",
+      "τελειώσατε",
+      "τελείωσαν"
+    ],
+    "conj_fut": [
+      "θα τελειώσω",
+      "θα τελειώσεις",
+      "θα τελειώσει",
+      "θα τελειώσουμε",
+      "θα τελειώσετε",
+      "θα τελειώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "daily"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τη δουλειά στις πέντε.",
+    "ex_ru": "Я заканчиваю работу в пять.",
+    "ex_en": "I finish work at five.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "σταματάω / σταματώ",
+    "past": "σταμάτησα",
+    "future": "θα σταματήσω",
+    "russian": "останавливаться, прекращать",
+    "english": "to stop",
+    "conj_pres": [
+      "σταματάω",
+      "σταματάς",
+      "σταματάει",
+      "σταματάμε",
+      "σταματάτε",
+      "σταματάνε"
+    ],
+    "conj_past": [
+      "σταμάτησα",
+      "σταμάτησες",
+      "σταμάτησε",
+      "σταματήσαμε",
+      "σταματήσατε",
+      "σταμάτησαν"
+    ],
+    "conj_fut": [
+      "θα σταματήσω",
+      "θα σταματήσεις",
+      "θα σταματήσει",
+      "θα σταματήσουμε",
+      "θα σταματήσετε",
+      "θα σταματήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "travel",
+      "health"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} στη στάση.",
+    "ex_ru": "Я останавливаюсь на остановке.",
+    "ex_en": "I stop at the bus stop.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "χρησιμοποιώ",
+    "past": "χρησιμοποίησα",
+    "future": "θα χρησιμοποιήσω",
+    "russian": "использовать",
+    "english": "to use",
+    "conj_pres": [
+      "χρησιμοποιώ",
+      "χρησιμοποιείς",
+      "χρησιμοποιεί",
+      "χρησιμοποιούμε",
+      "χρησιμοποιείτε",
+      "χρησιμοποιούν"
+    ],
+    "conj_past": [
+      "χρησιμοποίησα",
+      "χρησιμοποίησες",
+      "χρησιμοποίησε",
+      "χρησιμοποιήσαμε",
+      "χρησιμοποιήσατε",
+      "χρησιμοποίησαν"
+    ],
+    "conj_fut": [
+      "θα χρησιμοποιήσω",
+      "θα χρησιμοποιήσεις",
+      "θα χρησιμοποιήσει",
+      "θα χρησιμοποιήσουμε",
+      "θα χρησιμοποιήσετε",
+      "θα χρησιμοποιήσουν"
+    ],
+    "group": "b2",
+    "topics": [
+      "work",
+      "daily"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τον υπολογιστή.",
+    "ex_ru": "Я использую компьютер.",
+    "ex_en": "I use the computer.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "χαλάω / χαλώ",
+    "past": "χάλασα",
+    "future": "θα χαλάσω",
+    "russian": "портить, ломать",
+    "english": "to spoil, break",
+    "conj_pres": [
+      "χαλάω",
+      "χαλάς",
+      "χαλάει",
+      "χαλάμε",
+      "χαλάτε",
+      "χαλάνε"
+    ],
+    "conj_past": [
+      "χάλασα",
+      "χάλασες",
+      "χάλασε",
+      "χαλάσαμε",
+      "χαλάσατε",
+      "χάλασαν"
+    ],
+    "conj_fut": [
+      "θα χαλάσω",
+      "θα χαλάσεις",
+      "θα χαλάσει",
+      "θα χαλάσουμε",
+      "θα χαλάσετε",
+      "θα χαλάσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "home",
+      "shopping"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το παιχνίδι κατά λάθος.",
+    "ex_ru": "Я случайно ломаю игрушку.",
+    "ex_en": "I break the toy by accident.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "διορθώνω",
+    "past": "διόρθωσα",
+    "future": "θα διορθώσω",
+    "russian": "исправлять",
+    "english": "to correct",
+    "conj_pres": [
+      "διορθώνω",
+      "διορθώνεις",
+      "διορθώνει",
+      "διορθώνουμε",
+      "διορθώνετε",
+      "διορθώνουν"
+    ],
+    "conj_past": [
+      "διόρθωσα",
+      "διόρθωσες",
+      "διόρθωσε",
+      "διορθώσαμε",
+      "διορθώσατε",
+      "διόρθωσαν"
+    ],
+    "conj_fut": [
+      "θα διορθώσω",
+      "θα διορθώσεις",
+      "θα διορθώσει",
+      "θα διορθώσουμε",
+      "θα διορθώσετε",
+      "θα διορθώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τα λάθη μου.",
+    "ex_ru": "Я исправляю свои ошибки.",
+    "ex_en": "I correct my mistakes.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "κρύβω",
+    "past": "έκρυψα",
+    "future": "θα κρύψω",
+    "russian": "прятать",
+    "english": "to hide",
+    "conj_pres": [
+      "κρύβω",
+      "κρύβεις",
+      "κρύβει",
+      "κρύβουμε",
+      "κρύβετε",
+      "κρύβουν"
+    ],
+    "conj_past": [
+      "έκρυψα",
+      "έκρυψες",
+      "έκρυψε",
+      "κρύψαμε",
+      "κρύψατε",
+      "έκρυψαν"
+    ],
+    "conj_fut": [
+      "θα κρύψω",
+      "θα κρύψεις",
+      "θα κρύψει",
+      "θα κρύψουμε",
+      "θα κρύψετε",
+      "θα κρύψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "daily"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το δώρο στην ντουλάπα.",
+    "ex_ru": "Я прячу подарок в шкаф.",
+    "ex_en": "I hide the present in the wardrobe.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "διώχνω",
+    "past": "έδιωξα",
+    "future": "θα διώξω",
+    "russian": "прогонять",
+    "english": "to send away",
+    "conj_pres": [
+      "διώχνω",
+      "διώχνεις",
+      "διώχνει",
+      "διώχνουμε",
+      "διώχνετε",
+      "διώχνουν"
+    ],
+    "conj_past": [
+      "έδιωξα",
+      "έδιωξες",
+      "έδιωξε",
+      "διώξαμε",
+      "διώξατε",
+      "έδιωξαν"
+    ],
+    "conj_fut": [
+      "θα διώξω",
+      "θα διώξεις",
+      "θα διώξει",
+      "θα διώξουμε",
+      "θα διώξετε",
+      "θα διώξουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "picnic"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τις μύγες από το τραπέζι.",
+    "ex_ru": "Я отгоняю мух от стола.",
+    "ex_en": "I chase the flies away from the table.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "πετάω / πετώ",
+    "past": "πέταξα",
+    "future": "θα πετάξω",
+    "russian": "летать, бросать",
+    "english": "to fly, throw",
+    "conj_pres": [
+      "πετάω",
+      "πετάς",
+      "πετάει",
+      "πετάμε",
+      "πετάτε",
+      "πετάνε"
+    ],
+    "conj_past": [
+      "πέταξα",
+      "πέταξες",
+      "πέταξε",
+      "πετάξαμε",
+      "πετάξατε",
+      "πέταξαν"
+    ],
+    "conj_fut": [
+      "θα πετάξω",
+      "θα πετάξεις",
+      "θα πετάξει",
+      "θα πετάξουμε",
+      "θα πετάξετε",
+      "θα πετάξουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "travel",
+      "picnic"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την μπάλα.",
+    "ex_ru": "Я бросаю мяч.",
+    "ex_en": "I throw the ball.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "μαζεύω",
+    "past": "μάζεψα",
+    "future": "θα μαζέψω",
+    "russian": "собирать, убирать",
+    "english": "to collect, tidy",
+    "conj_pres": [
+      "μαζεύω",
+      "μαζεύεις",
+      "μαζεύει",
+      "μαζεύουμε",
+      "μαζεύετε",
+      "μαζεύουν"
+    ],
+    "conj_past": [
+      "μάζεψα",
+      "μάζεψες",
+      "μάζεψε",
+      "μαζέψαμε",
+      "μαζέψατε",
+      "μάζεψαν"
+    ],
+    "conj_fut": [
+      "θα μαζέψω",
+      "θα μαζέψεις",
+      "θα μαζέψει",
+      "θα μαζέψουμε",
+      "θα μαζέψετε",
+      "θα μαζέψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "picnic"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τα παιχνίδια.",
+    "ex_ru": "Я убираю игрушки.",
+    "ex_en": "I put away the toys.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "κοιμάμαι",
+    "past": "κοιμήθηκα",
+    "future": "θα κοιμηθώ",
+    "russian": "спать",
+    "english": "to sleep",
+    "conj_pres": [
+      "κοιμάμαι",
+      "κοιμάσαι",
+      "κοιμάται",
+      "κοιμόμαστε",
+      "κοιμάστε",
+      "κοιμούνται"
+    ],
+    "conj_past": [
+      "κοιμήθηκα",
+      "κοιμήθηκες",
+      "κοιμήθηκε",
+      "κοιμηθήκαμε",
+      "κοιμηθήκατε",
+      "κοιμήθηκαν"
+    ],
+    "conj_fut": [
+      "θα κοιμηθώ",
+      "θα κοιμηθείς",
+      "θα κοιμηθεί",
+      "θα κοιμηθούμε",
+      "θα κοιμηθείτε",
+      "θα κοιμηθούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "daily",
+      "health"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} οκτώ ώρες κάθε βράδυ.",
+    "ex_ru": "Я сплю восемь часов каждую ночь.",
+    "ex_en": "I sleep eight hours every night.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ξυπνάω / ξυπνώ",
+    "past": "ξύπνησα",
+    "future": "θα ξυπνήσω",
+    "russian": "просыпаться, будить",
+    "english": "to wake up",
+    "conj_pres": [
+      "ξυπνάω",
+      "ξυπνάς",
+      "ξυπνάει",
+      "ξυπνάμε",
+      "ξυπνάτε",
+      "ξυπνάνε"
+    ],
+    "conj_past": [
+      "ξύπνησα",
+      "ξύπνησες",
+      "ξύπνησε",
+      "ξυπνήσαμε",
+      "ξυπνήσατε",
+      "ξύπνησαν"
+    ],
+    "conj_fut": [
+      "θα ξυπνήσω",
+      "θα ξυπνήσεις",
+      "θα ξυπνήσει",
+      "θα ξυπνήσουμε",
+      "θα ξυπνήσετε",
+      "θα ξυπνήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "daily"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} στις επτά.",
+    "ex_ru": "Я просыпаюсь в семь.",
+    "ex_en": "I wake up at seven.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ξαπλώνω",
+    "past": "ξάπλωσα",
+    "future": "θα ξαπλώσω",
+    "russian": "ложиться, лежать",
+    "english": "to lie down",
+    "conj_pres": [
+      "ξαπλώνω",
+      "ξαπλώνεις",
+      "ξαπλώνει",
+      "ξαπλώνουμε",
+      "ξαπλώνετε",
+      "ξαπλώνουν"
+    ],
+    "conj_past": [
+      "ξάπλωσα",
+      "ξάπλωσες",
+      "ξάπλωσε",
+      "ξαπλώσαμε",
+      "ξαπλώσατε",
+      "ξάπλωσαν"
+    ],
+    "conj_fut": [
+      "θα ξαπλώσω",
+      "θα ξαπλώσεις",
+      "θα ξαπλώσει",
+      "θα ξαπλώσουμε",
+      "θα ξαπλώσετε",
+      "θα ξαπλώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "health"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} στον καναπέ.",
+    "ex_ru": "Я ложусь на диван.",
+    "ex_en": "I lie down on the sofa.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ντύνομαι",
+    "past": "ντύθηκα",
+    "future": "θα ντυθώ",
+    "russian": "одеваться",
+    "english": "to get dressed",
+    "conj_pres": [
+      "ντύνομαι",
+      "ντύνεσαι",
+      "ντύνεται",
+      "ντυνόμαστε",
+      "ντύνεστε",
+      "ντύνονται"
+    ],
+    "conj_past": [
+      "ντύθηκα",
+      "ντύθηκες",
+      "ντύθηκε",
+      "ντυθήκαμε",
+      "ντυθήκατε",
+      "ντύθηκαν"
+    ],
+    "conj_fut": [
+      "θα ντυθώ",
+      "θα ντυθείς",
+      "θα ντυθεί",
+      "θα ντυθούμε",
+      "θα ντυθείτε",
+      "θα ντυθούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "daily",
+      "home"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} πριν από το πρωινό.",
+    "ex_ru": "Я одеваюсь перед завтраком.",
+    "ex_en": "I get dressed before breakfast.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ξεκουράζομαι",
+    "past": "ξεκουράστηκα",
+    "future": "θα ξεκουραστώ",
+    "russian": "отдыхать",
+    "english": "to rest",
+    "conj_pres": [
+      "ξεκουράζομαι",
+      "ξεκουράζεσαι",
+      "ξεκουράζεται",
+      "ξεκουραζόμαστε",
+      "ξεκουράζεστε",
+      "ξεκουράζονται"
+    ],
+    "conj_past": [
+      "ξεκουράστηκα",
+      "ξεκουράστηκες",
+      "ξεκουράστηκε",
+      "ξεκουραστήκαμε",
+      "ξεκουραστήκατε",
+      "ξεκουράστηκαν"
+    ],
+    "conj_fut": [
+      "θα ξεκουραστώ",
+      "θα ξεκουραστείς",
+      "θα ξεκουραστεί",
+      "θα ξεκουραστούμε",
+      "θα ξεκουραστείτε",
+      "θα ξεκουραστούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "health",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} μετά τη δουλειά.",
+    "ex_ru": "Я отдыхаю после работы.",
+    "ex_en": "I rest after work.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "κουράζομαι",
+    "past": "κουράστηκα",
+    "future": "θα κουραστώ",
+    "russian": "уставать",
+    "english": "to get tired",
+    "conj_pres": [
+      "κουράζομαι",
+      "κουράζεσαι",
+      "κουράζεται",
+      "κουραζόμαστε",
+      "κουράζεστε",
+      "κουράζονται"
+    ],
+    "conj_past": [
+      "κουράστηκα",
+      "κουράστηκες",
+      "κουράστηκε",
+      "κουραστήκαμε",
+      "κουραστήκατε",
+      "κουράστηκαν"
+    ],
+    "conj_fut": [
+      "θα κουραστώ",
+      "θα κουραστείς",
+      "θα κουραστεί",
+      "θα κουραστούμε",
+      "θα κουραστείτε",
+      "θα κουραστούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "health",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} όταν δουλεύω πολλές ώρες.",
+    "ex_ru": "Я устаю, когда работаю много часов.",
+    "ex_en": "I get tired when I work long hours.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "κουράζω",
+    "past": "κούρασα",
+    "future": "θα κουράσω",
+    "russian": "утомлять",
+    "english": "to tire",
+    "conj_pres": [
+      "κουράζω",
+      "κουράζεις",
+      "κουράζει",
+      "κουράζουμε",
+      "κουράζετε",
+      "κουράζουν"
+    ],
+    "conj_past": [
+      "κούρασα",
+      "κούρασες",
+      "κούρασε",
+      "κουράσαμε",
+      "κουράσατε",
+      "κούρασαν"
+    ],
+    "conj_fut": [
+      "θα κουράσω",
+      "θα κουράσεις",
+      "θα κουράσει",
+      "θα κουράσουμε",
+      "θα κουράσετε",
+      "θα κουράσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "health",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τα μάτια μου με τον υπολογιστή.",
+    "ex_ru": "Я утомляю глаза работой за компьютером.",
+    "ex_en": "I tire my eyes by using the computer.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "πεινάω / πεινώ",
+    "past": "πείνασα",
+    "future": "θα πεινάσω",
+    "russian": "хотеть есть",
+    "english": "to be hungry",
+    "conj_pres": [
+      "πεινάω",
+      "πεινάς",
+      "πεινάει",
+      "πεινάμε",
+      "πεινάτε",
+      "πεινάνε"
+    ],
+    "conj_past": [
+      "πείνασα",
+      "πείνασες",
+      "πείνασε",
+      "πεινάσαμε",
+      "πεινάσατε",
+      "πείνασαν"
+    ],
+    "conj_fut": [
+      "θα πεινάσω",
+      "θα πεινάσεις",
+      "θα πεινάσει",
+      "θα πεινάσουμε",
+      "θα πεινάσετε",
+      "θα πεινάσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "food",
+      "health"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} μετά το μάθημα.",
+    "ex_ru": "Я хочу есть после урока.",
+    "ex_en": "I am hungry after the lesson.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "μαγειρεύω",
+    "past": "μαγείρεψα",
+    "future": "θα μαγειρέψω",
+    "russian": "готовить еду",
+    "english": "to cook",
+    "conj_pres": [
+      "μαγειρεύω",
+      "μαγειρεύεις",
+      "μαγειρεύει",
+      "μαγειρεύουμε",
+      "μαγειρεύετε",
+      "μαγειρεύουν"
+    ],
+    "conj_past": [
+      "μαγείρεψα",
+      "μαγείρεψες",
+      "μαγείρεψε",
+      "μαγειρέψαμε",
+      "μαγειρέψατε",
+      "μαγείρεψαν"
+    ],
+    "conj_fut": [
+      "θα μαγειρέψω",
+      "θα μαγειρέψεις",
+      "θα μαγειρέψει",
+      "θα μαγειρέψουμε",
+      "θα μαγειρέψετε",
+      "θα μαγειρέψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "food",
+      "home"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} φαγητό για την οικογένεια.",
+    "ex_ru": "Я готовлю еду для семьи.",
+    "ex_en": "I cook food for the family.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ετοιμάζω",
+    "past": "ετοίμασα",
+    "future": "θα ετοιμάσω",
+    "russian": "подготавливать",
+    "english": "to prepare",
+    "conj_pres": [
+      "ετοιμάζω",
+      "ετοιμάζεις",
+      "ετοιμάζει",
+      "ετοιμάζουμε",
+      "ετοιμάζετε",
+      "ετοιμάζουν"
+    ],
+    "conj_past": [
+      "ετοίμασα",
+      "ετοίμασες",
+      "ετοίμασε",
+      "ετοιμάσαμε",
+      "ετοιμάσατε",
+      "ετοίμασαν"
+    ],
+    "conj_fut": [
+      "θα ετοιμάσω",
+      "θα ετοιμάσεις",
+      "θα ετοιμάσει",
+      "θα ετοιμάσουμε",
+      "θα ετοιμάσετε",
+      "θα ετοιμάσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "food",
+      "home"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το πρωινό.",
+    "ex_ru": "Я готовлю завтрак.",
+    "ex_en": "I prepare breakfast.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "καθαρίζω",
+    "past": "καθάρισα",
+    "future": "θα καθαρίσω",
+    "russian": "чистить, убирать",
+    "english": "to clean",
+    "conj_pres": [
+      "καθαρίζω",
+      "καθαρίζεις",
+      "καθαρίζει",
+      "καθαρίζουμε",
+      "καθαρίζετε",
+      "καθαρίζουν"
+    ],
+    "conj_past": [
+      "καθάρισα",
+      "καθάρισες",
+      "καθάρισε",
+      "καθαρίσαμε",
+      "καθαρίσατε",
+      "καθάρισαν"
+    ],
+    "conj_fut": [
+      "θα καθαρίσω",
+      "θα καθαρίσεις",
+      "θα καθαρίσει",
+      "θα καθαρίσουμε",
+      "θα καθαρίσετε",
+      "θα καθαρίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "daily"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την κουζίνα.",
+    "ex_ru": "Я убираю кухню.",
+    "ex_en": "I clean the kitchen.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "σκουπίζω",
+    "past": "σκούπισα",
+    "future": "θα σκουπίσω",
+    "russian": "подметать, вытирать",
+    "english": "to sweep, wipe",
+    "conj_pres": [
+      "σκουπίζω",
+      "σκουπίζεις",
+      "σκουπίζει",
+      "σκουπίζουμε",
+      "σκουπίζετε",
+      "σκουπίζουν"
+    ],
+    "conj_past": [
+      "σκούπισα",
+      "σκούπισες",
+      "σκούπισε",
+      "σκουπίσαμε",
+      "σκουπίσατε",
+      "σκούπισαν"
+    ],
+    "conj_fut": [
+      "θα σκουπίσω",
+      "θα σκουπίσεις",
+      "θα σκουπίσει",
+      "θα σκουπίσουμε",
+      "θα σκουπίσετε",
+      "θα σκουπίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "daily"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το πάτωμα.",
+    "ex_ru": "Я подметаю пол.",
+    "ex_en": "I sweep the floor.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "κόβω",
+    "past": "έκοψα",
+    "future": "θα κόψω",
+    "russian": "резать",
+    "english": "to cut",
+    "conj_pres": [
+      "κόβω",
+      "κόβεις",
+      "κόβει",
+      "κόβουμε",
+      "κόβετε",
+      "κόβουν"
+    ],
+    "conj_past": [
+      "έκοψα",
+      "έκοψες",
+      "έκοψε",
+      "κόψαμε",
+      "κόψατε",
+      "έκοψαν"
+    ],
+    "conj_fut": [
+      "θα κόψω",
+      "θα κόψεις",
+      "θα κόψει",
+      "θα κόψουμε",
+      "θα κόψετε",
+      "θα κόψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "food",
+      "home"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το ψωμί.",
+    "ex_ru": "Я режу хлеб.",
+    "ex_en": "I cut the bread.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "προσθέτω",
+    "past": "πρόσθεσα",
+    "future": "θα προσθέσω",
+    "russian": "добавлять",
+    "english": "to add",
+    "conj_pres": [
+      "προσθέτω",
+      "προσθέτεις",
+      "προσθέτει",
+      "προσθέτουμε",
+      "προσθέτετε",
+      "προσθέτουν"
+    ],
+    "conj_past": [
+      "πρόσθεσα",
+      "πρόσθεσες",
+      "πρόσθεσε",
+      "προσθέσαμε",
+      "προσθέσατε",
+      "πρόσθεσαν"
+    ],
+    "conj_fut": [
+      "θα προσθέσω",
+      "θα προσθέσεις",
+      "θα προσθέσει",
+      "θα προσθέσουμε",
+      "θα προσθέσετε",
+      "θα προσθέσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "food",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} λίγο αλάτι.",
+    "ex_ru": "Я добавляю немного соли.",
+    "ex_en": "I add a little salt.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "λιώνω",
+    "past": "έλιωσα",
+    "future": "θα λιώσω",
+    "russian": "таять, растапливать",
+    "english": "to melt",
+    "conj_pres": [
+      "λιώνω",
+      "λιώνεις",
+      "λιώνει",
+      "λιώνουμε",
+      "λιώνετε",
+      "λιώνουν"
+    ],
+    "conj_past": [
+      "έλιωσα",
+      "έλιωσες",
+      "έλιωσε",
+      "λιώσαμε",
+      "λιώσατε",
+      "έλιωσαν"
+    ],
+    "conj_fut": [
+      "θα λιώσω",
+      "θα λιώσεις",
+      "θα λιώσει",
+      "θα λιώσουμε",
+      "θα λιώσετε",
+      "θα λιώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "food",
+      "home"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το βούτυρο.",
+    "ex_ru": "Я растапливаю масло.",
+    "ex_en": "I melt the butter.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ανάβω",
+    "past": "άναψα",
+    "future": "θα ανάψω",
+    "russian": "зажигать, включать",
+    "english": "to light, switch on",
+    "conj_pres": [
+      "ανάβω",
+      "ανάβεις",
+      "ανάβει",
+      "ανάβουμε",
+      "ανάβετε",
+      "ανάβουν"
+    ],
+    "conj_past": [
+      "άναψα",
+      "άναψες",
+      "άναψε",
+      "ανάψαμε",
+      "ανάψατε",
+      "άναψαν"
+    ],
+    "conj_fut": [
+      "θα ανάψω",
+      "θα ανάψεις",
+      "θα ανάψει",
+      "θα ανάψουμε",
+      "θα ανάψετε",
+      "θα ανάψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "daily"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το φως.",
+    "ex_ru": "Я включаю свет.",
+    "ex_en": "I turn on the light.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "σβήνω",
+    "past": "έσβησα",
+    "future": "θα σβήσω",
+    "russian": "гасить, выключать, стирать",
+    "english": "to extinguish, switch off, erase",
+    "conj_pres": [
+      "σβήνω",
+      "σβήνεις",
+      "σβήνει",
+      "σβήνουμε",
+      "σβήνετε",
+      "σβήνουν"
+    ],
+    "conj_past": [
+      "έσβησα",
+      "έσβησες",
+      "έσβησε",
+      "σβήσαμε",
+      "σβήσατε",
+      "έσβησαν"
+    ],
+    "conj_fut": [
+      "θα σβήσω",
+      "θα σβήσεις",
+      "θα σβήσει",
+      "θα σβήσουμε",
+      "θα σβήσετε",
+      "θα σβήσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το φως πριν φύγω.",
+    "ex_ru": "Я выключаю свет перед уходом.",
+    "ex_en": "I turn off the light before I leave.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "βάφω",
+    "past": "έβαψα",
+    "future": "θα βάψω",
+    "russian": "красить",
+    "english": "to paint",
+    "conj_pres": [
+      "βάφω",
+      "βάφεις",
+      "βάφει",
+      "βάφουμε",
+      "βάφετε",
+      "βάφουν"
+    ],
+    "conj_past": [
+      "έβαψα",
+      "έβαψες",
+      "έβαψε",
+      "βάψαμε",
+      "βάψατε",
+      "έβαψαν"
+    ],
+    "conj_fut": [
+      "θα βάψω",
+      "θα βάψεις",
+      "θα βάψει",
+      "θα βάψουμε",
+      "θα βάψετε",
+      "θα βάψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τον τοίχο.",
+    "ex_ru": "Я крашу стену.",
+    "ex_en": "I paint the wall.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ποτίζω",
+    "past": "πότισα",
+    "future": "θα ποτίσω",
+    "russian": "поливать",
+    "english": "to water",
+    "conj_pres": [
+      "ποτίζω",
+      "ποτίζεις",
+      "ποτίζει",
+      "ποτίζουμε",
+      "ποτίζετε",
+      "ποτίζουν"
+    ],
+    "conj_past": [
+      "πότισα",
+      "πότισες",
+      "πότισε",
+      "ποτίσαμε",
+      "ποτίσατε",
+      "πότισαν"
+    ],
+    "conj_fut": [
+      "θα ποτίσω",
+      "θα ποτίσεις",
+      "θα ποτίσει",
+      "θα ποτίσουμε",
+      "θα ποτίσετε",
+      "θα ποτίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "picnic"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τα λουλούδια.",
+    "ex_ru": "Я поливаю цветы.",
+    "ex_en": "I water the flowers.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "φυτεύω",
+    "past": "φύτεψα",
+    "future": "θα φυτέψω",
+    "russian": "сажать растения",
+    "english": "to plant",
+    "conj_pres": [
+      "φυτεύω",
+      "φυτεύεις",
+      "φυτεύει",
+      "φυτεύουμε",
+      "φυτεύετε",
+      "φυτεύουν"
+    ],
+    "conj_past": [
+      "φύτεψα",
+      "φύτεψες",
+      "φύτεψε",
+      "φυτέψαμε",
+      "φυτέψατε",
+      "φύτεψαν"
+    ],
+    "conj_fut": [
+      "θα φυτέψω",
+      "θα φυτέψεις",
+      "θα φυτέψει",
+      "θα φυτέψουμε",
+      "θα φυτέψετε",
+      "θα φυτέψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "picnic"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} ένα δέντρο.",
+    "ex_ru": "Я сажаю дерево.",
+    "ex_en": "I plant a tree.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ρωτάω / ρωτώ",
+    "past": "ρώτησα",
+    "future": "θα ρωτήσω",
+    "russian": "спрашивать",
+    "english": "to ask",
+    "conj_pres": [
+      "ρωτάω",
+      "ρωτάς",
+      "ρωτάει",
+      "ρωτάμε",
+      "ρωτάτε",
+      "ρωτάνε"
+    ],
+    "conj_past": [
+      "ρώτησα",
+      "ρώτησες",
+      "ρώτησε",
+      "ρωτήσαμε",
+      "ρωτήσατε",
+      "ρώτησαν"
+    ],
+    "conj_fut": [
+      "θα ρωτήσω",
+      "θα ρωτήσεις",
+      "θα ρωτήσει",
+      "θα ρωτήσουμε",
+      "θα ρωτήσετε",
+      "θα ρωτήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "social",
+      "work",
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τον δάσκαλο.",
+    "ex_ru": "Я спрашиваю учителя.",
+    "ex_en": "I ask the teacher.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "απαντάω / απαντώ",
+    "past": "απάντησα",
+    "future": "θα απαντήσω",
+    "russian": "отвечать",
+    "english": "to answer",
+    "conj_pres": [
+      "απαντάω",
+      "απαντάς",
+      "απαντάει",
+      "απαντάμε",
+      "απαντάτε",
+      "απαντάνε"
+    ],
+    "conj_past": [
+      "απάντησα",
+      "απάντησες",
+      "απάντησε",
+      "απαντήσαμε",
+      "απαντήσατε",
+      "απάντησαν"
+    ],
+    "conj_fut": [
+      "θα απαντήσω",
+      "θα απαντήσεις",
+      "θα απαντήσει",
+      "θα απαντήσουμε",
+      "θα απαντήσετε",
+      "θα απαντήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "social",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} στο μήνυμά σου.",
+    "ex_ru": "Я отвечаю на твоё сообщение.",
+    "ex_en": "I reply to your message.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "εξηγώ",
+    "past": "εξήγησα",
+    "future": "θα εξηγήσω",
+    "russian": "объяснять",
+    "english": "to explain",
+    "conj_pres": [
+      "εξηγώ",
+      "εξηγείς",
+      "εξηγεί",
+      "εξηγούμε",
+      "εξηγείτε",
+      "εξηγούν"
+    ],
+    "conj_past": [
+      "εξήγησα",
+      "εξήγησες",
+      "εξήγησε",
+      "εξηγήσαμε",
+      "εξηγήσατε",
+      "εξήγησαν"
+    ],
+    "conj_fut": [
+      "θα εξηγήσω",
+      "θα εξηγήσεις",
+      "θα εξηγήσει",
+      "θα εξηγήσουμε",
+      "θα εξηγήσετε",
+      "θα εξηγήσουν"
+    ],
+    "group": "b2",
+    "topics": [
+      "work",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την άσκηση.",
+    "ex_ru": "Я объясняю упражнение.",
+    "ex_en": "I explain the exercise.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "συζητάω / συζητώ",
+    "past": "συζήτησα",
+    "future": "θα συζητήσω",
+    "russian": "обсуждать",
+    "english": "to discuss",
+    "conj_pres": [
+      "συζητάω",
+      "συζητάς",
+      "συζητάει",
+      "συζητάμε",
+      "συζητάτε",
+      "συζητάνε"
+    ],
+    "conj_past": [
+      "συζήτησα",
+      "συζήτησες",
+      "συζήτησε",
+      "συζητήσαμε",
+      "συζητήσατε",
+      "συζήτησαν"
+    ],
+    "conj_fut": [
+      "θα συζητήσω",
+      "θα συζητήσεις",
+      "θα συζητήσει",
+      "θα συζητήσουμε",
+      "θα συζητήσετε",
+      "θα συζητήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "social",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το σχέδιο με την ομάδα.",
+    "ex_ru": "Я обсуждаю план с командой.",
+    "ex_en": "I discuss the plan with the team.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "περιγράφω",
+    "past": "περιέγραψα",
+    "future": "θα περιγράψω",
+    "russian": "описывать",
+    "english": "to describe",
+    "conj_pres": [
+      "περιγράφω",
+      "περιγράφεις",
+      "περιγράφει",
+      "περιγράφουμε",
+      "περιγράφετε",
+      "περιγράφουν"
+    ],
+    "conj_past": [
+      "περιέγραψα",
+      "περιέγραψες",
+      "περιέγραψε",
+      "περιγράψαμε",
+      "περιγράψατε",
+      "περιέγραψαν"
+    ],
+    "conj_fut": [
+      "θα περιγράψω",
+      "θα περιγράψεις",
+      "θα περιγράψει",
+      "θα περιγράψουμε",
+      "θα περιγράψετε",
+      "θα περιγράψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "social",
+      "lost"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την τσάντα μου.",
+    "ex_ru": "Я описываю свою сумку.",
+    "ex_en": "I describe my bag.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "προτείνω",
+    "past": "πρότεινα",
+    "future": "θα προτείνω",
+    "russian": "предлагать",
+    "english": "to suggest",
+    "conj_pres": [
+      "προτείνω",
+      "προτείνεις",
+      "προτείνει",
+      "προτείνουμε",
+      "προτείνετε",
+      "προτείνουν"
+    ],
+    "conj_past": [
+      "πρότεινα",
+      "πρότεινες",
+      "πρότεινε",
+      "προτείναμε",
+      "προτείνατε",
+      "πρότειναν"
+    ],
+    "conj_fut": [
+      "θα προτείνω",
+      "θα προτείνεις",
+      "θα προτείνει",
+      "θα προτείνουμε",
+      "θα προτείνετε",
+      "θα προτείνουν"
+    ],
+    "group": "a",
+    "topics": [
+      "social",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} να πάμε στην παραλία.",
+    "ex_ru": "Я предлагаю пойти на пляж.",
+    "ex_en": "I suggest going to the beach.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "συμφωνώ",
+    "past": "συμφώνησα",
+    "future": "θα συμφωνήσω",
+    "russian": "соглашаться",
+    "english": "to agree",
+    "conj_pres": [
+      "συμφωνώ",
+      "συμφωνείς",
+      "συμφωνεί",
+      "συμφωνούμε",
+      "συμφωνείτε",
+      "συμφωνούν"
+    ],
+    "conj_past": [
+      "συμφώνησα",
+      "συμφώνησες",
+      "συμφώνησε",
+      "συμφωνήσαμε",
+      "συμφωνήσατε",
+      "συμφώνησαν"
+    ],
+    "conj_fut": [
+      "θα συμφωνήσω",
+      "θα συμφωνήσεις",
+      "θα συμφωνήσει",
+      "θα συμφωνήσουμε",
+      "θα συμφωνήσετε",
+      "θα συμφωνήσουν"
+    ],
+    "group": "b2",
+    "topics": [
+      "social",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} μαζί σου.",
+    "ex_ru": "Я с тобой согласен.",
+    "ex_en": "I agree with you.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "καλώ",
+    "past": "κάλεσα",
+    "future": "θα καλέσω",
+    "russian": "звать, приглашать",
+    "english": "to call, invite",
+    "conj_pres": [
+      "καλώ",
+      "καλείς",
+      "καλεί",
+      "καλούμε",
+      "καλείτε",
+      "καλούν"
+    ],
+    "conj_past": [
+      "κάλεσα",
+      "κάλεσες",
+      "κάλεσε",
+      "καλέσαμε",
+      "καλέσατε",
+      "κάλεσαν"
+    ],
+    "conj_fut": [
+      "θα καλέσω",
+      "θα καλέσεις",
+      "θα καλέσει",
+      "θα καλέσουμε",
+      "θα καλέσετε",
+      "θα καλέσουν"
+    ],
+    "group": "b2",
+    "topics": [
+      "social",
+      "doctor"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τον γιατρό.",
+    "ex_ru": "Я вызываю врача.",
+    "ex_en": "I call the doctor.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "προσκαλώ",
+    "past": "προσκάλεσα",
+    "future": "θα προσκαλέσω",
+    "russian": "приглашать",
+    "english": "to invite",
+    "conj_pres": [
+      "προσκαλώ",
+      "προσκαλείς",
+      "προσκαλεί",
+      "προσκαλούμε",
+      "προσκαλείτε",
+      "προσκαλούν"
+    ],
+    "conj_past": [
+      "προσκάλεσα",
+      "προσκάλεσες",
+      "προσκάλεσε",
+      "προσκαλέσαμε",
+      "προσκαλέσατε",
+      "προσκάλεσαν"
+    ],
+    "conj_fut": [
+      "θα προσκαλέσω",
+      "θα προσκαλέσεις",
+      "θα προσκαλέσει",
+      "θα προσκαλέσουμε",
+      "θα προσκαλέσετε",
+      "θα προσκαλέσουν"
+    ],
+    "group": "b2",
+    "topics": [
+      "social",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τους φίλους μου στο σπίτι.",
+    "ex_ru": "Я приглашаю друзей домой.",
+    "ex_en": "I invite my friends home.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "συναντάω / συναντώ",
+    "past": "συνάντησα",
+    "future": "θα συναντήσω",
+    "russian": "встречать",
+    "english": "to meet",
+    "conj_pres": [
+      "συναντάω",
+      "συναντάς",
+      "συναντάει",
+      "συναντάμε",
+      "συναντάτε",
+      "συναντάνε"
+    ],
+    "conj_past": [
+      "συνάντησα",
+      "συνάντησες",
+      "συνάντησε",
+      "συναντήσαμε",
+      "συναντήσατε",
+      "συνάντησαν"
+    ],
+    "conj_fut": [
+      "θα συναντήσω",
+      "θα συναντήσεις",
+      "θα συναντήσει",
+      "θα συναντήσουμε",
+      "θα συναντήσετε",
+      "θα συναντήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "social",
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την Άννα στο πάρκο.",
+    "ex_ru": "Я встречаю Анну в парке.",
+    "ex_en": "I meet Anna in the park.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "γνωρίζω",
+    "past": "γνώρισα",
+    "future": "θα γνωρίσω",
+    "russian": "знать, знакомиться",
+    "english": "to know, meet",
+    "conj_pres": [
+      "γνωρίζω",
+      "γνωρίζεις",
+      "γνωρίζει",
+      "γνωρίζουμε",
+      "γνωρίζετε",
+      "γνωρίζουν"
+    ],
+    "conj_past": [
+      "γνώρισα",
+      "γνώρισες",
+      "γνώρισε",
+      "γνωρίσαμε",
+      "γνωρίσατε",
+      "γνώρισαν"
+    ],
+    "conj_fut": [
+      "θα γνωρίσω",
+      "θα γνωρίσεις",
+      "θα γνωρίσει",
+      "θα γνωρίσουμε",
+      "θα γνωρίσετε",
+      "θα γνωρίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "social",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} έναν νέο συνάδελφο.",
+    "ex_ru": "Я знакомлюсь с новым коллегой.",
+    "ex_en": "I meet a new colleague.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "συστήνω",
+    "past": "σύστησα",
+    "future": "θα συστήσω",
+    "russian": "представлять, рекомендовать",
+    "english": "to introduce, recommend",
+    "conj_pres": [
+      "συστήνω",
+      "συστήνεις",
+      "συστήνει",
+      "συστήνουμε",
+      "συστήνετε",
+      "συστήνουν"
+    ],
+    "conj_past": [
+      "σύστησα",
+      "σύστησες",
+      "σύστησε",
+      "συστήσαμε",
+      "συστήσατε",
+      "σύστησαν"
+    ],
+    "conj_fut": [
+      "θα συστήσω",
+      "θα συστήσεις",
+      "θα συστήσει",
+      "θα συστήσουμε",
+      "θα συστήσετε",
+      "θα συστήσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "social",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τον φίλο μου στην Άννα.",
+    "ex_ru": "Я представляю своего друга Анне.",
+    "ex_en": "I introduce my friend to Anna.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "χαιρετάω / χαιρετώ",
+    "past": "χαιρέτησα",
+    "future": "θα χαιρετήσω",
+    "russian": "приветствовать",
+    "english": "to greet",
+    "conj_pres": [
+      "χαιρετάω",
+      "χαιρετάς",
+      "χαιρετάει",
+      "χαιρετάμε",
+      "χαιρετάτε",
+      "χαιρετάνε"
+    ],
+    "conj_past": [
+      "χαιρέτησα",
+      "χαιρέτησες",
+      "χαιρέτησε",
+      "χαιρετήσαμε",
+      "χαιρετήσατε",
+      "χαιρέτησαν"
+    ],
+    "conj_fut": [
+      "θα χαιρετήσω",
+      "θα χαιρετήσεις",
+      "θα χαιρετήσει",
+      "θα χαιρετήσουμε",
+      "θα χαιρετήσετε",
+      "θα χαιρετήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "social",
+      "daily"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τους γείτονες.",
+    "ex_ru": "Я здороваюсь с соседями.",
+    "ex_en": "I greet the neighbours.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ευχαριστώ",
+    "past": "ευχαρίστησα",
+    "future": "θα ευχαριστήσω",
+    "russian": "благодарить",
+    "english": "to thank",
+    "conj_pres": [
+      "ευχαριστώ",
+      "ευχαριστείς",
+      "ευχαριστεί",
+      "ευχαριστούμε",
+      "ευχαριστείτε",
+      "ευχαριστούν"
+    ],
+    "conj_past": [
+      "ευχαρίστησα",
+      "ευχαρίστησες",
+      "ευχαρίστησε",
+      "ευχαριστήσαμε",
+      "ευχαριστήσατε",
+      "ευχαρίστησαν"
+    ],
+    "conj_fut": [
+      "θα ευχαριστήσω",
+      "θα ευχαριστήσεις",
+      "θα ευχαριστήσει",
+      "θα ευχαριστήσουμε",
+      "θα ευχαριστήσετε",
+      "θα ευχαριστήσουν"
+    ],
+    "group": "b2",
+    "topics": [
+      "social",
+      "shopping"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τη δασκάλα.",
+    "ex_ru": "Я благодарю учительницу.",
+    "ex_en": "I thank the teacher.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "βοηθάω / βοηθώ",
+    "past": "βοήθησα",
+    "future": "θα βοηθήσω",
+    "russian": "помогать",
+    "english": "to help",
+    "conj_pres": [
+      "βοηθάω",
+      "βοηθάς",
+      "βοηθάει",
+      "βοηθάμε",
+      "βοηθάτε",
+      "βοηθάνε"
+    ],
+    "conj_past": [
+      "βοήθησα",
+      "βοήθησες",
+      "βοήθησε",
+      "βοηθήσαμε",
+      "βοηθήσατε",
+      "βοήθησαν"
+    ],
+    "conj_fut": [
+      "θα βοηθήσω",
+      "θα βοηθήσεις",
+      "θα βοηθήσει",
+      "θα βοηθήσουμε",
+      "θα βοηθήσετε",
+      "θα βοηθήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "social",
+      "home",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την κόρη μου με τα μαθήματα.",
+    "ex_ru": "Я помогаю дочери с уроками.",
+    "ex_en": "I help my daughter with her homework.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "φωνάζω",
+    "past": "φώναξα",
+    "future": "θα φωνάξω",
+    "russian": "кричать, звать",
+    "english": "to shout, call",
+    "conj_pres": [
+      "φωνάζω",
+      "φωνάζεις",
+      "φωνάζει",
+      "φωνάζουμε",
+      "φωνάζετε",
+      "φωνάζουν"
+    ],
+    "conj_past": [
+      "φώναξα",
+      "φώναξες",
+      "φώναξε",
+      "φωνάξαμε",
+      "φωνάξατε",
+      "φώναξαν"
+    ],
+    "conj_fut": [
+      "θα φωνάξω",
+      "θα φωνάξεις",
+      "θα φωνάξει",
+      "θα φωνάξουμε",
+      "θα φωνάξετε",
+      "θα φωνάξουν"
+    ],
+    "group": "a",
+    "topics": [
+      "social",
+      "home"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τον γιο μου για φαγητό.",
+    "ex_ru": "Я зову сына есть.",
+    "ex_en": "I call my son for a meal.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "παίζω",
+    "past": "έπαιξα",
+    "future": "θα παίξω",
+    "russian": "играть",
+    "english": "to play",
+    "conj_pres": [
+      "παίζω",
+      "παίζεις",
+      "παίζει",
+      "παίζουμε",
+      "παίζετε",
+      "παίζουν"
+    ],
+    "conj_past": [
+      "έπαιξα",
+      "έπαιξες",
+      "έπαιξε",
+      "παίξαμε",
+      "παίξατε",
+      "έπαιξαν"
+    ],
+    "conj_fut": [
+      "θα παίξω",
+      "θα παίξεις",
+      "θα παίξει",
+      "θα παίξουμε",
+      "θα παίξετε",
+      "θα παίξουν"
+    ],
+    "group": "a",
+    "topics": [
+      "holiday",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} με τα παιδιά.",
+    "ex_ru": "Я играю с детьми.",
+    "ex_en": "I play with the children.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "τραγουδάω / τραγουδώ",
+    "past": "τραγούδησα",
+    "future": "θα τραγουδήσω",
+    "russian": "петь",
+    "english": "to sing",
+    "conj_pres": [
+      "τραγουδάω",
+      "τραγουδάς",
+      "τραγουδάει",
+      "τραγουδάμε",
+      "τραγουδάτε",
+      "τραγουδάνε"
+    ],
+    "conj_past": [
+      "τραγούδησα",
+      "τραγούδησες",
+      "τραγούδησε",
+      "τραγουδήσαμε",
+      "τραγουδήσατε",
+      "τραγούδησαν"
+    ],
+    "conj_fut": [
+      "θα τραγουδήσω",
+      "θα τραγουδήσεις",
+      "θα τραγουδήσει",
+      "θα τραγουδήσουμε",
+      "θα τραγουδήσετε",
+      "θα τραγουδήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "holiday",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} ένα ελληνικό τραγούδι.",
+    "ex_ru": "Я пою греческую песню.",
+    "ex_en": "I sing a Greek song.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "χορεύω",
+    "past": "χόρεψα",
+    "future": "θα χορέψω",
+    "russian": "танцевать",
+    "english": "to dance",
+    "conj_pres": [
+      "χορεύω",
+      "χορεύεις",
+      "χορεύει",
+      "χορεύουμε",
+      "χορεύετε",
+      "χορεύουν"
+    ],
+    "conj_past": [
+      "χόρεψα",
+      "χόρεψες",
+      "χόρεψε",
+      "χορέψαμε",
+      "χορέψατε",
+      "χόρεψαν"
+    ],
+    "conj_fut": [
+      "θα χορέψω",
+      "θα χορέψεις",
+      "θα χορέψει",
+      "θα χορέψουμε",
+      "θα χορέψετε",
+      "θα χορέψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "holiday",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} με τους φίλους μου.",
+    "ex_ru": "Я танцую с друзьями.",
+    "ex_en": "I dance with my friends.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "γελάω / γελώ",
+    "past": "γέλασα",
+    "future": "θα γελάσω",
+    "russian": "смеяться",
+    "english": "to laugh",
+    "conj_pres": [
+      "γελάω",
+      "γελάς",
+      "γελάει",
+      "γελάμε",
+      "γελάτε",
+      "γελάνε"
+    ],
+    "conj_past": [
+      "γέλασα",
+      "γέλασες",
+      "γέλασε",
+      "γελάσαμε",
+      "γελάσατε",
+      "γέλασαν"
+    ],
+    "conj_fut": [
+      "θα γελάσω",
+      "θα γελάσεις",
+      "θα γελάσει",
+      "θα γελάσουμε",
+      "θα γελάσετε",
+      "θα γελάσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "social",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} με το αστείο.",
+    "ex_ru": "Я смеюсь над шуткой.",
+    "ex_en": "I laugh at the joke.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "γιορτάζω",
+    "past": "γιόρτασα",
+    "future": "θα γιορτάσω",
+    "russian": "праздновать",
+    "english": "to celebrate",
+    "conj_pres": [
+      "γιορτάζω",
+      "γιορτάζεις",
+      "γιορτάζει",
+      "γιορτάζουμε",
+      "γιορτάζετε",
+      "γιορτάζουν"
+    ],
+    "conj_past": [
+      "γιόρτασα",
+      "γιόρτασες",
+      "γιόρτασε",
+      "γιορτάσαμε",
+      "γιορτάσατε",
+      "γιόρτασαν"
+    ],
+    "conj_fut": [
+      "θα γιορτάσω",
+      "θα γιορτάσεις",
+      "θα γιορτάσει",
+      "θα γιορτάσουμε",
+      "θα γιορτάσετε",
+      "θα γιορτάσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "holiday",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τα γενέθλιά μου.",
+    "ex_ru": "Я праздную день рождения.",
+    "ex_en": "I celebrate my birthday.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "διασκεδάζω",
+    "past": "διασκέδασα",
+    "future": "θα διασκεδάσω",
+    "russian": "развлекаться",
+    "english": "to have fun",
+    "conj_pres": [
+      "διασκεδάζω",
+      "διασκεδάζεις",
+      "διασκεδάζει",
+      "διασκεδάζουμε",
+      "διασκεδάζετε",
+      "διασκεδάζουν"
+    ],
+    "conj_past": [
+      "διασκέδασα",
+      "διασκέδασες",
+      "διασκέδασε",
+      "διασκεδάσαμε",
+      "διασκεδάσατε",
+      "διασκέδασαν"
+    ],
+    "conj_fut": [
+      "θα διασκεδάσω",
+      "θα διασκεδάσεις",
+      "θα διασκεδάσει",
+      "θα διασκεδάσουμε",
+      "θα διασκεδάσετε",
+      "θα διασκεδάσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "holiday",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} στο πάρτι.",
+    "ex_ru": "Я веселюсь на вечеринке.",
+    "ex_en": "I have fun at the party.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "κερνάω / κερνώ",
+    "past": "κέρασα",
+    "future": "θα κεράσω",
+    "russian": "угощать",
+    "english": "to treat",
+    "conj_pres": [
+      "κερνάω",
+      "κερνάς",
+      "κερνάει",
+      "κερνάμε",
+      "κερνάτε",
+      "κερνάνε"
+    ],
+    "conj_past": [
+      "κέρασα",
+      "κέρασες",
+      "κέρασε",
+      "κεράσαμε",
+      "κεράσατε",
+      "κέρασαν"
+    ],
+    "conj_fut": [
+      "θα κεράσω",
+      "θα κεράσεις",
+      "θα κεράσει",
+      "θα κεράσουμε",
+      "θα κεράσετε",
+      "θα κεράσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "food",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} έναν καφέ.",
+    "ex_ru": "Я угощаю кофе.",
+    "ex_en": "I treat someone to a coffee.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "παρακολουθώ",
+    "past": "παρακολούθησα",
+    "future": "θα παρακολουθήσω",
+    "russian": "смотреть, следить, посещать",
+    "english": "to watch, follow, attend",
+    "conj_pres": [
+      "παρακολουθώ",
+      "παρακολουθείς",
+      "παρακολουθεί",
+      "παρακολουθούμε",
+      "παρακολουθείτε",
+      "παρακολουθούν"
+    ],
+    "conj_past": [
+      "παρακολούθησα",
+      "παρακολούθησες",
+      "παρακολούθησε",
+      "παρακολουθήσαμε",
+      "παρακολουθήσατε",
+      "παρακολούθησαν"
+    ],
+    "conj_fut": [
+      "θα παρακολουθήσω",
+      "θα παρακολουθήσεις",
+      "θα παρακολουθήσει",
+      "θα παρακολουθήσουμε",
+      "θα παρακολουθήσετε",
+      "θα παρακολουθήσουν"
+    ],
+    "group": "b2",
+    "topics": [
+      "work",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} ένα μάθημα ελληνικών.",
+    "ex_ru": "Я посещаю урок греческого.",
+    "ex_en": "I attend a Greek lesson.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ξεναγώ",
+    "past": "ξενάγησα",
+    "future": "θα ξεναγήσω",
+    "russian": "проводить экскурсию",
+    "english": "to show around",
+    "conj_pres": [
+      "ξεναγώ",
+      "ξεναγείς",
+      "ξεναγεί",
+      "ξεναγούμε",
+      "ξεναγείτε",
+      "ξεναγούν"
+    ],
+    "conj_past": [
+      "ξενάγησα",
+      "ξενάγησες",
+      "ξενάγησε",
+      "ξεναγήσαμε",
+      "ξεναγήσατε",
+      "ξενάγησαν"
+    ],
+    "conj_fut": [
+      "θα ξεναγήσω",
+      "θα ξεναγήσεις",
+      "θα ξεναγήσει",
+      "θα ξεναγήσουμε",
+      "θα ξεναγήσετε",
+      "θα ξεναγήσουν"
+    ],
+    "group": "b2",
+    "topics": [
+      "travel",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τους φίλους μου στην πόλη.",
+    "ex_ru": "Я показываю друзьям город.",
+    "ex_en": "I show my friends around the city.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "θυμάμαι",
+    "past": "θυμήθηκα",
+    "future": "θα θυμηθώ",
+    "russian": "помнить",
+    "english": "to remember",
+    "conj_pres": [
+      "θυμάμαι",
+      "θυμάσαι",
+      "θυμάται",
+      "θυμόμαστε",
+      "θυμάστε",
+      "θυμούνται"
+    ],
+    "conj_past": [
+      "θυμήθηκα",
+      "θυμήθηκες",
+      "θυμήθηκε",
+      "θυμηθήκαμε",
+      "θυμηθήκατε",
+      "θυμήθηκαν"
+    ],
+    "conj_fut": [
+      "θα θυμηθώ",
+      "θα θυμηθείς",
+      "θα θυμηθεί",
+      "θα θυμηθούμε",
+      "θα θυμηθείτε",
+      "θα θυμηθούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "daily",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τη διεύθυνσή σου.",
+    "ex_ru": "Я помню твой адрес.",
+    "ex_en": "I remember your address.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "νομίζω",
+    "past": "νόμισα",
+    "future": "θα νομίσω",
+    "russian": "думать, полагать",
+    "english": "to think, suppose",
+    "conj_pres": [
+      "νομίζω",
+      "νομίζεις",
+      "νομίζει",
+      "νομίζουμε",
+      "νομίζετε",
+      "νομίζουν"
+    ],
+    "conj_past": [
+      "νόμισα",
+      "νόμισες",
+      "νόμισε",
+      "νομίσαμε",
+      "νομίσατε",
+      "νόμισαν"
+    ],
+    "conj_fut": [
+      "θα νομίσω",
+      "θα νομίσεις",
+      "θα νομίσει",
+      "θα νομίσουμε",
+      "θα νομίσετε",
+      "θα νομίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "social",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} ότι το κατάστημα είναι ανοιχτό.",
+    "ex_ru": "Я думаю, что магазин открыт.",
+    "ex_en": "I think the shop is open.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "πιστεύω",
+    "past": "πίστεψα",
+    "future": "θα πιστέψω",
+    "russian": "верить, считать",
+    "english": "to believe",
+    "conj_pres": [
+      "πιστεύω",
+      "πιστεύεις",
+      "πιστεύει",
+      "πιστεύουμε",
+      "πιστεύετε",
+      "πιστεύουν"
+    ],
+    "conj_past": [
+      "πίστεψα",
+      "πίστεψες",
+      "πίστεψε",
+      "πιστέψαμε",
+      "πιστέψατε",
+      "πίστεψαν"
+    ],
+    "conj_fut": [
+      "θα πιστέψω",
+      "θα πιστέψεις",
+      "θα πιστέψει",
+      "θα πιστέψουμε",
+      "θα πιστέψετε",
+      "θα πιστέψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "social",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} ότι έχεις δίκιο.",
+    "ex_ru": "Я считаю, что ты прав.",
+    "ex_en": "I believe you are right.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "προτιμάω / προτιμώ",
+    "past": "προτίμησα",
+    "future": "θα προτιμήσω",
+    "russian": "предпочитать",
+    "english": "to prefer",
+    "conj_pres": [
+      "προτιμάω",
+      "προτιμάς",
+      "προτιμάει",
+      "προτιμάμε",
+      "προτιμάτε",
+      "προτιμάνε"
+    ],
+    "conj_past": [
+      "προτίμησα",
+      "προτίμησες",
+      "προτίμησε",
+      "προτιμήσαμε",
+      "προτιμήσατε",
+      "προτίμησαν"
+    ],
+    "conj_fut": [
+      "θα προτιμήσω",
+      "θα προτιμήσεις",
+      "θα προτιμήσει",
+      "θα προτιμήσουμε",
+      "θα προτιμήσετε",
+      "θα προτιμήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "food",
+      "shopping"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τσάι χωρίς ζάχαρη.",
+    "ex_ru": "Я предпочитаю чай без сахара.",
+    "ex_en": "I prefer tea without sugar.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "διαλέγω",
+    "past": "διάλεξα",
+    "future": "θα διαλέξω",
+    "russian": "выбирать",
+    "english": "to choose",
+    "conj_pres": [
+      "διαλέγω",
+      "διαλέγεις",
+      "διαλέγει",
+      "διαλέγουμε",
+      "διαλέγετε",
+      "διαλέγουν"
+    ],
+    "conj_past": [
+      "διάλεξα",
+      "διάλεξες",
+      "διάλεξε",
+      "διαλέξαμε",
+      "διαλέξατε",
+      "διάλεξαν"
+    ],
+    "conj_fut": [
+      "θα διαλέξω",
+      "θα διαλέξεις",
+      "θα διαλέξει",
+      "θα διαλέξουμε",
+      "θα διαλέξετε",
+      "θα διαλέξουν"
+    ],
+    "group": "a",
+    "topics": [
+      "shopping",
+      "food"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} ένα δώρο.",
+    "ex_ru": "Я выбираю подарок.",
+    "ex_en": "I choose a present.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "αποφασίζω",
+    "past": "αποφάσισα",
+    "future": "θα αποφασίσω",
+    "russian": "принимать решение",
+    "english": "to decide",
+    "conj_pres": [
+      "αποφασίζω",
+      "αποφασίζεις",
+      "αποφασίζει",
+      "αποφασίζουμε",
+      "αποφασίζετε",
+      "αποφασίζουν"
+    ],
+    "conj_past": [
+      "αποφάσισα",
+      "αποφάσισες",
+      "αποφάσισε",
+      "αποφασίσαμε",
+      "αποφασίσατε",
+      "αποφάσισαν"
+    ],
+    "conj_fut": [
+      "θα αποφασίσω",
+      "θα αποφασίσεις",
+      "θα αποφασίσει",
+      "θα αποφασίσουμε",
+      "θα αποφασίσετε",
+      "θα αποφασίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} να μείνω στο σπίτι.",
+    "ex_ru": "Я решаю остаться дома.",
+    "ex_en": "I decide to stay at home.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "προσπαθώ",
+    "past": "προσπάθησα",
+    "future": "θα προσπαθήσω",
+    "russian": "стараться, пытаться",
+    "english": "to try",
+    "conj_pres": [
+      "προσπαθώ",
+      "προσπαθείς",
+      "προσπαθεί",
+      "προσπαθούμε",
+      "προσπαθείτε",
+      "προσπαθούν"
+    ],
+    "conj_past": [
+      "προσπάθησα",
+      "προσπάθησες",
+      "προσπάθησε",
+      "προσπαθήσαμε",
+      "προσπαθήσατε",
+      "προσπάθησαν"
+    ],
+    "conj_fut": [
+      "θα προσπαθήσω",
+      "θα προσπαθήσεις",
+      "θα προσπαθήσει",
+      "θα προσπαθήσουμε",
+      "θα προσπαθήσετε",
+      "θα προσπαθήσουν"
+    ],
+    "group": "b2",
+    "topics": [
+      "work",
+      "health"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} να μάθω ελληνικά.",
+    "ex_ru": "Я стараюсь выучить греческий.",
+    "ex_en": "I try to learn Greek.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ενδιαφέρομαι",
+    "past": "ενδιαφέρθηκα",
+    "future": "θα ενδιαφερθώ",
+    "russian": "интересоваться",
+    "english": "to be interested",
+    "conj_pres": [
+      "ενδιαφέρομαι",
+      "ενδιαφέρεσαι",
+      "ενδιαφέρεται",
+      "ενδιαφερόμαστε",
+      "ενδιαφέρεστε",
+      "ενδιαφέρονται"
+    ],
+    "conj_past": [
+      "ενδιαφέρθηκα",
+      "ενδιαφέρθηκες",
+      "ενδιαφέρθηκε",
+      "ενδιαφερθήκαμε",
+      "ενδιαφερθήκατε",
+      "ενδιαφέρθηκαν"
+    ],
+    "conj_fut": [
+      "θα ενδιαφερθώ",
+      "θα ενδιαφερθείς",
+      "θα ενδιαφερθεί",
+      "θα ενδιαφερθούμε",
+      "θα ενδιαφερθείτε",
+      "θα ενδιαφερθούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "work",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} για αυτή τη δουλειά.",
+    "ex_ru": "Я интересуюсь этой работой.",
+    "ex_en": "I am interested in this job.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ελπίζω",
+    "past": "ήλπισα",
+    "future": "θα ελπίσω",
+    "russian": "надеяться",
+    "english": "to hope",
+    "conj_pres": [
+      "ελπίζω",
+      "ελπίζεις",
+      "ελπίζει",
+      "ελπίζουμε",
+      "ελπίζετε",
+      "ελπίζουν"
+    ],
+    "conj_past": [
+      "ήλπισα",
+      "ήλπισες",
+      "ήλπισε",
+      "ελπίσαμε",
+      "ελπίσατε",
+      "ήλπισαν"
+    ],
+    "conj_fut": [
+      "θα ελπίσω",
+      "θα ελπίσεις",
+      "θα ελπίσει",
+      "θα ελπίσουμε",
+      "θα ελπίσετε",
+      "θα ελπίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "social",
+      "health"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} να σε δω σύντομα.",
+    "ex_ru": "Я надеюсь скоро тебя увидеть.",
+    "ex_en": "I hope to see you soon.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "κανονίζω",
+    "past": "κανόνισα",
+    "future": "θα κανονίσω",
+    "russian": "договариваться, устраивать",
+    "english": "to arrange",
+    "conj_pres": [
+      "κανονίζω",
+      "κανονίζεις",
+      "κανονίζει",
+      "κανονίζουμε",
+      "κανονίζετε",
+      "κανονίζουν"
+    ],
+    "conj_past": [
+      "κανόνισα",
+      "κανόνισες",
+      "κανόνισε",
+      "κανονίσαμε",
+      "κανονίσατε",
+      "κανόνισαν"
+    ],
+    "conj_fut": [
+      "θα κανονίσω",
+      "θα κανονίσεις",
+      "θα κανονίσει",
+      "θα κανονίσουμε",
+      "θα κανονίσετε",
+      "θα κανονίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "social",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} μια συνάντηση για αύριο.",
+    "ex_ru": "Я договариваюсь о встрече на завтра.",
+    "ex_en": "I arrange a meeting for tomorrow.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "οργανώνω",
+    "past": "οργάνωσα",
+    "future": "θα οργανώσω",
+    "russian": "организовывать",
+    "english": "to organise",
+    "conj_pres": [
+      "οργανώνω",
+      "οργανώνεις",
+      "οργανώνει",
+      "οργανώνουμε",
+      "οργανώνετε",
+      "οργανώνουν"
+    ],
+    "conj_past": [
+      "οργάνωσα",
+      "οργάνωσες",
+      "οργάνωσε",
+      "οργανώσαμε",
+      "οργανώσατε",
+      "οργάνωσαν"
+    ],
+    "conj_fut": [
+      "θα οργανώσω",
+      "θα οργανώσεις",
+      "θα οργανώσει",
+      "θα οργανώσουμε",
+      "θα οργανώσετε",
+      "θα οργανώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} μια εκδρομή.",
+    "ex_ru": "Я организую экскурсию.",
+    "ex_en": "I organise a trip.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "σχεδιάζω",
+    "past": "σχεδίασα",
+    "future": "θα σχεδιάσω",
+    "russian": "планировать, рисовать",
+    "english": "to plan, draw",
+    "conj_pres": [
+      "σχεδιάζω",
+      "σχεδιάζεις",
+      "σχεδιάζει",
+      "σχεδιάζουμε",
+      "σχεδιάζετε",
+      "σχεδιάζουν"
+    ],
+    "conj_past": [
+      "σχεδίασα",
+      "σχεδίασες",
+      "σχεδίασε",
+      "σχεδιάσαμε",
+      "σχεδιάσατε",
+      "σχεδίασαν"
+    ],
+    "conj_fut": [
+      "θα σχεδιάσω",
+      "θα σχεδιάσεις",
+      "θα σχεδιάσει",
+      "θα σχεδιάσουμε",
+      "θα σχεδιάσετε",
+      "θα σχεδιάσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τις διακοπές μου.",
+    "ex_ru": "Я планирую отпуск.",
+    "ex_en": "I plan my holiday.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "σπουδάζω",
+    "past": "σπούδασα",
+    "future": "θα σπουδάσω",
+    "russian": "учиться в вузе",
+    "english": "to study at university",
+    "conj_pres": [
+      "σπουδάζω",
+      "σπουδάζεις",
+      "σπουδάζει",
+      "σπουδάζουμε",
+      "σπουδάζετε",
+      "σπουδάζουν"
+    ],
+    "conj_past": [
+      "σπούδασα",
+      "σπούδασες",
+      "σπούδασε",
+      "σπουδάσαμε",
+      "σπουδάσατε",
+      "σπούδασαν"
+    ],
+    "conj_fut": [
+      "θα σπουδάσω",
+      "θα σπουδάσεις",
+      "θα σπουδάσει",
+      "θα σπουδάσουμε",
+      "θα σπουδάσετε",
+      "θα σπουδάσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} στην Αθήνα.",
+    "ex_ru": "Я учусь в университете в Афинах.",
+    "ex_en": "I study at university in Athens.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "σημειώνω",
+    "past": "σημείωσα",
+    "future": "θα σημειώσω",
+    "russian": "записывать, отмечать",
+    "english": "to note down",
+    "conj_pres": [
+      "σημειώνω",
+      "σημειώνεις",
+      "σημειώνει",
+      "σημειώνουμε",
+      "σημειώνετε",
+      "σημειώνουν"
+    ],
+    "conj_past": [
+      "σημείωσα",
+      "σημείωσες",
+      "σημείωσε",
+      "σημειώσαμε",
+      "σημειώσατε",
+      "σημείωσαν"
+    ],
+    "conj_fut": [
+      "θα σημειώσω",
+      "θα σημειώσεις",
+      "θα σημειώσει",
+      "θα σημειώσουμε",
+      "θα σημειώσετε",
+      "θα σημειώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "daily"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την ώρα του ραντεβού.",
+    "ex_ru": "Я записываю время встречи.",
+    "ex_en": "I note down the appointment time.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "συμπληρώνω",
+    "past": "συμπλήρωσα",
+    "future": "θα συμπληρώσω",
+    "russian": "заполнять",
+    "english": "to fill in",
+    "conj_pres": [
+      "συμπληρώνω",
+      "συμπληρώνεις",
+      "συμπληρώνει",
+      "συμπληρώνουμε",
+      "συμπληρώνετε",
+      "συμπληρώνουν"
+    ],
+    "conj_past": [
+      "συμπλήρωσα",
+      "συμπλήρωσες",
+      "συμπλήρωσε",
+      "συμπληρώσαμε",
+      "συμπληρώσατε",
+      "συμπλήρωσαν"
+    ],
+    "conj_fut": [
+      "θα συμπληρώσω",
+      "θα συμπληρώσεις",
+      "θα συμπληρώσει",
+      "θα συμπληρώσουμε",
+      "θα συμπληρώσετε",
+      "θα συμπληρώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "visa"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την αίτηση.",
+    "ex_ru": "Я заполняю заявление.",
+    "ex_en": "I fill in the application.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "παρουσιάζω",
+    "past": "παρουσίασα",
+    "future": "θα παρουσιάσω",
+    "russian": "представлять, показывать",
+    "english": "to present",
+    "conj_pres": [
+      "παρουσιάζω",
+      "παρουσιάζεις",
+      "παρουσιάζει",
+      "παρουσιάζουμε",
+      "παρουσιάζετε",
+      "παρουσιάζουν"
+    ],
+    "conj_past": [
+      "παρουσίασα",
+      "παρουσίασες",
+      "παρουσίασε",
+      "παρουσιάσαμε",
+      "παρουσιάσατε",
+      "παρουσίασαν"
+    ],
+    "conj_fut": [
+      "θα παρουσιάσω",
+      "θα παρουσιάσεις",
+      "θα παρουσιάσει",
+      "θα παρουσιάσουμε",
+      "θα παρουσιάσετε",
+      "θα παρουσιάσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το σχέδιο στην ομάδα.",
+    "ex_ru": "Я представляю план команде.",
+    "ex_en": "I present the plan to the team.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ενημερώνω",
+    "past": "ενημέρωσα",
+    "future": "θα ενημερώσω",
+    "russian": "информировать",
+    "english": "to inform",
+    "conj_pres": [
+      "ενημερώνω",
+      "ενημερώνεις",
+      "ενημερώνει",
+      "ενημερώνουμε",
+      "ενημερώνετε",
+      "ενημερώνουν"
+    ],
+    "conj_past": [
+      "ενημέρωσα",
+      "ενημέρωσες",
+      "ενημέρωσε",
+      "ενημερώσαμε",
+      "ενημερώσατε",
+      "ενημέρωσαν"
+    ],
+    "conj_fut": [
+      "θα ενημερώσω",
+      "θα ενημερώσεις",
+      "θα ενημερώσει",
+      "θα ενημερώσουμε",
+      "θα ενημερώσετε",
+      "θα ενημερώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "visa"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τον συνάδελφό μου.",
+    "ex_ru": "Я информирую коллегу.",
+    "ex_en": "I inform my colleague.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "αναφέρω",
+    "past": "ανέφερα",
+    "future": "θα αναφέρω",
+    "russian": "упоминать, сообщать",
+    "english": "to mention, report",
+    "conj_pres": [
+      "αναφέρω",
+      "αναφέρεις",
+      "αναφέρει",
+      "αναφέρουμε",
+      "αναφέρετε",
+      "αναφέρουν"
+    ],
+    "conj_past": [
+      "ανέφερα",
+      "ανέφερες",
+      "ανέφερε",
+      "αναφέραμε",
+      "αναφέρατε",
+      "ανέφεραν"
+    ],
+    "conj_fut": [
+      "θα αναφέρω",
+      "θα αναφέρεις",
+      "θα αναφέρει",
+      "θα αναφέρουμε",
+      "θα αναφέρετε",
+      "θα αναφέρουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "lost"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το πρόβλημα στον υπεύθυνο.",
+    "ex_ru": "Я сообщаю о проблеме ответственному сотруднику.",
+    "ex_en": "I report the problem to the person in charge.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "διηγούμαι",
+    "past": "διηγήθηκα",
+    "future": "θα διηγηθώ",
+    "russian": "рассказывать",
+    "english": "to narrate",
+    "conj_pres": [
+      "διηγούμαι",
+      "διηγείσαι",
+      "διηγείται",
+      "διηγούμαστε",
+      "διηγείστε",
+      "διηγούνται"
+    ],
+    "conj_past": [
+      "διηγήθηκα",
+      "διηγήθηκες",
+      "διηγήθηκε",
+      "διηγηθήκαμε",
+      "διηγηθήκατε",
+      "διηγήθηκαν"
+    ],
+    "conj_fut": [
+      "θα διηγηθώ",
+      "θα διηγηθείς",
+      "θα διηγηθεί",
+      "θα διηγηθούμε",
+      "θα διηγηθείτε",
+      "θα διηγηθούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "social",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} μια ιστορία στα παιδιά.",
+    "ex_ru": "Я рассказываю детям историю.",
+    "ex_en": "I tell the children a story.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "σημαίνω",
+    "past": "σήμανα",
+    "future": "θα σημάνω",
+    "russian": "значить, означать",
+    "english": "to mean",
+    "conj_pres": [
+      "σημαίνω",
+      "σημαίνεις",
+      "σημαίνει",
+      "σημαίνουμε",
+      "σημαίνετε",
+      "σημαίνουν"
+    ],
+    "conj_past": [
+      "σήμανα",
+      "σήμανες",
+      "σήμανε",
+      "σημάναμε",
+      "σημάνατε",
+      "σήμαναν"
+    ],
+    "conj_fut": [
+      "θα σημάνω",
+      "θα σημάνεις",
+      "θα σημάνει",
+      "θα σημάνουμε",
+      "θα σημάνετε",
+      "θα σημάνουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "Τι {v} αυτή η λέξη;",
+    "ex_ru": "Что означает это слово?",
+    "ex_en": "What does this word mean?",
+    "contextPerson": 2,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "περπατάω / περπατώ",
+    "past": "περπάτησα",
+    "future": "θα περπατήσω",
+    "russian": "ходить пешком",
+    "english": "to walk",
+    "conj_pres": [
+      "περπατάω",
+      "περπατάς",
+      "περπατάει",
+      "περπατάμε",
+      "περπατάτε",
+      "περπατάνε"
+    ],
+    "conj_past": [
+      "περπάτησα",
+      "περπάτησες",
+      "περπάτησε",
+      "περπατήσαμε",
+      "περπατήσατε",
+      "περπάτησαν"
+    ],
+    "conj_fut": [
+      "θα περπατήσω",
+      "θα περπατήσεις",
+      "θα περπατήσει",
+      "θα περπατήσουμε",
+      "θα περπατήσετε",
+      "θα περπατήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "travel",
+      "health"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} μέχρι το σχολείο.",
+    "ex_ru": "Я иду пешком до школы.",
+    "ex_en": "I walk to school.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "οδηγώ",
+    "past": "οδήγησα",
+    "future": "θα οδηγήσω",
+    "russian": "водить",
+    "english": "to drive",
+    "conj_pres": [
+      "οδηγώ",
+      "οδηγείς",
+      "οδηγεί",
+      "οδηγούμε",
+      "οδηγείτε",
+      "οδηγούν"
+    ],
+    "conj_past": [
+      "οδήγησα",
+      "οδήγησες",
+      "οδήγησε",
+      "οδηγήσαμε",
+      "οδηγήσατε",
+      "οδήγησαν"
+    ],
+    "conj_fut": [
+      "θα οδηγήσω",
+      "θα οδηγήσεις",
+      "θα οδηγήσει",
+      "θα οδηγήσουμε",
+      "θα οδηγήσετε",
+      "θα οδηγήσουν"
+    ],
+    "group": "b2",
+    "topics": [
+      "travel",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} προσεκτικά.",
+    "ex_ru": "Я вожу осторожно.",
+    "ex_en": "I drive carefully.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "παρκάρω",
+    "past": "πάρκαρα",
+    "future": "θα παρκάρω",
+    "russian": "парковаться",
+    "english": "to park",
+    "conj_pres": [
+      "παρκάρω",
+      "παρκάρεις",
+      "παρκάρει",
+      "παρκάρουμε",
+      "παρκάρετε",
+      "παρκάρουν"
+    ],
+    "conj_past": [
+      "πάρκαρα",
+      "πάρκαρες",
+      "πάρκαρε",
+      "παρκάραμε",
+      "παρκάρατε",
+      "πάρκαραν"
+    ],
+    "conj_fut": [
+      "θα παρκάρω",
+      "θα παρκάρεις",
+      "θα παρκάρει",
+      "θα παρκάρουμε",
+      "θα παρκάρετε",
+      "θα παρκάρουν"
+    ],
+    "group": "a",
+    "topics": [
+      "travel",
+      "shopping"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} κοντά στο φαρμακείο.",
+    "ex_ru": "Я паркуюсь рядом с аптекой.",
+    "ex_en": "I park near the pharmacy.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "στρίβω",
+    "past": "έστριψα",
+    "future": "θα στρίψω",
+    "russian": "поворачивать",
+    "english": "to turn",
+    "conj_pres": [
+      "στρίβω",
+      "στρίβεις",
+      "στρίβει",
+      "στρίβουμε",
+      "στρίβετε",
+      "στρίβουν"
+    ],
+    "conj_past": [
+      "έστριψα",
+      "έστριψες",
+      "έστριψε",
+      "στρίψαμε",
+      "στρίψατε",
+      "έστριψαν"
+    ],
+    "conj_fut": [
+      "θα στρίψω",
+      "θα στρίψεις",
+      "θα στρίψει",
+      "θα στρίψουμε",
+      "θα στρίψετε",
+      "θα στρίψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} δεξιά στο φανάρι.",
+    "ex_ru": "Я поворачиваю направо на светофоре.",
+    "ex_en": "I turn right at the traffic lights.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "πατάω / πατώ",
+    "past": "πάτησα",
+    "future": "θα πατήσω",
+    "russian": "нажимать, наступать",
+    "english": "to press, step on",
+    "conj_pres": [
+      "πατάω",
+      "πατάς",
+      "πατάει",
+      "πατάμε",
+      "πατάτε",
+      "πατάνε"
+    ],
+    "conj_past": [
+      "πάτησα",
+      "πάτησες",
+      "πάτησε",
+      "πατήσαμε",
+      "πατήσατε",
+      "πάτησαν"
+    ],
+    "conj_fut": [
+      "θα πατήσω",
+      "θα πατήσεις",
+      "θα πατήσει",
+      "θα πατήσουμε",
+      "θα πατήσετε",
+      "θα πατήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "daily",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το κουμπί.",
+    "ex_ru": "Я нажимаю кнопку.",
+    "ex_en": "I press the button.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "νοικιάζω",
+    "past": "νοίκιασα",
+    "future": "θα νοικιάσω",
+    "russian": "арендовать, сдавать в аренду",
+    "english": "to rent",
+    "conj_pres": [
+      "νοικιάζω",
+      "νοικιάζεις",
+      "νοικιάζει",
+      "νοικιάζουμε",
+      "νοικιάζετε",
+      "νοικιάζουν"
+    ],
+    "conj_past": [
+      "νοίκιασα",
+      "νοίκιασες",
+      "νοίκιασε",
+      "νοικιάσαμε",
+      "νοικιάσατε",
+      "νοίκιασαν"
+    ],
+    "conj_fut": [
+      "θα νοικιάσω",
+      "θα νοικιάσεις",
+      "θα νοικιάσει",
+      "θα νοικιάσουμε",
+      "θα νοικιάσετε",
+      "θα νοικιάσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "hotel",
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} ένα διαμέρισμα.",
+    "ex_ru": "Я снимаю квартиру.",
+    "ex_en": "I rent a flat.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "μετακομίζω",
+    "past": "μετακόμισα",
+    "future": "θα μετακομίσω",
+    "russian": "переезжать",
+    "english": "to move house",
+    "conj_pres": [
+      "μετακομίζω",
+      "μετακομίζεις",
+      "μετακομίζει",
+      "μετακομίζουμε",
+      "μετακομίζετε",
+      "μετακομίζουν"
+    ],
+    "conj_past": [
+      "μετακόμισα",
+      "μετακόμισες",
+      "μετακόμισε",
+      "μετακομίσαμε",
+      "μετακομίσατε",
+      "μετακόμισαν"
+    ],
+    "conj_fut": [
+      "θα μετακομίσω",
+      "θα μετακομίσεις",
+      "θα μετακομίσει",
+      "θα μετακομίσουμε",
+      "θα μετακομίσετε",
+      "θα μετακομίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} σε ένα μεγαλύτερο σπίτι.",
+    "ex_ru": "Я переезжаю в дом побольше.",
+    "ex_en": "I move to a bigger home.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ψωνίζω",
+    "past": "ψώνισα",
+    "future": "θα ψωνίσω",
+    "russian": "делать покупки",
+    "english": "to shop",
+    "conj_pres": [
+      "ψωνίζω",
+      "ψωνίζεις",
+      "ψωνίζει",
+      "ψωνίζουμε",
+      "ψωνίζετε",
+      "ψωνίζουν"
+    ],
+    "conj_past": [
+      "ψώνισα",
+      "ψώνισες",
+      "ψώνισε",
+      "ψωνίσαμε",
+      "ψωνίσατε",
+      "ψώνισαν"
+    ],
+    "conj_fut": [
+      "θα ψωνίσω",
+      "θα ψωνίσεις",
+      "θα ψωνίσει",
+      "θα ψωνίσουμε",
+      "θα ψωνίσετε",
+      "θα ψωνίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "shopping",
+      "food"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} στο σούπερ μάρκετ.",
+    "ex_ru": "Я делаю покупки в супермаркете.",
+    "ex_en": "I shop at the supermarket.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "δοκιμάζω",
+    "past": "δοκίμασα",
+    "future": "θα δοκιμάσω",
+    "russian": "пробовать, примерять",
+    "english": "to try, try on",
+    "conj_pres": [
+      "δοκιμάζω",
+      "δοκιμάζεις",
+      "δοκιμάζει",
+      "δοκιμάζουμε",
+      "δοκιμάζετε",
+      "δοκιμάζουν"
+    ],
+    "conj_past": [
+      "δοκίμασα",
+      "δοκίμασες",
+      "δοκίμασε",
+      "δοκιμάσαμε",
+      "δοκιμάσατε",
+      "δοκίμασαν"
+    ],
+    "conj_fut": [
+      "θα δοκιμάσω",
+      "θα δοκιμάσεις",
+      "θα δοκιμάσει",
+      "θα δοκιμάσουμε",
+      "θα δοκιμάσετε",
+      "θα δοκιμάσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "shopping",
+      "food"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} ένα φόρεμα.",
+    "ex_ru": "Я примеряю платье.",
+    "ex_en": "I try on a dress.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "κοστίζω",
+    "past": "κόστισα",
+    "future": "θα κοστίσω",
+    "russian": "стоить",
+    "english": "to cost",
+    "conj_pres": [
+      "κοστίζω",
+      "κοστίζεις",
+      "κοστίζει",
+      "κοστίζουμε",
+      "κοστίζετε",
+      "κοστίζουν"
+    ],
+    "conj_past": [
+      "κόστισα",
+      "κόστισες",
+      "κόστισε",
+      "κοστίσαμε",
+      "κοστίσατε",
+      "κόστισαν"
+    ],
+    "conj_fut": [
+      "θα κοστίσω",
+      "θα κοστίσεις",
+      "θα κοστίσει",
+      "θα κοστίσουμε",
+      "θα κοστίσετε",
+      "θα κοστίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "shopping"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "Το φόρεμα {v} είκοσι ευρώ.",
+    "ex_ru": "Платье стоит двадцать евро.",
+    "ex_en": "The dress costs twenty euros.",
+    "contextPerson": 2,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ταιριάζω",
+    "past": "ταίριαξα",
+    "future": "θα ταιριάξω",
+    "russian": "подходить, сочетаться",
+    "english": "to suit, match",
+    "conj_pres": [
+      "ταιριάζω",
+      "ταιριάζεις",
+      "ταιριάζει",
+      "ταιριάζουμε",
+      "ταιριάζετε",
+      "ταιριάζουν"
+    ],
+    "conj_past": [
+      "ταίριαξα",
+      "ταίριαξες",
+      "ταίριαξε",
+      "ταιριάξαμε",
+      "ταιριάξατε",
+      "ταίριαξαν"
+    ],
+    "conj_fut": [
+      "θα ταιριάξω",
+      "θα ταιριάξεις",
+      "θα ταιριάξει",
+      "θα ταιριάξουμε",
+      "θα ταιριάξετε",
+      "θα ταιριάξουν"
+    ],
+    "group": "a",
+    "topics": [
+      "shopping",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τα παπούτσια με την τσάντα.",
+    "ex_ru": "Я подбираю туфли к сумке.",
+    "ex_en": "I match the shoes with the bag.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "κερδίζω",
+    "past": "κέρδισα",
+    "future": "θα κερδίσω",
+    "russian": "выигрывать, зарабатывать",
+    "english": "to win, earn",
+    "conj_pres": [
+      "κερδίζω",
+      "κερδίζεις",
+      "κερδίζει",
+      "κερδίζουμε",
+      "κερδίζετε",
+      "κερδίζουν"
+    ],
+    "conj_past": [
+      "κέρδισα",
+      "κέρδισες",
+      "κέρδισε",
+      "κερδίσαμε",
+      "κερδίσατε",
+      "κέρδισαν"
+    ],
+    "conj_fut": [
+      "θα κερδίσω",
+      "θα κερδίσεις",
+      "θα κερδίσει",
+      "θα κερδίσουμε",
+      "θα κερδίσετε",
+      "θα κερδίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "work",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τον αγώνα.",
+    "ex_ru": "Я выигрываю матч.",
+    "ex_en": "I win the match.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "υπογράφω",
+    "past": "υπέγραψα",
+    "future": "θα υπογράψω",
+    "russian": "подписывать",
+    "english": "to sign",
+    "conj_pres": [
+      "υπογράφω",
+      "υπογράφεις",
+      "υπογράφει",
+      "υπογράφουμε",
+      "υπογράφετε",
+      "υπογράφουν"
+    ],
+    "conj_past": [
+      "υπέγραψα",
+      "υπέγραψες",
+      "υπέγραψε",
+      "υπογράψαμε",
+      "υπογράψατε",
+      "υπέγραψαν"
+    ],
+    "conj_fut": [
+      "θα υπογράψω",
+      "θα υπογράψεις",
+      "θα υπογράψει",
+      "θα υπογράψουμε",
+      "θα υπογράψετε",
+      "θα υπογράψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "visa",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το συμβόλαιο.",
+    "ex_ru": "Я подписываю договор.",
+    "ex_en": "I sign the contract.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "καταθέτω",
+    "past": "κατέθεσα",
+    "future": "θα καταθέσω",
+    "russian": "подавать документы, вносить деньги",
+    "english": "to submit, deposit",
+    "conj_pres": [
+      "καταθέτω",
+      "καταθέτεις",
+      "καταθέτει",
+      "καταθέτουμε",
+      "καταθέτετε",
+      "καταθέτουν"
+    ],
+    "conj_past": [
+      "κατέθεσα",
+      "κατέθεσες",
+      "κατέθεσε",
+      "καταθέσαμε",
+      "καταθέσατε",
+      "κατέθεσαν"
+    ],
+    "conj_fut": [
+      "θα καταθέσω",
+      "θα καταθέσεις",
+      "θα καταθέσει",
+      "θα καταθέσουμε",
+      "θα καταθέσετε",
+      "θα καταθέσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "visa",
+      "shopping"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τα έγγραφά μου.",
+    "ex_ru": "Я подаю документы.",
+    "ex_en": "I submit my documents.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "δηλώνω",
+    "past": "δήλωσα",
+    "future": "θα δηλώσω",
+    "russian": "заявлять, указывать",
+    "english": "to declare",
+    "conj_pres": [
+      "δηλώνω",
+      "δηλώνεις",
+      "δηλώνει",
+      "δηλώνουμε",
+      "δηλώνετε",
+      "δηλώνουν"
+    ],
+    "conj_past": [
+      "δήλωσα",
+      "δήλωσες",
+      "δήλωσε",
+      "δηλώσαμε",
+      "δηλώσατε",
+      "δήλωσαν"
+    ],
+    "conj_fut": [
+      "θα δηλώσω",
+      "θα δηλώσεις",
+      "θα δηλώσει",
+      "θα δηλώσουμε",
+      "θα δηλώσετε",
+      "θα δηλώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "visa",
+      "lost"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την απώλεια της κάρτας.",
+    "ex_ru": "Я заявляю о потере карты.",
+    "ex_en": "I report the loss of the card.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "επικυρώνω",
+    "past": "επικύρωσα",
+    "future": "θα επικυρώσω",
+    "russian": "заверять документы",
+    "english": "to certify",
+    "conj_pres": [
+      "επικυρώνω",
+      "επικυρώνεις",
+      "επικυρώνει",
+      "επικυρώνουμε",
+      "επικυρώνετε",
+      "επικυρώνουν"
+    ],
+    "conj_past": [
+      "επικύρωσα",
+      "επικύρωσες",
+      "επικύρωσε",
+      "επικυρώσαμε",
+      "επικυρώσατε",
+      "επικύρωσαν"
+    ],
+    "conj_fut": [
+      "θα επικυρώσω",
+      "θα επικυρώσεις",
+      "θα επικυρώσει",
+      "θα επικυρώσουμε",
+      "θα επικυρώσετε",
+      "θα επικυρώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "visa",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} ένα αντίγραφο.",
+    "ex_ru": "Я заверяю копию.",
+    "ex_en": "I certify a copy.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ανανεώνω",
+    "past": "ανανέωσα",
+    "future": "θα ανανεώσω",
+    "russian": "обновлять, продлевать",
+    "english": "to renew",
+    "conj_pres": [
+      "ανανεώνω",
+      "ανανεώνεις",
+      "ανανεώνει",
+      "ανανεώνουμε",
+      "ανανεώνετε",
+      "ανανεώνουν"
+    ],
+    "conj_past": [
+      "ανανέωσα",
+      "ανανέωσες",
+      "ανανέωσε",
+      "ανανεώσαμε",
+      "ανανεώσατε",
+      "ανανέωσαν"
+    ],
+    "conj_fut": [
+      "θα ανανεώσω",
+      "θα ανανεώσεις",
+      "θα ανανεώσει",
+      "θα ανανεώσουμε",
+      "θα ανανεώσετε",
+      "θα ανανεώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "visa",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την άδεια διαμονής μου.",
+    "ex_ru": "Я продлеваю вид на жительство.",
+    "ex_en": "I renew my residence permit.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ακυρώνω",
+    "past": "ακύρωσα",
+    "future": "θα ακυρώσω",
+    "russian": "отменять",
+    "english": "to cancel",
+    "conj_pres": [
+      "ακυρώνω",
+      "ακυρώνεις",
+      "ακυρώνει",
+      "ακυρώνουμε",
+      "ακυρώνετε",
+      "ακυρώνουν"
+    ],
+    "conj_past": [
+      "ακύρωσα",
+      "ακύρωσες",
+      "ακύρωσε",
+      "ακυρώσαμε",
+      "ακυρώσατε",
+      "ακύρωσαν"
+    ],
+    "conj_fut": [
+      "θα ακυρώσω",
+      "θα ακυρώσεις",
+      "θα ακυρώσει",
+      "θα ακυρώσουμε",
+      "θα ακυρώσετε",
+      "θα ακυρώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "hotel",
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την κράτηση.",
+    "ex_ru": "Я отменяю бронь.",
+    "ex_en": "I cancel the reservation.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "εξαργυρώνω",
+    "past": "εξαργύρωσα",
+    "future": "θα εξαργυρώσω",
+    "russian": "обналичивать",
+    "english": "to cash",
+    "conj_pres": [
+      "εξαργυρώνω",
+      "εξαργυρώνεις",
+      "εξαργυρώνει",
+      "εξαργυρώνουμε",
+      "εξαργυρώνετε",
+      "εξαργυρώνουν"
+    ],
+    "conj_past": [
+      "εξαργύρωσα",
+      "εξαργύρωσες",
+      "εξαργύρωσε",
+      "εξαργυρώσαμε",
+      "εξαργυρώσατε",
+      "εξαργύρωσαν"
+    ],
+    "conj_fut": [
+      "θα εξαργυρώσω",
+      "θα εξαργυρώσεις",
+      "θα εξαργυρώσει",
+      "θα εξαργυρώσουμε",
+      "θα εξαργυρώσετε",
+      "θα εξαργυρώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "shopping",
+      "visa"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} μια επιταγή.",
+    "ex_ru": "Я обналичиваю чек.",
+    "ex_en": "I cash a cheque.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "εξυπηρετώ",
+    "past": "εξυπηρέτησα",
+    "future": "θα εξυπηρετήσω",
+    "russian": "обслуживать",
+    "english": "to serve, assist",
+    "conj_pres": [
+      "εξυπηρετώ",
+      "εξυπηρετείς",
+      "εξυπηρετεί",
+      "εξυπηρετούμε",
+      "εξυπηρετείτε",
+      "εξυπηρετούν"
+    ],
+    "conj_past": [
+      "εξυπηρέτησα",
+      "εξυπηρέτησες",
+      "εξυπηρέτησε",
+      "εξυπηρετήσαμε",
+      "εξυπηρετήσατε",
+      "εξυπηρέτησαν"
+    ],
+    "conj_fut": [
+      "θα εξυπηρετήσω",
+      "θα εξυπηρετήσεις",
+      "θα εξυπηρετήσει",
+      "θα εξυπηρετήσουμε",
+      "θα εξυπηρετήσετε",
+      "θα εξυπηρετήσουν"
+    ],
+    "group": "b2",
+    "topics": [
+      "shopping",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} έναν πελάτη.",
+    "ex_ru": "Я обслуживаю клиента.",
+    "ex_en": "I assist a customer.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "σερβίρω",
+    "past": "σέρβιρα",
+    "future": "θα σερβίρω",
+    "russian": "подавать еду",
+    "english": "to serve food",
+    "conj_pres": [
+      "σερβίρω",
+      "σερβίρεις",
+      "σερβίρει",
+      "σερβίρουμε",
+      "σερβίρετε",
+      "σερβίρουν"
+    ],
+    "conj_past": [
+      "σέρβιρα",
+      "σέρβιρες",
+      "σέρβιρε",
+      "σερβίραμε",
+      "σερβίρατε",
+      "σέρβιραν"
+    ],
+    "conj_fut": [
+      "θα σερβίρω",
+      "θα σερβίρεις",
+      "θα σερβίρει",
+      "θα σερβίρουμε",
+      "θα σερβίρετε",
+      "θα σερβίρουν"
+    ],
+    "group": "a",
+    "topics": [
+      "food",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το πρωινό.",
+    "ex_ru": "Я подаю завтрак.",
+    "ex_en": "I serve breakfast.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "οφείλω",
+    "past": "όφειλα",
+    "future": "θα οφείλω",
+    "russian": "быть должным, быть обязанным",
+    "english": "to owe, ought",
+    "conj_pres": [
+      "οφείλω",
+      "οφείλεις",
+      "οφείλει",
+      "οφείλουμε",
+      "οφείλετε",
+      "οφείλουν"
+    ],
+    "conj_past": [
+      "όφειλα",
+      "όφειλες",
+      "όφειλε",
+      "οφείλαμε",
+      "οφείλατε",
+      "όφειλαν"
+    ],
+    "conj_fut": [
+      "θα οφείλω",
+      "θα οφείλεις",
+      "θα οφείλει",
+      "θα οφείλουμε",
+      "θα οφείλετε",
+      "θα οφείλουν"
+    ],
+    "group": "a",
+    "topics": [
+      "shopping",
+      "work"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": false,
+    "contextTemplate": "{v} δέκα ευρώ.",
+    "ex_ru": "Я должен десять евро.",
+    "ex_en": "I owe ten euros.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "ζω",
+    "past": "έζησα",
+    "future": "θα ζήσω",
+    "russian": "жить",
+    "english": "to live",
+    "conj_pres": [
+      "ζω",
+      "ζεις",
+      "ζει",
+      "ζούμε",
+      "ζείτε",
+      "ζουν"
+    ],
+    "conj_past": [
+      "έζησα",
+      "έζησες",
+      "έζησε",
+      "ζήσαμε",
+      "ζήσατε",
+      "έζησαν"
+    ],
+    "conj_fut": [
+      "θα ζήσω",
+      "θα ζήσεις",
+      "θα ζήσει",
+      "θα ζήσουμε",
+      "θα ζήσετε",
+      "θα ζήσουν"
+    ],
+    "group": "b2",
+    "topics": [
+      "home",
+      "daily"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} στην Κύπρο.",
+    "ex_ru": "Я живу на Кипре.",
+    "ex_en": "I live in Cyprus.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "γεννιέμαι",
+    "past": "γεννήθηκα",
+    "future": "θα γεννηθώ",
+    "russian": "рождаться",
+    "english": "to be born",
+    "conj_pres": [
+      "γεννιέμαι",
+      "γεννιέσαι",
+      "γεννιέται",
+      "γεννιόμαστε",
+      "γεννιέστε",
+      "γεννιούνται"
+    ],
+    "conj_past": [
+      "γεννήθηκα",
+      "γεννήθηκες",
+      "γεννήθηκε",
+      "γεννηθήκαμε",
+      "γεννηθήκατε",
+      "γεννήθηκαν"
+    ],
+    "conj_fut": [
+      "θα γεννηθώ",
+      "θα γεννηθείς",
+      "θα γεννηθεί",
+      "θα γεννηθούμε",
+      "θα γεννηθείτε",
+      "θα γεννηθούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "home"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} στην Αθήνα.",
+    "ex_ru": "Я родилась в Афинах.",
+    "ex_en": "I was born in Athens.",
+    "contextPerson": 0,
+    "contextTense": "past",
+    "audio": null
+  },
+  {
+    "greek": "μεγαλώνω",
+    "past": "μεγάλωσα",
+    "future": "θα μεγαλώσω",
+    "russian": "расти, выращивать",
+    "english": "to grow, raise",
+    "conj_pres": [
+      "μεγαλώνω",
+      "μεγαλώνεις",
+      "μεγαλώνει",
+      "μεγαλώνουμε",
+      "μεγαλώνετε",
+      "μεγαλώνουν"
+    ],
+    "conj_past": [
+      "μεγάλωσα",
+      "μεγάλωσες",
+      "μεγάλωσε",
+      "μεγαλώσαμε",
+      "μεγαλώσατε",
+      "μεγάλωσαν"
+    ],
+    "conj_fut": [
+      "θα μεγαλώσω",
+      "θα μεγαλώσεις",
+      "θα μεγαλώσει",
+      "θα μεγαλώσουμε",
+      "θα μεγαλώσετε",
+      "θα μεγαλώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} δύο παιδιά.",
+    "ex_ru": "Я ращу двоих детей.",
+    "ex_en": "I raise two children.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "παντρεύομαι",
+    "past": "παντρεύτηκα",
+    "future": "θα παντρευτώ",
+    "russian": "жениться, выходить замуж",
+    "english": "to marry",
+    "conj_pres": [
+      "παντρεύομαι",
+      "παντρεύεσαι",
+      "παντρεύεται",
+      "παντρευόμαστε",
+      "παντρεύεστε",
+      "παντρεύονται"
+    ],
+    "conj_past": [
+      "παντρεύτηκα",
+      "παντρεύτηκες",
+      "παντρεύτηκε",
+      "παντρευτήκαμε",
+      "παντρευτήκατε",
+      "παντρεύτηκαν"
+    ],
+    "conj_fut": [
+      "θα παντρευτώ",
+      "θα παντρευτείς",
+      "θα παντρευτεί",
+      "θα παντρευτούμε",
+      "θα παντρευτείτε",
+      "θα παντρευτούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "home",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τον Ιούνιο.",
+    "ex_ru": "Я вступаю в брак в июне.",
+    "ex_en": "I get married in June.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "χωρίζω",
+    "past": "χώρισα",
+    "future": "θα χωρίσω",
+    "russian": "разделять, расставаться",
+    "english": "to separate",
+    "conj_pres": [
+      "χωρίζω",
+      "χωρίζεις",
+      "χωρίζει",
+      "χωρίζουμε",
+      "χωρίζετε",
+      "χωρίζουν"
+    ],
+    "conj_past": [
+      "χώρισα",
+      "χώρισες",
+      "χώρισε",
+      "χωρίσαμε",
+      "χωρίσατε",
+      "χώρισαν"
+    ],
+    "conj_fut": [
+      "θα χωρίσω",
+      "θα χωρίσεις",
+      "θα χωρίσει",
+      "θα χωρίσουμε",
+      "θα χωρίσετε",
+      "θα χωρίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "food"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το κέικ σε τέσσερα κομμάτια.",
+    "ex_ru": "Я делю пирог на четыре части.",
+    "ex_en": "I divide the cake into four pieces.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "πεθαίνω",
+    "past": "πέθανα",
+    "future": "θα πεθάνω",
+    "russian": "умирать",
+    "english": "to die",
+    "conj_pres": [
+      "πεθαίνω",
+      "πεθαίνεις",
+      "πεθαίνει",
+      "πεθαίνουμε",
+      "πεθαίνετε",
+      "πεθαίνουν"
+    ],
+    "conj_past": [
+      "πέθανα",
+      "πέθανες",
+      "πέθανε",
+      "πεθάναμε",
+      "πεθάνατε",
+      "πέθαναν"
+    ],
+    "conj_fut": [
+      "θα πεθάνω",
+      "θα πεθάνεις",
+      "θα πεθάνει",
+      "θα πεθάνουμε",
+      "θα πεθάνετε",
+      "θα πεθάνουν"
+    ],
+    "group": "a",
+    "topics": [
+      "health"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "Το φυτό {v} χωρίς νερό.",
+    "ex_ru": "Растение погибает без воды.",
+    "ex_en": "The plant dies without water.",
+    "contextPerson": 2,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "φροντίζω",
+    "past": "φρόντισα",
+    "future": "θα φροντίσω",
+    "russian": "заботиться",
+    "english": "to take care of",
+    "conj_pres": [
+      "φροντίζω",
+      "φροντίζεις",
+      "φροντίζει",
+      "φροντίζουμε",
+      "φροντίζετε",
+      "φροντίζουν"
+    ],
+    "conj_past": [
+      "φρόντισα",
+      "φρόντισες",
+      "φρόντισε",
+      "φροντίσαμε",
+      "φροντίσατε",
+      "φρόντισαν"
+    ],
+    "conj_fut": [
+      "θα φροντίσω",
+      "θα φροντίσεις",
+      "θα φροντίσει",
+      "θα φροντίσουμε",
+      "θα φροντίσετε",
+      "θα φροντίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "home",
+      "health"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το μωρό.",
+    "ex_ru": "Я забочусь о младенце.",
+    "ex_en": "I take care of the baby.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "αρρωσταίνω",
+    "past": "αρρώστησα",
+    "future": "θα αρρωστήσω",
+    "russian": "заболевать",
+    "english": "to fall ill",
+    "conj_pres": [
+      "αρρωσταίνω",
+      "αρρωσταίνεις",
+      "αρρωσταίνει",
+      "αρρωσταίνουμε",
+      "αρρωσταίνετε",
+      "αρρωσταίνουν"
+    ],
+    "conj_past": [
+      "αρρώστησα",
+      "αρρώστησες",
+      "αρρώστησε",
+      "αρρωστήσαμε",
+      "αρρωστήσατε",
+      "αρρώστησαν"
+    ],
+    "conj_fut": [
+      "θα αρρωστήσω",
+      "θα αρρωστήσεις",
+      "θα αρρωστήσει",
+      "θα αρρωστήσουμε",
+      "θα αρρωστήσετε",
+      "θα αρρωστήσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "health",
+      "doctor"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} συχνά τον χειμώνα.",
+    "ex_ru": "Я часто болею зимой.",
+    "ex_en": "I often fall ill in winter.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "βήχω",
+    "past": "έβηξα",
+    "future": "θα βήξω",
+    "russian": "кашлять",
+    "english": "to cough",
+    "conj_pres": [
+      "βήχω",
+      "βήχεις",
+      "βήχει",
+      "βήχουμε",
+      "βήχετε",
+      "βήχουν"
+    ],
+    "conj_past": [
+      "έβηξα",
+      "έβηξες",
+      "έβηξε",
+      "βήξαμε",
+      "βήξατε",
+      "έβηξαν"
+    ],
+    "conj_fut": [
+      "θα βήξω",
+      "θα βήξεις",
+      "θα βήξει",
+      "θα βήξουμε",
+      "θα βήξετε",
+      "θα βήξουν"
+    ],
+    "group": "a",
+    "topics": [
+      "health",
+      "doctor"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} από το πρωί.",
+    "ex_ru": "Я кашляю с утра.",
+    "ex_en": "I have been coughing since morning.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "φτερνίζομαι",
+    "past": "φτερνίστηκα",
+    "future": "θα φτερνιστώ",
+    "russian": "чихать",
+    "english": "to sneeze",
+    "conj_pres": [
+      "φτερνίζομαι",
+      "φτερνίζεσαι",
+      "φτερνίζεται",
+      "φτερνιζόμαστε",
+      "φτερνίζεστε",
+      "φτερνίζονται"
+    ],
+    "conj_past": [
+      "φτερνίστηκα",
+      "φτερνίστηκες",
+      "φτερνίστηκε",
+      "φτερνιστήκαμε",
+      "φτερνιστήκατε",
+      "φτερνίστηκαν"
+    ],
+    "conj_fut": [
+      "θα φτερνιστώ",
+      "θα φτερνιστείς",
+      "θα φτερνιστεί",
+      "θα φτερνιστούμε",
+      "θα φτερνιστείτε",
+      "θα φτερνιστούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "health",
+      "doctor"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} λόγω της αλλεργίας.",
+    "ex_ru": "Я чихаю из-за аллергии.",
+    "ex_en": "I sneeze because of my allergy.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "κρυώνω",
+    "past": "κρύωσα",
+    "future": "θα κρυώσω",
+    "russian": "мёрзнуть, простужаться",
+    "english": "to feel cold, catch a cold",
+    "conj_pres": [
+      "κρυώνω",
+      "κρυώνεις",
+      "κρυώνει",
+      "κρυώνουμε",
+      "κρυώνετε",
+      "κρυώνουν"
+    ],
+    "conj_past": [
+      "κρύωσα",
+      "κρύωσες",
+      "κρύωσε",
+      "κρυώσαμε",
+      "κρυώσατε",
+      "κρύωσαν"
+    ],
+    "conj_fut": [
+      "θα κρυώσω",
+      "θα κρυώσεις",
+      "θα κρυώσει",
+      "θα κρυώσουμε",
+      "θα κρυώσετε",
+      "θα κρυώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "health",
+      "doctor"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} χωρίς μπουφάν.",
+    "ex_ru": "Я мёрзну без куртки.",
+    "ex_en": "I feel cold without a jacket.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "γυμνάζομαι",
+    "past": "γυμνάστηκα",
+    "future": "θα γυμναστώ",
+    "russian": "заниматься физкультурой",
+    "english": "to exercise",
+    "conj_pres": [
+      "γυμνάζομαι",
+      "γυμνάζεσαι",
+      "γυμνάζεται",
+      "γυμναζόμαστε",
+      "γυμνάζεστε",
+      "γυμνάζονται"
+    ],
+    "conj_past": [
+      "γυμνάστηκα",
+      "γυμνάστηκες",
+      "γυμνάστηκε",
+      "γυμναστήκαμε",
+      "γυμναστήκατε",
+      "γυμνάστηκαν"
+    ],
+    "conj_fut": [
+      "θα γυμναστώ",
+      "θα γυμναστείς",
+      "θα γυμναστεί",
+      "θα γυμναστούμε",
+      "θα γυμναστείτε",
+      "θα γυμναστούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "health",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} τρεις φορές την εβδομάδα.",
+    "ex_ru": "Я тренируюсь три раза в неделю.",
+    "ex_en": "I exercise three times a week.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "καπνίζω",
+    "past": "κάπνισα",
+    "future": "θα καπνίσω",
+    "russian": "курить",
+    "english": "to smoke",
+    "conj_pres": [
+      "καπνίζω",
+      "καπνίζεις",
+      "καπνίζει",
+      "καπνίζουμε",
+      "καπνίζετε",
+      "καπνίζουν"
+    ],
+    "conj_past": [
+      "κάπνισα",
+      "κάπνισες",
+      "κάπνισε",
+      "καπνίσαμε",
+      "καπνίσατε",
+      "κάπνισαν"
+    ],
+    "conj_fut": [
+      "θα καπνίσω",
+      "θα καπνίσεις",
+      "θα καπνίσει",
+      "θα καπνίσουμε",
+      "θα καπνίσετε",
+      "θα καπνίσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "health"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "Δεν {v}.",
+    "ex_ru": "Я не курю.",
+    "ex_en": "I do not smoke.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "χτυπάω / χτυπώ",
+    "past": "χτύπησα",
+    "future": "θα χτυπήσω",
+    "russian": "ударять, стучать",
+    "english": "to hit, knock",
+    "conj_pres": [
+      "χτυπάω",
+      "χτυπάς",
+      "χτυπάει",
+      "χτυπάμε",
+      "χτυπάτε",
+      "χτυπάνε"
+    ],
+    "conj_past": [
+      "χτύπησα",
+      "χτύπησες",
+      "χτύπησε",
+      "χτυπήσαμε",
+      "χτυπήσατε",
+      "χτύπησαν"
+    ],
+    "conj_fut": [
+      "θα χτυπήσω",
+      "θα χτυπήσεις",
+      "θα χτυπήσει",
+      "θα χτυπήσουμε",
+      "θα χτυπήσετε",
+      "θα χτυπήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "daily",
+      "home"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την πόρτα.",
+    "ex_ru": "Я стучу в дверь.",
+    "ex_en": "I knock on the door.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "αγαπάω / αγαπώ",
+    "past": "αγάπησα",
+    "future": "θα αγαπήσω",
+    "russian": "любить",
+    "english": "to love",
+    "conj_pres": [
+      "αγαπάω",
+      "αγαπάς",
+      "αγαπάει",
+      "αγαπάμε",
+      "αγαπάτε",
+      "αγαπάνε"
+    ],
+    "conj_past": [
+      "αγάπησα",
+      "αγάπησες",
+      "αγάπησε",
+      "αγαπήσαμε",
+      "αγαπήσατε",
+      "αγάπησαν"
+    ],
+    "conj_fut": [
+      "θα αγαπήσω",
+      "θα αγαπήσεις",
+      "θα αγαπήσει",
+      "θα αγαπήσουμε",
+      "θα αγαπήσετε",
+      "θα αγαπήσουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "home",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} την οικογένειά μου.",
+    "ex_ru": "Я люблю свою семью.",
+    "ex_en": "I love my family.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "νιώθω",
+    "past": "ένιωσα",
+    "future": "θα νιώσω",
+    "russian": "чувствовать",
+    "english": "to feel",
+    "conj_pres": [
+      "νιώθω",
+      "νιώθεις",
+      "νιώθει",
+      "νιώθουμε",
+      "νιώθετε",
+      "νιώθουν"
+    ],
+    "conj_past": [
+      "ένιωσα",
+      "ένιωσες",
+      "ένιωσε",
+      "νιώσαμε",
+      "νιώσατε",
+      "ένιωσαν"
+    ],
+    "conj_fut": [
+      "θα νιώσω",
+      "θα νιώσεις",
+      "θα νιώσει",
+      "θα νιώσουμε",
+      "θα νιώσετε",
+      "θα νιώσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "health",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} χαρά.",
+    "ex_ru": "Я чувствую радость.",
+    "ex_en": "I feel joy.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "φοβάμαι",
+    "past": "φοβήθηκα",
+    "future": "θα φοβηθώ",
+    "russian": "бояться",
+    "english": "to be afraid",
+    "conj_pres": [
+      "φοβάμαι",
+      "φοβάσαι",
+      "φοβάται",
+      "φοβόμαστε",
+      "φοβάστε",
+      "φοβούνται"
+    ],
+    "conj_past": [
+      "φοβήθηκα",
+      "φοβήθηκες",
+      "φοβήθηκε",
+      "φοβηθήκαμε",
+      "φοβηθήκατε",
+      "φοβήθηκαν"
+    ],
+    "conj_fut": [
+      "θα φοβηθώ",
+      "θα φοβηθείς",
+      "θα φοβηθεί",
+      "θα φοβηθούμε",
+      "θα φοβηθείτε",
+      "θα φοβηθούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "health",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το σκοτάδι.",
+    "ex_ru": "Я боюсь темноты.",
+    "ex_en": "I am afraid of the dark.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "λυπάμαι",
+    "past": "λυπήθηκα",
+    "future": "θα λυπηθώ",
+    "russian": "сожалеть, огорчаться",
+    "english": "to be sorry",
+    "conj_pres": [
+      "λυπάμαι",
+      "λυπάσαι",
+      "λυπάται",
+      "λυπόμαστε",
+      "λυπάστε",
+      "λυπούνται"
+    ],
+    "conj_past": [
+      "λυπήθηκα",
+      "λυπήθηκες",
+      "λυπήθηκε",
+      "λυπηθήκαμε",
+      "λυπηθήκατε",
+      "λυπήθηκαν"
+    ],
+    "conj_fut": [
+      "θα λυπηθώ",
+      "θα λυπηθείς",
+      "θα λυπηθεί",
+      "θα λυπηθούμε",
+      "θα λυπηθείτε",
+      "θα λυπηθούν"
+    ],
+    "group": "omai",
+    "topics": [
+      "social"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} που έγινε έτσι.",
+    "ex_ru": "Я сожалею, что так вышло.",
+    "ex_en": "I am sorry it turned out this way.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "κλαίω",
+    "past": "έκλαψα",
+    "future": "θα κλάψω",
+    "russian": "плакать",
+    "english": "to cry",
+    "conj_pres": [
+      "κλαίω",
+      "κλαις",
+      "κλαίει",
+      "κλαίμε",
+      "κλαίτε",
+      "κλαίνε"
+    ],
+    "conj_past": [
+      "έκλαψα",
+      "έκλαψες",
+      "έκλαψε",
+      "κλάψαμε",
+      "κλάψατε",
+      "έκλαψαν"
+    ],
+    "conj_fut": [
+      "θα κλάψω",
+      "θα κλάψεις",
+      "θα κλάψει",
+      "θα κλάψουμε",
+      "θα κλάψετε",
+      "θα κλάψουν"
+    ],
+    "group": "a",
+    "topics": [
+      "health",
+      "social"
+    ],
+    "level": "A2",
+    "irregular": true,
+    "aoristSupported": true,
+    "contextTemplate": "{v} όταν κόβω κρεμμύδια.",
+    "ex_ru": "Я плачу, когда режу лук.",
+    "ex_en": "I cry when I cut onions.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "φυσάω / φυσώ",
+    "past": "φύσηξα",
+    "future": "θα φυσήξω",
+    "russian": "дуть",
+    "english": "to blow",
+    "conj_pres": [
+      "φυσάω",
+      "φυσάς",
+      "φυσάει",
+      "φυσάμε",
+      "φυσάτε",
+      "φυσάνε"
+    ],
+    "conj_past": [
+      "φύσηξα",
+      "φύσηξες",
+      "φύσηξε",
+      "φυσήξαμε",
+      "φυσήξατε",
+      "φύσηξαν"
+    ],
+    "conj_fut": [
+      "θα φυσήξω",
+      "θα φυσήξεις",
+      "θα φυσήξει",
+      "θα φυσήξουμε",
+      "θα φυσήξετε",
+      "θα φυσήξουν"
+    ],
+    "group": "b1",
+    "topics": [
+      "travel",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "{v} το κερί.",
+    "ex_ru": "Я дую на свечу.",
+    "ex_en": "I blow on the candle.",
+    "contextPerson": 0,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "πρέπει",
+    "past": "έπρεπε",
+    "future": "θα πρέπει",
+    "russian": "нужно, необходимо",
+    "english": "must, need to",
+    "conj_pres": [
+      null,
+      null,
+      "πρέπει",
+      null,
+      null,
+      null
+    ],
+    "conj_past": [
+      null,
+      null,
+      "έπρεπε",
+      null,
+      null,
+      null
+    ],
+    "conj_fut": [
+      null,
+      null,
+      "θα πρέπει",
+      null,
+      null,
+      null
+    ],
+    "group": "a",
+    "topics": [
+      "daily",
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": false,
+    "impersonal": true,
+    "supportedPersons": [
+      2
+    ],
+    "contextTemplate": "{v} να φύγω.",
+    "ex_ru": "Мне нужно уйти.",
+    "ex_en": "I need to leave.",
+    "contextPerson": 2,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "βρέχει",
+    "past": "έβρεξε",
+    "future": "θα βρέξει",
+    "russian": "идёт дождь",
+    "english": "it rains",
+    "conj_pres": [
+      null,
+      null,
+      "βρέχει",
+      null,
+      null,
+      null
+    ],
+    "conj_past": [
+      null,
+      null,
+      "έβρεξε",
+      null,
+      null,
+      null
+    ],
+    "conj_fut": [
+      null,
+      null,
+      "θα βρέξει",
+      null,
+      null,
+      null
+    ],
+    "group": "a",
+    "topics": [
+      "daily",
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "impersonal": true,
+    "supportedPersons": [
+      2
+    ],
+    "contextTemplate": "{v} από το πρωί.",
+    "ex_ru": "С утра идёт дождь.",
+    "ex_en": "It has been raining since morning.",
+    "contextPerson": 2,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "χιονίζει",
+    "past": "χιόνισε",
+    "future": "θα χιονίσει",
+    "russian": "идёт снег",
+    "english": "it snows",
+    "conj_pres": [
+      null,
+      null,
+      "χιονίζει",
+      null,
+      null,
+      null
+    ],
+    "conj_past": [
+      null,
+      null,
+      "χιόνισε",
+      null,
+      null,
+      null
+    ],
+    "conj_fut": [
+      null,
+      null,
+      "θα χιονίσει",
+      null,
+      null,
+      null
+    ],
+    "group": "a",
+    "topics": [
+      "daily",
+      "travel"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "impersonal": true,
+    "supportedPersons": [
+      2
+    ],
+    "contextTemplate": "{v} στο βουνό.",
+    "ex_ru": "В горах идёт снег.",
+    "ex_en": "It is snowing in the mountains.",
+    "contextPerson": 2,
+    "contextTense": "pres",
+    "audio": null
+  },
+  {
+    "greek": "αρέσω",
+    "past": "άρεσα",
+    "future": "θα αρέσω",
+    "russian": "нравиться",
+    "english": "to appeal to, be liked",
+    "conj_pres": [
+      "αρέσω",
+      "αρέσεις",
+      "αρέσει",
+      "αρέσουμε",
+      "αρέσετε",
+      "αρέσουν"
+    ],
+    "conj_past": [
+      "άρεσα",
+      "άρεσες",
+      "άρεσε",
+      "αρέσαμε",
+      "αρέσατε",
+      "άρεσαν"
+    ],
+    "conj_fut": [
+      "θα αρέσω",
+      "θα αρέσεις",
+      "θα αρέσει",
+      "θα αρέσουμε",
+      "θα αρέσετε",
+      "θα αρέσουν"
+    ],
+    "group": "a",
+    "topics": [
+      "social",
+      "holiday"
+    ],
+    "level": "A2",
+    "irregular": false,
+    "aoristSupported": true,
+    "contextTemplate": "Μου {v} αυτή η μουσική.",
+    "ex_ru": "Мне нравится эта музыка.",
+    "ex_en": "I like this music.",
+    "contextPerson": 2,
+    "contextTense": "pres",
+    "audio": null
+  }
+]

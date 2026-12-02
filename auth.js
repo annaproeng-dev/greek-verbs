@@ -53,14 +53,9 @@ let authMode = 'login';
 let authBusy = false;
 let passwordFlow = '';
 const CHARACTERS=[
- {id:'traveler',ru:'Странник',en:'Traveler',at:0,image:'characters/traveler'},
- {id:'scholar',ru:'Учёный',en:'Scholar',at:0,image:'characters/scholar'},
- {id:'sage',ru:'Мудрец',en:'Sage',at:0,image:'characters/sage'},
- {id:'jester',ru:'Шут',en:'Jester',at:0,image:'characters/jester'},
- {id:'ruler',ru:'Правитель',en:'Ruler',at:0,image:'characters/ruler-male'},
- {id:'creator',ru:'Творец',en:'Creator',at:0,image:'characters/creator'},
- {id:'warrior',ru:'Воин',en:'Warrior',at:0,image:'characters/warrior-male'},
- {id:'magician',ru:'Маг',en:'Magician',at:0,image:'characters/magician'}
+  {id:'apprentice',ru:'Ученик',en:'Apprentice',at:0},
+  {id:'traveler',ru:'Странник',en:'Traveler',at:0},
+  {id:'scholar',ru:'Учёный',en:'Scholar',at:0}
 ];
 const authT = key => AUTH_TEXT[lang][key] || AUTH_TEXT[lang].unavailable;
 function characterKey(key){return key;}
@@ -70,9 +65,9 @@ function unlockedCharacters(){
   appStorage.setItem(characterKey('unlocked_characters'),JSON.stringify(ids));
   return ids;
 }
-function currentProfileAvatar(){const id=appStorage.getItem(characterKey('selected_character'));const selected=unlockedCharacters().includes(id)?id:'traveler';appStorage.setItem(characterKey('selected_character'),selected);return selected;}
+function currentProfileAvatar(){const id=appStorage.getItem(characterKey('selected_character'));const selected=unlockedCharacters().includes(id)?id:'apprentice';appStorage.setItem(characterKey('selected_character'),selected);return selected;}
 function profileAvatarName(id){return CHARACTERS.find(c=>c.id===id)?.[lang]||'';}
-function characterImage(id=currentProfileAvatar()){return `assets/olympus/${CHARACTERS.find(c=>c.id===id)?.image||'characters/traveler'}.png`;}
+function characterImage(id=currentProfileAvatar()){return `assets/olympus/characters/${CHARACTERS.some(c=>c.id===id)?id:'apprentice'}.png`;}
 function characterIcon(id=currentProfileAvatar()){return `<img src="${characterImage(id)}" alt="${profileAvatarName(id)}">`;}
 
 function selectProfileAvatar(id){
@@ -81,7 +76,7 @@ function selectProfileAvatar(id){
   renderAuth();
   if(document.getElementById('olympusDialog')?.open)showOlympus(true);
 }
-function chooseWelcomeCharacter(id){selectProfileAvatar(id);document.getElementById('onboardingDialog')?.close();appStorage.setItem(onboardingStorageKey(),'done');openArchetypeQuest();}
+function chooseWelcomeCharacter(id){selectProfileAvatar(id);continueOnboardingAsGuest();}
 function characterPicker(baseOnly=false){
   const unlocked=unlockedCharacters(),selected=currentProfileAvatar();
   return `<div class="character-options">${CHARACTERS.filter(c=>!baseOnly||c.at===0).map(c=>{
@@ -105,7 +100,7 @@ function learningNotice(key) {
 function applyLearning(record) {
   for (const key of Object.keys(progress)) delete progress[key];
   const source = plainRecord(record.progress);
-  const defaults = {correct: 0, wrong: 0, sessions: 0, byTense: {}, mistakes: {}, activityDays: {}, sessionProgress: 0, firstActivity: null, exam: {}, archetypeAttempts: {}, onboardingBonus: false, assessmentBonuses: {}, flashcards: {marks:{}}};
+  const defaults = {correct: 0, wrong: 0, sessions: 0, byTense: {}, mistakes: {}, activityDays: {}, sessionProgress: 0, firstActivity: null, exam: {}, flashcards: {marks:{}}};
   for (const key of Object.keys(defaults)) progress[key] = Object.hasOwn(source, key) ? source[key] : defaults[key];
   normalizeProgress();
   unlockedCharacters();
@@ -270,6 +265,7 @@ function routeAccount() {
     document.getElementById('sec-auth').classList.remove('active');
     document.getElementById('sec-profile').classList.remove('active');
     const requested = new URLSearchParams(location.search).get('section');
+    if(requested==='home'&&typeof isExamPage==='function'&&!isExamPage()&&typeof showHome==='function'){showHome(new URLSearchParams(location.search).get('view')||'home');return;}
     const target = typeof isExamPage==='function' && isExamPage() ? 'exam' : (['verbs','flashcards','practice','phrases'].includes(requested) ? requested : 'verbs');
     if (!document.getElementById('sec-' + target)?.classList.contains('active')) switchSection(target, {restore:true});
     return;

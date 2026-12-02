@@ -1,0 +1,450 @@
+{
+  "βλέπω": {
+    "template": "{v} τη θάλασσα.",
+    "ru": "Я вижу море.",
+    "en": "I see the sea.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "είμαι": {
+    "template": "{v} στο σπίτι.",
+    "ru": "Я дома.",
+    "en": "I am at home.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "έχω": {
+    "template": "{v} δύο παιδιά.",
+    "ru": "У меня двое детей.",
+    "en": "I have two children.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "θέλω": {
+    "template": "{v} λίγο νερό.",
+    "ru": "Я хочу немного воды.",
+    "en": "I want some water.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "κάνω": {
+    "template": "{v} τα μαθήματά μου.",
+    "ru": "Я делаю уроки.",
+    "en": "I do my homework.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "λέω": {
+    "template": "{v} την αλήθεια.",
+    "ru": "Я говорю правду.",
+    "en": "I tell the truth.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "μπορώ": {
+    "template": "{v} να σε βοηθήσω.",
+    "ru": "Я могу тебе помочь.",
+    "en": "I can help you.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "πηγαίνω": {
+    "template": "{v} στο σχολείο.",
+    "ru": "Я иду в школу.",
+    "en": "I go to school.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "τρώω": {
+    "template": "{v} ψωμί με τυρί.",
+    "ru": "Я ем хлеб с сыром.",
+    "en": "I eat bread with cheese.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "ξέρω": {
+    "template": "{v} τη διεύθυνση.",
+    "ru": "Я знаю адрес.",
+    "en": "I know the address.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "αγοράζω": {
+    "template": "{v} φρούτα για τα παιδιά.",
+    "ru": "Я покупаю фрукты детям.",
+    "en": "I buy fruit for the children.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "αλλάζω": {
+    "template": "{v} το εισιτήριο.",
+    "ru": "Я меняю билет.",
+    "en": "I change the ticket.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "ανεβαίνω": {
+    "template": "{v} στον δεύτερο όροφο.",
+    "ru": "Я поднимаюсь на второй этаж.",
+    "en": "I go up to the second floor.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "ανοίγω": {
+    "template": "{v} το παράθυρο.",
+    "ru": "Я открываю окно.",
+    "en": "I open the window.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "αργώ": {
+    "template": "{v} στη δουλειά.",
+    "ru": "Я опаздываю на работу.",
+    "en": "I am late for work.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "βάζω": {
+    "template": "{v} το γάλα στο ψυγείο.",
+    "ru": "Я ставлю молоко в холодильник.",
+    "en": "I put the milk in the fridge.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "βγάζω": {
+    "template": "{v} τα παπούτσια μου.",
+    "ru": "Я снимаю обувь.",
+    "en": "I take off my shoes.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "βγαίνω": {
+    "template": "{v} από το σπίτι.",
+    "ru": "Я выхожу из дома.",
+    "en": "I leave the house.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "βρίσκω": {
+    "template": "{v} τα κλειδιά μου.",
+    "ru": "Я нахожу свои ключи.",
+    "en": "I find my keys.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "γίνομαι": {
+    "template": "{v} δασκάλα.",
+    "ru": "Я становлюсь учительницей.",
+    "en": "I become a teacher.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "γράφω": {
+    "template": "{v} ένα μήνυμα.",
+    "ru": "Я пишу сообщение.",
+    "en": "I write a message.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "διαβάζω": {
+    "template": "{v} ένα βιβλίο.",
+    "ru": "Я читаю книгу.",
+    "en": "I read a book.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "δίνω": {
+    "template": "{v} το εισιτήριο στον οδηγό.",
+    "ru": "Я даю билет водителю.",
+    "en": "I give the ticket to the driver.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "διψώ": {
+    "template": "{v} μετά το περπάτημα.",
+    "ru": "Я хочу пить после прогулки.",
+    "en": "I am thirsty after the walk.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "δουλεύω": {
+    "template": "{v} από τις εννιά μέχρι τις πέντε.",
+    "ru": "Я работаю с девяти до пяти.",
+    "en": "I work from nine to five.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "έρχομαι": {
+    "template": "{v} στο μάθημα με το λεωφορείο.",
+    "ru": "Я приезжаю на урок на автобусе.",
+    "en": "I come to the lesson by bus.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "ζητάω / ζητώ": {
+    "template": "{v} συγγνώμη για την καθυστέρηση.",
+    "ru": "Я прошу прощения за опоздание.",
+    "en": "I apologise for being late.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "κάθομαι": {
+    "template": "{v} δίπλα στο παράθυρο.",
+    "ru": "Я сижу рядом с окном.",
+    "en": "I sit next to the window.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "καταλαβαίνω": {
+    "template": "{v} την ερώτηση.",
+    "ru": "Я понимаю вопрос.",
+    "en": "I understand the question.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "κατεβαίνω": {
+    "template": "{v} στην επόμενη στάση.",
+    "ru": "Я выхожу на следующей остановке.",
+    "en": "I get off at the next stop.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "κλέβω": {
+    "template": "Κάποιος {v} την τσάντα μου.",
+    "ru": "Кто-то крадёт мою сумку.",
+    "en": "Someone steals my bag.",
+    "p": 2,
+    "tense": "pres"
+  },
+  "κλείνω": {
+    "template": "{v} ένα δωμάτιο για δύο νύχτες.",
+    "ru": "Я бронирую номер на две ночи.",
+    "en": "I book a room for two nights.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "κολυμπάω / κολυμπώ": {
+    "template": "{v} στη θάλασσα.",
+    "ru": "Я плаваю в море.",
+    "en": "I swim in the sea.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "λείπω": {
+    "template": "{v} από το σπίτι όλη μέρα.",
+    "ru": "Я весь день отсутствую дома.",
+    "en": "I am away from home all day.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "μαθαίνω": {
+    "template": "{v} ελληνικά.",
+    "ru": "Я учу греческий.",
+    "en": "I learn Greek.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "μένω": {
+    "template": "{v} κοντά στο σχολείο.",
+    "ru": "Я живу рядом со школой.",
+    "en": "I live near the school.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "μιλάω / μιλώ": {
+    "template": "{v} με τη δασκάλα της κόρης μου.",
+    "ru": "Я разговариваю с учительницей дочери.",
+    "en": "I speak to my daughter's teacher.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "μπαίνω": {
+    "template": "{v} στο λεωφορείο.",
+    "ru": "Я сажусь в автобус.",
+    "en": "I get on the bus.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "ξεχνάω / ξεχνώ": {
+    "template": "{v} την ομπρέλα μου.",
+    "ru": "Я забываю зонт.",
+    "en": "I forget my umbrella.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "παίρνω": {
+    "template": "{v} την κόρη μου από το σχολείο στις 13:05.",
+    "ru": "Я забираю дочь из школы в 13:05.",
+    "en": "I pick up my daughter from school at 13:05.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "παίρνω μέρος": {
+    "template": "{v} στη σχολική γιορτή.",
+    "ru": "Я участвую в школьном празднике.",
+    "en": "I take part in the school celebration.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "παραγγέλνω": {
+    "template": "{v} έναν καφέ.",
+    "ru": "Я заказываю кофе.",
+    "en": "I order a coffee.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "περιμένω": {
+    "template": "{v} το λεωφορείο.",
+    "ru": "Я жду автобус.",
+    "en": "I wait for the bus.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "περνάω / περνώ": {
+    "template": "{v} τον δρόμο προσεκτικά.",
+    "ru": "Я осторожно перехожу дорогу.",
+    "en": "I cross the road carefully.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "πέφτω": {
+    "template": "{v} από το ποδήλατο.",
+    "ru": "Я падаю с велосипеда.",
+    "en": "I fall off the bicycle.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "πίνω": {
+    "template": "{v} ένα ποτήρι νερό.",
+    "ru": "Я пью стакан воды.",
+    "en": "I drink a glass of water.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "πλένω": {
+    "template": "{v} τα χέρια μου.",
+    "ru": "Я мою руки.",
+    "en": "I wash my hands.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "πληρώνω": {
+    "template": "{v} με κάρτα.",
+    "ru": "Я плачу картой.",
+    "en": "I pay by card.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "πονάω / πονώ": {
+    "template": "{v} στον λαιμό.",
+    "ru": "У меня болит горло.",
+    "en": "I have a sore throat.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "προσέχω": {
+    "template": "{v} τα παιδιά στην παιδική χαρά.",
+    "ru": "Я присматриваю за детьми на площадке.",
+    "en": "I watch the children at the playground.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "σηκώνομαι": {
+    "template": "{v} στις επτά το πρωί.",
+    "ru": "Я встаю в семь утра.",
+    "en": "I get up at seven in the morning.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "σκέφτομαι": {
+    "template": "{v} τις διακοπές.",
+    "ru": "Я думаю об отпуске.",
+    "en": "I think about the holiday.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "στέλνω": {
+    "template": "{v} τα έγγραφα με email.",
+    "ru": "Я отправляю документы по электронной почте.",
+    "en": "I send the documents by email.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "συνεχίζω": {
+    "template": "{v} το μάθημα.",
+    "ru": "Я продолжаю урок.",
+    "en": "I continue the lesson.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "ταξιδεύω": {
+    "template": "{v} με την οικογένειά μου.",
+    "ru": "Я путешествую с семьёй.",
+    "en": "I travel with my family.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "τηλεφωνώ": {
+    "template": "{v} στον γιατρό.",
+    "ru": "Я звоню врачу.",
+    "en": "I call the doctor.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "τρέχω": {
+    "template": "{v} στο πάρκο.",
+    "ru": "Я бегаю в парке.",
+    "en": "I run in the park.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "φέρνω": {
+    "template": "{v} ψωμί για το πρωινό.",
+    "ru": "Я приношу хлеб к завтраку.",
+    "en": "I bring bread for breakfast.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "φεύγω": {
+    "template": "{v} από τη δουλειά στις πέντε.",
+    "ru": "Я ухожу с работы в пять.",
+    "en": "I leave work at five.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "φοράω / φορώ": {
+    "template": "{v} ένα μπλε πουκάμισο.",
+    "ru": "Я ношу синюю рубашку.",
+    "en": "I wear a blue shirt.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "φτάνω": {
+    "template": "{v} στο σχολείο στις οκτώ.",
+    "ru": "Я прихожу в школу в восемь.",
+    "en": "I arrive at school at eight.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "φτιάχνω": {
+    "template": "{v} μια σαλάτα.",
+    "ru": "Я готовлю салат.",
+    "en": "I make a salad.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "χρειάζομαι": {
+    "template": "{v} μια απόδειξη.",
+    "ru": "Мне нужен чек.",
+    "en": "I need a receipt.",
+    "p": 0,
+    "tense": "pres"
+  },
+  "ψάχνω": {
+    "template": "{v} τα κλειδιά μου.",
+    "ru": "Я ищу свои ключи.",
+    "en": "I look for my keys.",
+    "p": 0,
+    "tense": "pres"
+  }
+}

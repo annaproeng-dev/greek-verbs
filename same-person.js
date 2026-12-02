@@ -136,7 +136,7 @@ const SamePerson = {
     source.append(el('div',task.v['conj_'+task.source][task.p],'same-person-source-word'));
     const person=(ru?['я','ты','он / она','мы','вы','они']:['I','you','he / she','we','you','they'])[task.p];
     source.append(el('p',PERSONS[task.p]+' — '+person+' · '+verbTrans(task.v),'same-person-context'));
-    const change=el('button',ru?'Сменить глагол ↻':'Change verb ↻','same-person-change');change.type='button';change.onclick=()=>this.changeVerb();source.append(change);root.append(source);
+    const change=el('button',ru?'Сменить глагол ↻':'Change verb ↻','same-person-change');change.type='button';change.onclick=()=>this.changeVerb();if(typeof cardPracticeContext==='undefined'||cardPracticeContext?.scope!=='single')source.append(change);root.append(source);
     root.append(el('p',ru?'Сохрани лицо и число. Напиши две другие формы.':'Keep the person and number. Write the other two forms.','same-person-instructions'));
     task.hints ||= [false,false];
     task.targets.forEach((tense,i)=>{

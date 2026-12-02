@@ -1,0 +1,92 @@
+name: Deploy to DigitalOcean
+
+# Запускается вручную кнопкой "Run workflow" или при push в main.
+# Секреты лежат в GitHub (Settings → Secrets and variables → Actions)
+# и в логи не попадают: GitHub их маскирует.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Получить код
+        uses: actions/checkout@v4
+
+      - name: Проверить маршруты и список публичных файлов
+        run: |
+          python3 scripts/build_routes.py --check
+          python3 scripts/release_files.py > /dev/null
+          echo "Маршруты и список файлов в порядке"
+
+      - name: Установить rsync и sshpass
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rsync sshpass
+
+      - name: Записать отпечаток сервера
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          if [ -n "$DEPLOY_KNOWN_HOSTS" ]; then
+            printf '%s\n' "$DEPLOY_KNOWN_HOSTS" >> ~/.ssh/known_hosts
+          else
+            ssh-keyscan -p "${DEPLOY_PORT:-22}" -H "$DEPLOY_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          fi
+          chmod 600 ~/.ssh/known_hosts
+
+      - name: Положить SSH-ключ, если он задан
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+        run: |
+          if [ -n "$DEPLOY_SSH_KEY" ]; then
+            printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/id_ed25519
+            chmod 600 ~/.ssh/id_ed25519
+            echo "Используется вход по ключу"
+          else
+            echo "Ключ не задан, будет использован пароль"
+          fi
+
+      - name: Проверить деплой без записи
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          DEPLOY_PASSWORD: ${{ secrets.DEPLOY_SSH_KEY != '' && '' || secrets.DEPLOY_PASSWORD }}
+        run: ./deploy/deploy.sh --dry-run
+
+      - name: Выложить
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          DEPLOY_PASSWORD: ${{ secrets.DEPLOY_SSH_KEY != '' && '' || secrets.DEPLOY_PASSWORD }}
+        run: ./deploy/deploy.sh
+
+      - name: Проверить, что сайт отвечает
+        env:
+          APP_ORIGIN: ${{ secrets.APP_ORIGIN }}
+        run: |
+          ORIGIN="${APP_ORIGIN:-https://greekmaster.com}"
+          for path in / /alternative; do
+            CODE=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$ORIGIN$path" || echo 000)
+            echo "$path -> $CODE"
+            case "$CODE" in
+              2*|3*) ;;
+              *) echo "Страница $path отвечает кодом $CODE"; exit 1 ;;
+            esac
+          done
+          echo "Деплой проверен"

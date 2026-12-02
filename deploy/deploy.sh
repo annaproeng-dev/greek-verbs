@@ -7,21 +7,30 @@ PROJECT_ROOT="$(cd -- "${SCRIPT_DIR}/.." && pwd)"
 
 usage() {
   cat <<'HELP'
-Usage: ./deploy/deploy.sh [--dry-run] [--runtime-only]
+Usage: ./deploy/deploy.sh [--dry-run] [--runtime-only] [--alternative-only]
 
 Upload code to the DigitalOcean VPS using rsync over SSH.
 Configuration: deploy/.env (see deploy/.env.example), or environment variables.
 --dry-run  Preview changes; still connects over SSH, but writes no remote files.
 --runtime-only Preserve and verify the entire live legal bundle; deploy runtime only.
+--alternative-only Deploy only /alternative and its assets; preserve the live app.
+--home-only Publish the prepared home release, preserving trainer/API/legal files.
+--hide-alternative Remove public access to /alternative; keep a server backup.
 -h, --help Show help.
 HELP
 }
 DRY_RUN=false
 RUNTIME_ONLY=false
+ALTERNATIVE_ONLY=false
+HIDE_ALTERNATIVE=false
+HOME_ONLY=false
 for arg in "$@"; do
   case "$arg" in
     --dry-run) DRY_RUN=true ;;
     --runtime-only) RUNTIME_ONLY=true ;;
+    --alternative-only) ALTERNATIVE_ONLY=true ;;
+    --hide-alternative) HIDE_ALTERNATIVE=true ;;
+    --home-only) HOME_ONLY=true ;;
     -h|--help) usage; exit 0 ;;
     *) printf 'Unknown option: %s\n' "$arg" >&2; exit 2 ;;
   esac
@@ -67,6 +76,33 @@ if [[ -n "$DEPLOY_PASSWORD" ]]; then
 fi
 SSH=(ssh -p "$DEPLOY_PORT" -o StrictHostKeyChecking=ask -o ConnectTimeout=15)
 TARGET="$DEPLOY_USER@$DEPLOY_HOST"
+
+if [[ "$HOME_ONLY" == true ]]; then
+  if [[ "$DRY_RUN" == true ]]; then
+    python3 "$SCRIPT_DIR/deploy_home.py" --host "$DEPLOY_HOST" --user "$DEPLOY_USER" --port "$DEPLOY_PORT" --path "$DEPLOY_PATH" --dry-run
+  else
+    python3 "$SCRIPT_DIR/deploy_home.py" --host "$DEPLOY_HOST" --user "$DEPLOY_USER" --port "$DEPLOY_PORT" --path "$DEPLOY_PATH"
+  fi
+  exit $?
+fi
+
+if [[ "$HIDE_ALTERNATIVE" == true ]]; then
+  if [[ "$DRY_RUN" == true ]]; then
+    echo 'Would hide /alternative and /alternative.html, preserving a backup.'
+  else
+    python3 "$SCRIPT_DIR/deploy_alternative.py" --host "$DEPLOY_HOST" --user "$DEPLOY_USER" --port "$DEPLOY_PORT" --path "$DEPLOY_PATH" --hide
+  fi
+  exit $?
+fi
+
+if [[ "$ALTERNATIVE_ONLY" == true ]]; then
+  if [[ "$DRY_RUN" == true ]]; then
+    python3 "$SCRIPT_DIR/deploy_alternative.py" --host "$DEPLOY_HOST" --user "$DEPLOY_USER" --port "$DEPLOY_PORT" --path "$DEPLOY_PATH" --dry-run
+  else
+    python3 "$SCRIPT_DIR/deploy_alternative.py" --host "$DEPLOY_HOST" --user "$DEPLOY_USER" --port "$DEPLOY_PORT" --path "$DEPLOY_PATH"
+  fi
+  exit $?
+fi
 
 printf 'DigitalOcean: %s:%s\n' "$TARGET" "$DEPLOY_PATH"
 if [[ "$DRY_RUN" == false ]]; then

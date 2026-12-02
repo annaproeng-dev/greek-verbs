@@ -10,19 +10,19 @@ const node = id => {
     value: '', checked: false, open: false, disabled: false, readOnly: false,
     textContent: '', dataset: {}, className: '', children: [],
     classList: {contains: name => name === 'active', toggle() {}, add() {}, remove() {}},
-    focus() {}, select() {}, setAttribute() {}, addEventListener() {}, removeAttribute() {}, pause() {this.paused=true;}, load() {}, play() {this.paused=false;return Promise.resolve();}, querySelector() { return null; }, querySelectorAll() { return []; }
+    appendChild(child) {this.children.push(child);}, prepend(child) {this.children.unshift(child);}, focus() {}, select() {}, setAttribute() {}, addEventListener() {}, removeAttribute() {}, pause() {this.paused=true;}, load() {}, play() {this.paused=false;return Promise.resolve();}, querySelector() { return null; }, querySelectorAll() { return []; }
   });
   return elements.get(id);
 };
 const timers = [];
 const scope = vm.createContext({
   localStorage: {getItem() { return null; }, setItem() {}},
-  window: {}, document: {addEventListener() {}, dispatchEvent() {}, getElementById: node, querySelector: node, querySelectorAll() { return []; }},
+  window: {addEventListener() {}}, document: {createElement() { return {remove(){},focus(){}}; }, addEventListener() {}, dispatchEvent() {}, getElementById: node, querySelector: selector => selector==='body > nav'?null:node(selector), querySelectorAll() { return []; }},
   Event: function Event() {},
   setTimeout(fn) { timers.push(fn); return timers.length; }, clearTimeout() {},
   assert, timers
 });
-for (const file of ['data.js', 'app.js']) {
+for (const file of ['data.js', 'b1-vocabulary.js', 'app.js']) {
   vm.runInContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), scope, {filename: file});
 }
 vm.runInContext(`
@@ -35,6 +35,10 @@ vm.runInContext(`
   document.getElementById('fillInput').value = 'x'; checkFill();
   assert.equal(fAnswered, false); assert.deepEqual(recorded, [false]);
   assert.ok(document.getElementById('fillFeedback').textContent.includes(task.answer));
+  const helpButton=document.getElementById('fillFeedback').children.at(-1);
+  assert.equal(helpButton.className,'tool-btn practice-help-button');
+  let helpItem=null; const originalHelp=openPracticeHelp; openPracticeHelp=item=>helpItem=item;
+  helpButton.onclick(); assert.equal(helpItem,task); openPracticeHelp=originalHelp;
   assert.equal(document.getElementById('fillCheck').textContent, t('try_again'));
   assert.equal(document.getElementById('fillInput').readOnly, false);
   document.getElementById('fillInput').value = 'άν'; checkFill();
@@ -57,7 +61,7 @@ vm.runInContext(`
 
   // Three dialogues per category, with 1–3 ordered, reconstructable gaps.
   for(const cat of Object.keys(SITUATION_LABELS)) {
-    const items=SITUATIONS.filter(item=>item.cat===cat);
+    const items=SITUATIONS.filter(item=>item.cat===cat&&item.kind!=='context');
     assert.equal(items.length,3,cat);
     assert(items.every(item=>item.answers.length>=1&&item.answers.length<=3),cat);
     for(const item of items){
@@ -80,8 +84,8 @@ vm.runInContext(`
   playSituationDialogue({...SITUATIONS[0],full:['Changed dialogue']});assert.equal(played.length,count);
   assert.ok(document.getElementById('situationVoiceStatus').textContent.length>0);
   situationCategory='food'; initSituation();
-  assert.equal(situationDeck.length,3);
-  assert.deepEqual(situationDeck.map(item=>item.cat),['food','food','food']);
+  assert(situationDeck.length>=3);
+  assert(situationDeck.every(item=>item.cat==='food'));
   situationIdx=2; renderSituation(); recorded=[];
   situationState().inputs=situationDeck[2].answers.slice().reverse();
   checkSituation(); assert.equal(situationAnswered,false);
@@ -98,7 +102,7 @@ vm.runInContext(`
   assert.deepEqual(situationState().slots,[0,1,2]);
   checkSituation();assert.equal(situationAnswered,true);assert.deepEqual(recorded,[true]);
   previousSituation();assert.equal(situationIdx,1);nextSituation();assert.equal(situationIdx,1);
-  changeSituationTopic('hotel');assert.equal(situationIdx,0);assert.equal(situationDeck.length,3);
+  changeSituationTopic('hotel');assert.equal(situationIdx,0);assert(situationDeck.length>=3);
   assert.equal(situationDeck[0].cat,'hotel');
 `, scope);
 console.log('Retry, scoring, navigation, results and history: OK');
