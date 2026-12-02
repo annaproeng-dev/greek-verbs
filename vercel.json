@@ -86,6 +86,10 @@
     {
       "source": "/ideas",
       "destination": "/ideas.html"
+    },
+    {
+      "source": "/",
+      "destination": "/home.html"
     }
   ]
 }
