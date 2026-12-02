@@ -29,7 +29,8 @@
   <link rel="icon" href="favicon.svg?v=olympus" type="image/svg+xml" sizes="any" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=olympus" sizes="180x180" />
   <script src="theme.js?v=20261104-light-fix1"></script>
-  <link rel="stylesheet" href="style.css?v=20261128-lessons1" />
+  <link rel="stylesheet" href="style.css?v=20261202-features1" />
+  <link rel="stylesheet" href="teacher-lessons.css?v=20261202-features1" />
 <link rel="stylesheet" href="exam.css?v=20261109-exam1">
   <link rel="stylesheet" href="legal.css?v=20261110-footer1">
   <script src="legal.js?v=20261110-footer1" defer></script>
@@ -50,6 +51,7 @@
     <a class="nav-link" id="nav-exam" href="exam.html" onclick="event.preventDefault();navigateLearningPage(this.href)"><span class="nav-icon" aria-hidden="true">🏛️</span><span class="nav-label" data-i18n="nav_exam">Exam A2</span></a>
   </div>
   <div class="nav-settings">
+    <a class="teacher-entry" href="/index.html?section=flashcards&amp;teacher=1" data-teacher-entry>Учителям</a>
     <button class="lang-btn" id="archetypeBtn" type="button" onclick="openArchetypeQuest()" aria-label="Задания героев" title="Задания героев">🎭</button>
     <button class="lang-btn" id="olympusBtn" onclick="showOlympus()" aria-label="My Olympus">🏛️</button>
     <details class="nav-more">
@@ -101,6 +103,22 @@
         <tbody id="verbTbody"></tbody>
       </table>
     </div>
+    <details class="b1-vocabulary" id="b1Vocabulary">
+      <summary><span id="b1ListTitle">Глаголы B1</span> · <span id="b1ListTotal">79</span></summary>
+      <p id="b1ListNote"></p>
+      <div class="learning-set-control">
+        <label id="b1LearningSetLabel" for="b1LearningSet">Учебный набор</label>
+        <select id="b1LearningSet" class="tool-input" onchange="renderB1VerbList()"></select>
+      </div>
+      <div class="verb-tools">
+        <select id="b1VerbGroup" class="phrase-select" onchange="renderB1VerbList()"></select>
+        <input id="b1VerbSearch" class="tool-input" type="search" oninput="renderB1VerbList()" aria-label="Поиск глаголов B1" />
+        <select id="b1VerbTranslation" class="phrase-select" onchange="renderB1VerbList()"></select>
+        <span class="verb-count" id="b1ListCount" aria-live="polite"></span>
+      </div>
+      <div id="b1VerbList" class="tbl-wrap b1-forms-table"></div>
+      <p id="b1ListEmpty" hidden></p>
+    </details>
   </div>
 
   <!-- ══ FLASHCARDS ══════════════════════════════════ -->
@@ -428,7 +446,9 @@
 <script src="auth.js?v=20261202-cards2"></script>
 <script src="onboarding-demos.js?v=20261120-release1"></script>
 <script src="same-person.js?v=20261124-practice-cards1"></script>
-<script src="app.js?v=20261202-cards2"></script>
+<script src="b1-vocabulary.js?v=20261202-features1"></script>
+<script src="app.js?v=20261202-features1"></script>
+<script src="teacher-lessons.js?v=20261202-features1"></script>
 <script src="account-privacy.js?v=20261110-legal2" defer></script>
 <script src="navigation.js?v=20261124-levels1" defer></script>
 <script src="phrase-workout.js?v=20261128-lessons1"></script>

@@ -1667,3 +1667,38 @@ body:has(#sec-phrases.active) #practiceAllowance{display:none!important}#phraseW
 .pt-lead,.pt-note,.pt-result-note{color:var(--muted);line-height:1.4}.pt-lead{margin:6px 0 16px}.pt-note{font-size:14px;margin:12px 0}.pt-topics{display:grid;gap:10px}.pt-topic{display:flex;align-items:center;text-align:left;gap:14px;width:100%;border:1px solid var(--border);border-radius:18px;background:var(--surface-strong);padding:12px;color:var(--text);cursor:pointer}.pt-topic-image{width:94px;height:78px;object-fit:cover;border-radius:12px}.pt-topic-copy{display:grid;gap:5px;flex:1}.pt-topic-copy strong{font-size:19px}.pt-topic-copy small{font-size:14px;line-height:1.3;color:var(--muted)}.pt-arrow{font-size:23px;color:var(--accent)}.pt-hero{display:flex;align-items:center;gap:15px}.pt-hero-copy{flex:1}.pt-hero-image{width:120px;height:98px;object-fit:cover;border-radius:16px}.pt-path{font-size:14px;line-height:1.5;color:var(--muted);margin:16px 0}.pt-actions{display:grid;gap:9px}.pt-primary,.pt-secondary{min-height:48px;padding:10px 16px;border-radius:13px;font-size:16px;font-weight:700;cursor:pointer}.pt-primary{background:#0f61b1;color:white;border:1px solid #0f61b1}.pt-secondary{background:var(--surface-strong);color:var(--accent);border:1px solid var(--border)}.pt-links{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.pt-links[hidden],.pt-view[hidden],.pc-back[hidden],.pc-subtitle[hidden],.pt-secondary[hidden]{display:none!important}.pt-phrase-list{display:grid;gap:8px;margin:14px 0}.pt-phrase{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--border);border-radius:14px;background:var(--surface-strong)}.pt-phrase-copy{display:grid;gap:5px;flex:1}.pt-phrase-copy strong{font-size:18px}.pt-phrase-copy span{font-size:15px;color:var(--muted)}.pt-audio{border:1px solid var(--border);border-radius:11px;background:transparent;min-width:44px;min-height:44px;cursor:pointer}.pt-pagination{display:flex;align-items:center;justify-content:center;gap:15px;margin:12px 0}.pt-view>.pt-primary{width:100%}#sec-phrases .pw-intro>p,#sec-phrases .pw-intro>.pw-filter:first-of-type{display:none}@media(min-width:700px){.pt-topics{grid-template-columns:1fr 1fr}.pt-hero-image{width:190px;height:140px}}
 
 .situation-previous{margin-top:18px}.situation-previous:disabled{opacity:.5}#ex-situation>.phrase-return{margin-bottom:8px}
+
+/* B1 dictionary verbs */
+.b1-vocabulary { margin-top: 2rem; padding: 1rem; border: 1px solid var(--border, #d9dfe8); border-radius: 16px; }
+.b1-vocabulary summary { cursor: pointer; font-size: 1.15rem; font-weight: 700; }
+.b1-vocabulary > p { margin: 1rem 0; }
+.b1-verb-list { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 0; }
+.b1-verb-list li { display: flex; flex-direction: column; gap: .3rem; padding: .85rem .5rem; border-bottom: 1px solid var(--border, #d9dfe8); }
+.b1-list-greek { font-weight: 700; font-size: 1.08rem; }
+.b1-vocabulary[hidden] { display:none!important; }
+.b1-forms-table td { padding:12px; }
+.b1-forms-table th { white-space:nowrap; }
+.b1-flashcards { text-align:left; }
+.b1-flashcards[hidden],.b1-card-answer[hidden] { display:none!important; }
+.b1-flashcard { width:100%; padding:36px 24px; display:flex; flex-direction:column; align-items:center; gap:24px; border:1px solid var(--border); border-radius:24px; background:var(--surface); color:var(--text); cursor:pointer; }
+.b1-card-greek { font-size:clamp(32px,6vw,64px); overflow-wrap:anywhere; }
+.b1-card-answer { padding:24px; background:var(--surface); border:1px solid var(--border); border-radius:20px; margin:16px 0; }
+.b1-card-answer dl { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:18px 12px; }
+.b1-card-answer dt { color:var(--muted); }
+.b1-card-answer dd { margin:0; font-weight:700; font-size:1.15rem; overflow-wrap:anywhere; }
+.b1-flashcards button[aria-pressed="true"] { border-color:var(--accent); }
+
+/* Card practice mode */
+.card-practice-controls { width:min(100%,560px); margin:14px auto; text-align:left; }
+.card-practice-controls[hidden],.card-practice-banner[hidden] { display:none; }
+.card-practice-controls details { padding:14px 16px; border:1px solid var(--border); border-radius:16px; background:var(--surface-strong); }
+.card-practice-controls summary { min-height:44px; display:flex; align-items:center; color:var(--accent); font-weight:700; cursor:pointer; }
+.card-practice-controls summary::after { content:'⌄'; margin-left:auto; }
+.card-practice-controls details[open] summary::after { content:'⌃'; }
+.card-practice-controls p { margin:4px 0 12px; color:var(--muted); font-size:14px; }
+.card-practice-games { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.card-practice-games .tool-btn { min-height:48px; white-space:normal; text-align:left; }
+.card-deck-practice { width:min(100%,560px); min-height:48px; margin-top:10px; }
+.card-deck-practice[hidden] { display:none; }
+.card-deck-practice { display:block; margin-left:auto; margin-right:auto; }
+.teacher-entry[hidden] { display:none; }
