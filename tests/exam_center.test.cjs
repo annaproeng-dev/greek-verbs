@@ -9,6 +9,11 @@ for(const name of ['exam-tasks.js','exam-training-data.js','exam-library.js','di
 const {EXAM_TRAINING:exams,EXAM_LIBRARY:library,DIAGNOSTIC_QUESTIONS:diagnostic,ExamTasks:T}=context.window;
 assert.equal(exams.length,6);assert.equal(diagnostic.length,30);
 assert.equal(diagnostic.filter(q=>q.topic==='vocab').length,0,'No isolated translation questions');
+// Revised questions must not be erased again on every reload.
+let memory=null;
+function bootDiagnostic(){const root={innerHTML:'',addEventListener(){}};const c=vm.createContext({window:{DIAGNOSTIC_QUESTIONS:diagnostic,scrollTo(){}},document:{querySelector:()=>root},localStorage:{getItem:()=>memory,setItem(k,v){memory=v;}}});vm.runInContext(fs.readFileSync('diagnostic.js','utf8'),c);return c;}
+const first=bootDiagnostic();vm.runInContext("state.answers[6]=1;state.answers[24]=1;state.index=24;state.screen='quiz';save()",first);
+const second=bootDiagnostic();assert.equal(vm.runInContext('state.answers[6]',second),1);assert.equal(vm.runInContext('state.answers[24]',second),1);assert.equal(vm.runInContext('state.index',second),24);
 for(const level of ['a2','b1'])assert.deepEqual(Array.from(exams.filter(e=>e.level===level).map(e=>e.number)),[1,2,3]);
 for(const e of exams){
  const ids=new Set();for(const p of [...e.readings,...e.listening])for(const q of p.questions){assert(!ids.has(q.id));ids.add(q.id);if(q.options)assert(q.options.includes(q.answer));}

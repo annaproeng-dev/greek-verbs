@@ -5,7 +5,7 @@ const questions=window.DIAGNOSTIC_QUESTIONS;
 const KEY='gm_diagnostic_30_v1';
 const revision=2,changedQuestions=[6,7,8,16,18,19,24,26];
 let state={screen:'intro',index:0,answers:{}};
-try {const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&['intro','quiz','result','zero'].includes(saved.screen)&&Number.isInteger(saved.index)&&saved.index>=0&&saved.index<30&&saved.answers&&typeof saved.answers==='object'&&!Array.isArray(saved.answers)){state={screen:saved.screen,index:saved.index,answers:{}};for(const q of questions){const a=saved.answers[q.id];if(a===null||Number.isInteger(a)&&a>=0&&a<q.options.length)state.answers[q.id]=a;}if(state.screen==='result'&&Object.keys(state.answers).length!==30)state.screen='quiz';}}catch{}
+try {const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&['intro','quiz','result','zero'].includes(saved.screen)&&Number.isInteger(saved.index)&&saved.index>=0&&saved.index<30&&saved.answers&&typeof saved.answers==='object'&&!Array.isArray(saved.answers)){state={screen:saved.screen,index:saved.index,answers:{},revision:saved.revision,completing:saved.completing===true};for(const q of questions){const a=saved.answers[q.id];if(a===null||Number.isInteger(a)&&a>=0&&a<q.options.length)state.answers[q.id]=a;}if(state.screen==='result'&&Object.keys(state.answers).length!==30)state.screen='quiz';}}catch{}
 if(state.revision!==revision){for(const id of changedQuestions)delete state.answers[id];state.revision=revision;if(state.screen==='result')state.screen='intro';}
 const root=document.querySelector('#app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
