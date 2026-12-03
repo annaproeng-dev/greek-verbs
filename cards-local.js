@@ -1,6 +1,5 @@
 /* Local review only: simplified card navigation. */
 (()=>{
- if(!['localhost','127.0.0.1'].includes(location.hostname))return;
  let mode='all',ready=false;
  window.addEventListener('click',function(e){if(e.target.closest('body>nav .nav-logo')){e.preventDefault();e.stopImmediatePropagation();navigateLearningPage('/#/home');}},true);
 
