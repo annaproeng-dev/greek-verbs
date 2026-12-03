@@ -128,7 +128,7 @@ if [[ "$RUNTIME_ONLY" == true && "$DRY_RUN" == false ]]; then
   LEGAL_SNAPSHOT="/var/backups/greek-verbs/legal-before-runtime-$(date -u +%Y%m%dT%H%M%SZ)"
   "${AUTH[@]}" "${SSH[@]}" "$TARGET" "cd '$DEPLOY_PATH' && python3 -c 'import api.legal' && mkdir -p /var/backups/greek-verbs && tar -cf '$LEGAL_SNAPSHOT.tar' legal/config.json legal-manifest.json privacy.html privacy.en.html terms.html terms.en.html && sha256sum legal/config.json legal-manifest.json privacy.html privacy.en.html terms.html terms.en.html > '$LEGAL_SNAPSHOT.sha256'"
 fi
-"${AUTH[@]}" rsync "${OPTIONS[@]}" --files-from="$RELEASE_FILES" \
+"${AUTH[@]}" rsync "${OPTIONS[@]}" --chmod=Dgo=rx,Fgo=r --files-from="$RELEASE_FILES" \
   -e "ssh -p $DEPLOY_PORT -o StrictHostKeyChecking=ask -o ConnectTimeout=15" \
   "$PROJECT_ROOT/" "$TARGET:$DEPLOY_PATH/"
 rm -f -- "$RELEASE_FILES"
