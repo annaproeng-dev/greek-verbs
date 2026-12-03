@@ -28,3 +28,9 @@ immediate feedback, diagnostic continuation and mobile layout. It uses Playwrigh
 
 This checkpoint does not deploy to production. Old local prototypes and staged
 deployment copies remain outside this commit; they have not been deleted.
+
+The exam landing page now has three entry points only: free quick checks,
+preparation (demo/full-access labels), and crowned Plus mock exams. The grammar
+diagnostic is inside the quick-check page. Preparation contains skills and year
+tabs; the home training picker links directly to the quick-check page. Access
+labels are for local review; billing and source-page grading are separate work.

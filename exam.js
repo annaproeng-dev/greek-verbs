@@ -47,9 +47,7 @@ function exButton(label,action,attrs='',primary=false){return `<button type="but
 function examHeader(title,extra=''){
  return `<div class="exam-toolbar">${exButton(exL('← Все разделы','← All sections'),'home')}<button class="exam-shared-score" data-ex-action="olympus">🌿 ${Math.floor(progress.correct/20)} · ${exL('Мой Олимп','My Olympus')}</button></div><div class="exam-heading"><div><p class="exam-eyebrow">${exL('ПОДГОТОВКА К A2','A2 EXAM PREPARATION')}</p><h1>${exEsc(title)}</h1></div>${extra}</div>`;
 }
-function examHomeHTML(){
- return ExamCenter.hub()+`<h2>${exL('Практика по разделам','Practise by section')}</h2><div class="exam-skill-grid">${Object.entries(EXAM_MODULES).filter(([id])=>id!=='grammar').map(([id,m])=>`<button class="exam-skill-card" data-ex-action="open" data-module="${id}"><span class="exam-skill-icon" aria-hidden="true">${examSkillIcon(id)}</span><span><h2>${exT(m.title)}</h2><p>${exT(m.desc)}</p></span><span class="exam-card-arrow" aria-hidden="true">↗</span></button>`).join('')}</div>`;
-}
+function examHomeHTML(){return ExamCenter.hub();}
 function examSelector(module,list){return `<label class="exam-select-label">${exL('Выберите тему','Choose a topic')}<select class="phrase-select" data-ex-select="${module}">${list.map((item,i)=>`<option value="${i}" ${examSelected[module]===i?'selected':''}>${i+1}. ${exEsc(exT(item.title))}</option>`).join('')}</select></label>`;}
 function examPagination(module,list){const i=examSelected[module];return `<div class="exam-pagination">${exButton(exL('← Назад','← Previous'),'previous',`data-module="${module}" ${i===0?'disabled':''}`)}<span>${i+1} / ${list.length}</span>${exButton(exL('Далее →','Next →'),'next',`data-module="${module}" ${i===list.length-1?'disabled':''}`)}</div>`;}
 function examQuestion(q,key,number){
