@@ -326,7 +326,7 @@ html[data-theme="dark"] #gmOnboarding::backdrop{background:rgba(4,10,16,.58);}
 #gmOnboarding .onboarding-copy .character-portrait{height:170px}
 @media(max-width:760px){#gmOnboarding .character-options{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:480px){#gmOnboarding .character-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#gmOnboarding .character-portrait{height:185px}}
-#gmOnboarding{margin:auto;max-height:calc(100dvh - 24px)}#gmOnboarding button{font-family:inherit}
+#gmOnboarding{margin:auto;max-height:calc(100dvh - 24px)}#gmOnboarding .onboarding-actions .fill-submit{white-space:normal;line-height:1.2;flex:1.5 1 auto}@media(max-width:480px){#gmOnboarding .onboarding-actions .fill-submit,#gmOnboarding .onboarding-actions .tool-btn{font-size:14px;padding-left:10px;padding-right:10px}}#gmOnboarding button{font-family:inherit}
 @media(min-width:761px){#gmOnboarding .onboarding-layout{grid-template-rows:minmax(0,1fr)}#gmOnboarding .onboarding-layout:not(.onboarding-language-layout){height:min(660px,calc(100dvh - 28px))}}
 </style>
 </head>
@@ -413,6 +413,6 @@ html[data-theme="dark"] #gmOnboarding::backdrop{background:rgba(4,10,16,.58);}
 <dialog id="welcomeDialog" aria-label="Знакомство с Гермесом"><div class="sheet-top"><h2 id="welcomeTitle"></h2><button class="ibtn" data-action="dismiss-welcome" aria-label="Закрыть">✕</button></div><div id="welcomeBody"></div></dialog>
 <dialog id="gmOnboarding" class="onboarding-dialog" aria-labelledby="onboardingTitle"><div id="gmOnboardingContent"></div></dialog>
 <script src="home-data.js"></script>
-<script src="home.js?v=20261202-onboarding4"></script>
+<script src="home.js?v=20261203-onboarding5"></script>
 </body>
 </html>
