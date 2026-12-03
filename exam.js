@@ -45,7 +45,7 @@ function examHome(){examView='home';ExamCenter.stopAudio();ExamCenter.url('home'
 function examOpen(module){if(!Object.hasOwn(EXAM_MODULES,module)&&!['mock','past'].includes(module))return;if(['mock','past'].includes(module)){ExamCenter.open(module);return;}ExamCenter.stopAudio();examView=module;ExamCenter.url(module);switchSection('exam');stopDialogue();renderExam();document.getElementById('examRoot').scrollIntoView({block:'start',behavior:'smooth'});}
 function exButton(label,action,attrs='',primary=false){return `<button type="button" class="${primary?'fill-submit':'tool-btn'}" data-ex-action="${action}" ${attrs}>${label}</button>`;}
 function examHeader(title,extra=''){
- return `<div class="exam-toolbar">${exButton(exL('← Все разделы','← All sections'),'home')}<button class="exam-shared-score" data-ex-action="olympus">🌿 ${Math.floor(progress.correct/20)} · ${exL('Мой Олимп','My Olympus')}</button></div><div class="exam-heading"><div><p class="exam-eyebrow">${exL('ПОДГОТОВКА К A2','A2 EXAM PREPARATION')}</p><h1>${exEsc(title)}</h1></div>${extra}</div>`;
+ return `<div class="exam-toolbar">${['pictures','speaking'].includes(examView)?exButton(exL('← Подготовка к говорению','← Speaking preparation'),'prep-speaking'):exButton(exL('← Все разделы','← All sections'),'home')}<button class="exam-shared-score" data-ex-action="olympus">🌿 ${Math.floor(progress.correct/20)} · ${exL('Мой Олимп','My Olympus')}</button></div><div class="exam-heading"><div><p class="exam-eyebrow">${exL('ПОДГОТОВКА К A2','A2 EXAM PREPARATION')}</p><h1>${exEsc(title)}</h1></div>${extra}</div>`;
 }
 function examHomeHTML(){return ExamCenter.hub();}
 function examSelector(module,list){return `<label class="exam-select-label">${exL('Выберите тему','Choose a topic')}<select class="phrase-select" data-ex-select="${module}">${list.map((item,i)=>`<option value="${i}" ${examSelected[module]===i?'selected':''}>${i+1}. ${exEsc(exT(item.title))}</option>`).join('')}</select></label>`;}
@@ -118,7 +118,7 @@ function examClick(event){const button=event.target.closest('[data-ex-action]');
  if(action==='grammar-choice'){const q=examQuestions.get(button.dataset.key);if(q)examGrammarCheck(button.dataset.key,q.options[Number(button.dataset.option)]);}
  if(action==='timer-toggle'){const timer=progress.exam.timer;if(timer.running)pauseExamClock();else{timer.startedAt=Date.now();timer.running=true;}saveProgress();renderExam();}
  if(action==='timer-reset'){progress.exam.timer={elapsedMs:0,startedAt:0,running:false};saveProgress();renderExam();}
- if(action==='home')examHome();if(action==='open')examOpen(module);if(action==='olympus')showOlympus();if(action==='progress')showProgress();
+ if(action==='prep-speaking')ExamCenter.speakingPreparation();if(action==='home')examHome();if(action==='open')examOpen(module);if(action==='olympus')showOlympus();if(action==='progress')showProgress();
  if(action==='answer'){const q=examQuestions.get(button.dataset.key);if(q)examAnswer(button.dataset.key,q.options[Number(button.dataset.option)]);}
  if(action==='next'||action==='previous'){stopDialogue();examSelected[module]+=action==='next'?1:-1;renderExam();document.getElementById('examRoot').scrollIntoView({block:'start',behavior:'smooth'});}
  if(action==='audio')examPlayModel(button.dataset.kind,button.dataset.id);

@@ -21,6 +21,7 @@ for(const e of exams){
  assert.equal(T.score(e.readings,answers).points,25);assert.equal(T.score(e.listening,answers).points,25);
  for(const p of e.readings.filter(p=>p.kind==='fragment')){const a={};p.questions.forEach((q,i)=>assert(T.assignFragment(p,a,p.bank.indexOf(q.answer),String(i+1))));assert.equal(T.score([p],a).correct,p.questions.length);T.assignFragment(p,a,p.bank.indexOf(p.questions[0].answer),'2');assert.equal(a[p.questions[0].id],undefined,'One fragment cannot fill two gaps');}
 }
+const letterPack=exams.find(e=>e.id==='b1-1').readings.find(p=>p.id==='ads');const letterHTML=T.controls(letterPack,{});assert(letterHTML.includes('exam-letter-options'));assert.equal((letterHTML.match(/exam-letter-task/g)||[]).length,letterPack.questions.length);assert.equal((T.text(letterPack).match(/class="exam-advert"/g)||[]).length,6);
 assert.equal(library.tests.length,8);
 for(const t of library.tests){assert.equal(t.sections.length,4);for(const s of t.sections){for(const p of s.pages)assert(fs.existsSync(p.image));for(const src of s.audio)assert(fs.existsSync(src));}}
 
@@ -38,7 +39,7 @@ for(const t of library.tests){assert.equal(t.sections.length,4);for(const s of t
  await page.locator('[data-ex-action="home"]').click();
  assert(await page.getByRole('heading',{name:'Экзамен',exact:true}).isVisible());
  await page.reload();await page.getByRole('heading',{name:'Экзамен',exact:true}).waitFor();
- await page.locator('[data-center="past"]').click();await page.waitForSelector('.exam-prep-skills');assert.equal(await page.locator('[data-center="prep-skill"]').count(),4);await page.locator('[data-center="prep-tab"][data-tab="years"]').click();await page.waitForSelector('.exam-year-grid');
+ await page.locator('[data-center="past"]').click();await page.waitForSelector('.exam-prep-skills');assert.equal(await page.locator('[data-center="prep-skill"]').count(),4);await page.locator('[data-center="prep-skill"][data-section="speaking"]').click();await page.locator('.exam-speaking-choices a[href="exam.html?module=pictures"]').click();await page.waitForSelector('.exam-picture-layout');assert.equal(await page.locator('.exam-scene').count(),1);await page.locator('[data-ex-action="prep-speaking"]').click();await page.getByRole('heading',{name:'Подготовка к говорению',exact:true}).waitFor();await page.locator('[data-center="prep-tab"][data-tab="years"]').click();await page.waitForSelector('.exam-year-grid');
  assert.equal(await page.locator('.exam-year-card').count(),4);
  await page.locator('[data-center="level"][data-level="b1"]').click();
  await page.locator('[data-test="b1-2015"][data-section="reading"]').click();
