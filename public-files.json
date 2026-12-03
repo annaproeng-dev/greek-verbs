@@ -64,7 +64,8 @@
     "terms.html",
     "theme.js",
     "verb-page.js",
-    "verb.html"
+    "verb.html",
+    "b1-lessons.js"
   ],
   "assetDirectory": "assets"
 }
