@@ -9,3 +9,7 @@ __pycache__/
 # Local exports and research are preserved in place; inventory is versioned in docs/integration.
 /output/
 /tmp/
+
+# Local audio drafts; shipped recordings live under assets/.
+/.codex-audio-build/
+*.partial.mp3

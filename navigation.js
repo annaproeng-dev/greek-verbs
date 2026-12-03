@@ -53,7 +53,7 @@
 
 // Level picker is the last item in the learning navigation.
 (() => {
-  const rail=document.querySelector('body > nav .nav-links');if(!rail)return;
+  const rail=document.querySelector('body > nav .nav-links');if(!rail||document.body.dataset.page==='exam')return;
   const holder=document.createElement('div');holder.className='level-menu';
   const toggle=document.createElement('button');toggle.type='button';toggle.className='level-toggle';toggle.setAttribute('aria-expanded','false');
   const icon=document.createElement('span');icon.className='nav-icon';icon.textContent='A2';

@@ -111,3 +111,13 @@ a.nav-link{text-decoration:none;display:inline-flex;align-items:center;justify-c
 .grammar-article-hint p:last-child { margin-bottom: 0; }
 
 .exam-paid-label{display:inline-block;margin-bottom:8px;padding:4px 10px;border-radius:20px;background:var(--surface-hover);color:var(--accent);font-size:14px;font-weight:700}.exam-mock-banner{margin-top:0}
+
+/* Grammar cards: fixed symbol column and readable text on every screen. */
+.grammar-filter{display:grid;gap:8px;max-width:440px;margin:0 0 24px;font-size:16px;font-weight:600;color:var(--text)}
+.grammar-filter select{width:100%;min-height:50px;padding:12px 42px 12px 14px;border:1px solid var(--border);border-radius:14px;background:var(--surface-strong);color:var(--text);font:inherit}
+.grammar-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.grammar-topic{display:grid;grid-template-columns:82px minmax(0,1fr);align-items:start;gap:20px;min-height:0;padding:24px;overflow:hidden}
+.grammar-topic .exam-skill-icon{width:82px;height:76px;min-width:0;font-size:20px;line-height:1.3;letter-spacing:-.3px;white-space:normal;overflow-wrap:anywhere;text-align:center;padding:8px;border-radius:20px}
+.grammar-topic>span:last-child{min-width:0}.grammar-topic h2{font-size:22px;line-height:1.3;overflow-wrap:break-word;margin:0 0 10px}.grammar-topic p{font-size:16px;line-height:1.5;margin:0}.grammar-topic .exam-chip{font-size:14px;margin-top:14px;max-width:100%}
+@media(max-width:1000px){.grammar-topic-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.grammar-topic{grid-template-columns:64px minmax(0,1fr);gap:14px;padding:20px 16px}.grammar-topic .exam-skill-icon{width:64px;height:64px;font-size:17px;padding:5px;border-radius:16px}.grammar-topic h2{font-size:20px}.grammar-topic p{font-size:15px}.grammar-filter{max-width:none}}

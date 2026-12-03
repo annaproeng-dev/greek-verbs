@@ -30,11 +30,13 @@ class Handler(SimpleHTTPRequestHandler, AuthHandler):
                     value = 'SAMEORIGIN'
                 elif key == 'Content-Security-Policy':
                     value = value.replace("frame-ancestors 'none'", "frame-ancestors 'self'")
-            elif page == '/assessment.html':
+            elif page in {'/assessment.html','/exam.html'}:
                 if key == 'Permissions-Policy':
                     value = value.replace('microphone=()', 'microphone=(self)')
                 elif key == 'Content-Security-Policy':
                     value = value.replace("media-src 'self'", "media-src 'self' blob:")
+                    if page == '/assessment.html':
+                        value = value.replace("connect-src 'self'", "connect-src 'self' https://translate.googleapis.com")
             self.send_header(key, value)
         super().end_headers()
 

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="https://telegram.org/js/telegram-web-app.js" async></script>
 <script src="telegram-miniapp.js?v=20261202-cards2" defer></script>
   <meta name="theme-color" content="#f4f1e9">
   <meta name="color-scheme" content="only light">
@@ -14,14 +14,15 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=olympus" sizes="180x180" />
   <script src="theme.js?v=20261104-light-fix1"></script>
   <link rel="stylesheet" href="style.css?v=20261124-practice-cards1" />
-  <link rel="stylesheet" href="exam.css?v=20261202-home1">
+  <link rel="stylesheet" href="exam.css?v=20261202-grammar-design1">
   <link rel="stylesheet" href="legal.css?v=20261110-footer1">
   <script src="legal.js?v=20261110-footer1" defer></script>
+<link rel="stylesheet" href="exam-center.css?v=20261203-1">
 </head>
 <body data-page="exam">
 <div class="bg-orb bg-orb-1"></div><div class="bg-orb bg-orb-2"></div>
 <nav>
-  <a class="nav-logo" href="/?section=home" aria-label="На главную" style="text-decoration:none">🇬🇷 <span>ελληνικά</span> A2</a>
+  <a class="nav-logo" href="/?section=home" aria-label="На главную" style="text-decoration:none">🇬🇷 <span>ελληνικά</span> A2 / B1</a>
   <div class="nav-links" role="navigation" aria-label="Learning sections">
     <button class="nav-link" id="nav-verbs"      onclick="navigateLearningPage('index.html?section=verbs')"     ><span class="nav-icon" aria-hidden="true">📖</span><span class="nav-label" data-i18n="nav_verbs">Verbs</span></button>
     <button class="nav-link"        id="nav-flashcards" onclick="navigateLearningPage('index.html?section=flashcards')"><span class="nav-icon" aria-hidden="true">🃏</span><span class="nav-label" data-i18n="nav_flash">Flashcards</span></button>
@@ -126,8 +127,11 @@
 <script src="subscriptions.js"></script>
 <script src="auth.js?v=20261202-cards2"></script>
 <script src="exam-grammar.js?v=20261120-nounmodels2"></script>
-<script src="exam.js?v=20261202-home1"></script>
+<script src="grammar-calendar.js?v=20261202-dates1"></script>
+<script src="exam-tasks.js?v=20261203-1"></script>
+<script src="exam.js?v=20261203-center1"></script>
 <script src="onboarding-demos.js?v=20261120-release1"></script>
+<script src="exam-center.js?v=20261203-1"></script>
 <script src="app.js?v=20261202-cards2"></script>
 <script src="account-privacy.js?v=20261110-legal2" defer></script>
 <script src="navigation.js?v=20261124-levels1" defer></script>
