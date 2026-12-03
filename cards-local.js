@@ -2,7 +2,7 @@
 (()=>{
  if(!['localhost','127.0.0.1'].includes(location.hostname))return;
  let mode='all',ready=false;
- window.addEventListener('click',function(e){if(e.target.closest('body>nav .nav-logo')){e.preventDefault();e.stopImmediatePropagation();location.href='/alternative.html#/home';}},true);
+ window.addEventListener('click',function(e){if(e.target.closest('body>nav .nav-logo')){e.preventDefault();e.stopImmediatePropagation();navigateLearningPage('/#/home');}},true);
 
  const mark=v=>progress.flashcards?.marks?.[v.id]||fcSessionMarks.get(v.id)||(difficultIds.has(v.id)?'learning':null);
  const originalFilter=applyFlashFilter,originalRender=renderFC,originalControls=updateFCControls;
@@ -33,9 +33,11 @@
  document.addEventListener('DOMContentLoaded',()=>{
   const section=document.getElementById('sec-flashcards');if(!section)return;
   section.classList.add('local-cards-clean');
+  const errorReview=document.createElement('a');errorReview.id='local-error-review';errorReview.className='tool-btn local-error-review';errorReview.href='/#/review';errorReview.textContent='↻ Повторить ошибки';errorReview.addEventListener('click',e=>{e.preventDefault();navigateLearningPage(errorReview.href);});document.querySelector('.wrap').prepend(errorReview);
+
   document.querySelectorAll('#sec-flashcards .context-back').forEach(e=>e.remove());
   document.querySelectorAll('body>nav a[href*="teacher"],#archetypeBtn').forEach(e=>e.hidden=true);
-  document.querySelectorAll('#preview-learning-nav a').forEach(a=>{const hash=new URL(a.href).hash;a.href='/alternative.html'+hash;});
+  // Navigation links already point to the canonical current screens.
   document.querySelectorAll('.wrap>a[href*="return"],.wrap>a[href*="alternative.html"]').forEach(e=>e.remove());
   const area=section.querySelector('.fc-area'),choices=area.querySelector('.card-ux-choices'),menu=area.querySelector('.card-ux-settings');
   if(choices)choices.classList.add('local-card-selection');
@@ -56,7 +58,7 @@
   const logo=document.querySelector('body>nav .nav-logo');if(logo){logo.childNodes.forEach(n=>{if(n.nodeType===3)n.textContent=n.textContent.replace(/A2|B1/g,'');});const stop=document.createElement('span');stop.hidden=true;logo.append(stop);}
   const level=document.querySelector('body>nav .level-menu');if(logo&&level)logo.after(level);
   const css=document.createElement('style');css.textContent=`
-  .local-cards-clean .card-ux-settings,.local-cards-clean .card-practice-controls,.local-cards-clean .context-back{display:none!important}
+  .local-error-review{display:inline-flex;align-items:center;margin:0 0 20px;text-decoration:none}.local-cards-clean .card-ux-settings,.local-cards-clean .card-practice-controls,.local-cards-clean .context-back{display:none!important}
   .local-card-selection{display:grid!important;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 18px}.local-card-selection select{font-family:Inter,system-ui,sans-serif;font-size:17px!important}
   .local-card-options{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}.local-card-modes{display:flex;gap:6px;flex:1}.local-card-modes button{flex:1;min-width:0;padding:12px 16px}.local-card-pictures{display:flex;align-items:center;gap:10px;font-size:16px;cursor:pointer}.local-card-pictures input{width:20px;height:20px;accent-color:var(--accent)}
   .local-progress-link{border:0;background:none;color:var(--accent);font:inherit;padding:5px;cursor:pointer}.local-progress-link:hover{text-decoration:underline}

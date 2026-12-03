@@ -629,7 +629,7 @@ function switchSection(id, {restore=false} = {}) {
     const url = new URL(location.href);
     const requested = url.searchParams.get('section') || 'verbs';
     if (requested !== id || accountRoute()) {
-      url.pathname = accountHome();
+      url.pathname = '/index.html';
       url.searchParams.set('section', id);
       url.hash = '';
       history.pushState(null, '', url);
@@ -1887,6 +1887,12 @@ document.addEventListener('DOMContentLoaded', async ()=>{
     const params=new URLSearchParams(location.search);
     const target=ALL_VERBS.find(v=>v.id===params.get('verb'));
     document.getElementById('practiceTopic').value=target?'verb:'+target.id:'all';
+    document.getElementById('practiceType').value='forms';
+    startConfiguredPractice();
+  }
+  if(!isExamPage()&&!accountRoute()&&new URLSearchParams(location.search).get('section')==='practice'&&new URLSearchParams(location.search).get('review')==='mistakes') {
+    selectedLearningSet='all';practicePool=learningVerbs().filter(v=>v.conj_pres);setupControls();
+    document.getElementById('practiceTopic').value='mistakes';
     document.getElementById('practiceType').value='forms';
     startConfiguredPractice();
   }

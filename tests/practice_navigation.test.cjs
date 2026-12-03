@@ -10,12 +10,13 @@ const node = id => {
     value: '', checked: false, open: false, disabled: false, readOnly: false,
     textContent: '', dataset: {}, className: '', children: [],
     classList: {contains: name => name === 'active', toggle() {}, add() {}, remove() {}},
-    appendChild(child) {this.children.push(child);}, prepend(child) {this.children.unshift(child);}, focus() {}, select() {}, setAttribute() {}, addEventListener() {}, removeAttribute() {}, pause() {this.paused=true;}, load() {}, play() {this.paused=false;return Promise.resolve();}, querySelector() { return null; }, querySelectorAll() { return []; }
+    after() {}, appendChild(child) {this.children.push(child);}, prepend(child) {this.children.unshift(child);}, focus() {}, select() {}, setAttribute() {}, addEventListener() {}, removeAttribute() {}, pause() {this.paused=true;}, load() {}, play() {this.paused=false;return Promise.resolve();}, closest() { return null; }, querySelector() { return null; }, querySelectorAll() { return []; }
   });
   return elements.get(id);
 };
 const timers = [];
-const scope = vm.createContext({
+const scope = vm.createContext({MutationObserver:class {observe(){}},
+  URLSearchParams, URL, location: {href:'http://localhost/index.html?section=practice',search:'?section=practice',pathname:'/index.html'},
   localStorage: {getItem() { return null; }, setItem() {}},
   window: {addEventListener() {}}, document: {createElement() { return {remove(){},focus(){}}; }, addEventListener() {}, dispatchEvent() {}, getElementById: node, querySelector: selector => selector==='body > nav'?null:node(selector), querySelectorAll() { return []; }},
   Event: function Event() {},

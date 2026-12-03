@@ -66,5 +66,30 @@ for(const t of library.tests){assert.equal(t.sections.length,4);for(const s of t
  await page.setViewportSize({width:390,height:844});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);await page.screenshot({path:'tmp/exam-quick-mobile.png',fullPage:true});
  await page.goto(base+'/diagnostic.html');await page.waitForSelector('[data-action="start"]');await page.locator('[data-action="start"]').click();await page.locator('[data-choice="0"]').click();assert(await page.locator('[data-action="next"]').isEnabled());await page.locator('[data-action="next"]').click();await page.locator('[data-choice="1"]').click();await page.locator('[data-action="intro"]').click();assert((await page.locator('[data-action="start"]').innerText()).includes('Продолжить'));await page.reload();await page.locator('[data-action="start"]').click();assert((await page.locator('.meta').innerText()).includes('Вопрос 2'));assert.equal(await page.locator('[data-choice="1"]').getAttribute('aria-pressed'),'true');
  await page.screenshot({path:'tmp/diagnostic-mobile.png',fullPage:true});await page.goto(base+'/#/training-source');await page.waitForSelector('a.tile[href="assessment.html"]');await page.locator('a.tile[href="assessment.html"]').click();await page.getByRole('heading',{name:'Быстрая проверка знаний',exact:true}).waitFor();assert.equal(await page.locator('.quick-intro-card a').getAttribute('href'),'diagnostic.html');assert.deepEqual(errors,[]);
+ // The main shell and the old alias must both resolve to the current card screen.
+ await page.goto(base+'/#/verbs');await page.waitForURL('**/index.html?section=flashcards');await page.waitForSelector('.local-card-modes');
+ assert.equal(await page.locator('#fcKnownList').count(),1);assert.equal(await page.locator('#local-picture-toggle').count(),1);assert(await page.locator('#local-error-review').isVisible());
+ await page.reload();await page.waitForSelector('.local-card-modes');assert(new URL(page.url()).pathname==='/index.html');
+ const chosenVerb=await page.evaluate(()=>fcDeck[fcIdx].id);
+ await page.locator('#local-train-verb').click();await page.waitForSelector('#samePersonRoot input');
+ assert.deepEqual(await page.evaluate(()=>practicePool.map(v=>v.id)),[chosenVerb]);
+ await page.locator('#navCardReturn').click();await page.waitForSelector('#sec-flashcards.active');
+ assert.equal(await page.evaluate(()=>fcDeck[fcIdx].id),chosenVerb);
+ assert.equal(await page.locator('#preview-learning-nav a[href*="alternative"]').count(),0);
+ await page.locator('#local-error-review').click();await page.waitForURL('**/#/review');await page.getByRole('heading',{name:'Повторить ошибки',exact:true}).waitFor();
+ assert.equal(await page.getByRole('button',{name:'Начать повторение',exact:true}).count(),2);
+ await page.goto(base+'/#/lessons');await page.waitForSelector('#mistakeReview');assert(await page.locator('#mistakeReview .cta').isVisible());
+ await page.goto(base+'/alternative.html#/verbs');await page.waitForURL('**/index.html?section=flashcards');await page.waitForSelector('.local-card-modes');
+ await page.locator('#preview-learning-nav a[href="/exam.html?module=grammar"]').click();await page.waitForSelector('.grammar-topic');
+ await page.locator('#preview-learning-nav a[href="/exam.html"]').click();await page.waitForSelector('.exam-hub-grid');assert.equal(await page.locator('.exam-hub-grid .exam-center-card').count(),3);
+ await page.goto(base+'/index.html?section=home&view=verbs');await page.waitForURL('**/index.html?section=flashcards');await page.waitForSelector('.local-card-modes');
+ const mistakeVerb=await page.evaluate(()=>ALL_VERBS.find(v=>v.greek==='βλέπω').id);
+ // Isolated browser fixture: no changes to the user's learning records.
+ await ctx.route('**/api/auth?action=learning',route=>route.fulfill({json:{data:{progress:{mistakes:{[mistakeVerb]:1}},difficult:[]},owner:'guest',revision:0,generation:'fixture',imports:[],migrationClosed:true}}));
+ await page.goto(base+'/#/review');await page.getByRole('heading',{name:'Ошибки в глаголах · 1',exact:true}).waitFor();
+ await page.locator('a[href="/index.html?section=practice&review=mistakes"]').click();await page.waitForSelector('#samePersonRoot input');
+ assert.equal(await page.locator('#practiceTopic').inputValue(),'mistakes');
+ assert.deepEqual(await page.evaluate(()=>practicePool.map(v=>v.id)),[mistakeVerb]);
+ assert.deepEqual(errors,[]);
  await browser.close();console.log('PASS: 6 variants, grading, fragment assignments, 8 source tests, navigation, independent level state, mock drafts/reload, quick feedback, diagnostic resume, mobile layout.');
 })().catch(e=>{console.error(e);process.exit(1)});

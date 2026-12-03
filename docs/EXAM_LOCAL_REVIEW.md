@@ -1,7 +1,9 @@
 # Exam changes, 3 December 2026
 
-Run the local API preview with `python3 scripts/preview_learning.py` and open
-`http://127.0.0.1:8768/exam.html`. The active review session also uses port 8783.
+The current integrated review runs at `http://127.0.0.1:8783/#/home`.
+The exam entry is `http://127.0.0.1:8783/exam.html`.
+`scripts/preview_learning.py` defaults to 8768 when started separately; that is
+not the active review session.
 Do not open the HTML through `file://`: routing and absolute asset paths require HTTP.
 
 - `diagnostic.html`: 30 questions, tentative grammar/vocabulary estimate, saved answers and current question. Lexical questions use situations rather than isolated translations. The estimate is not a validated CEFR score.
@@ -34,3 +36,23 @@ preparation (demo/full-access labels), and crowned Plus mock exams. The grammar
 diagnostic is inside the quick-check page. Preparation contains skills and year
 tabs; the home training picker links directly to the quick-check page. Access
 labels are for local review; billing and source-page grading are separate work.
+
+Integrated navigation now resolves the legacy verbs menu and its alternative
+alias to `/index.html?section=flashcards`, preserving the agreed card controls
+and current-verb practice/return. Internal section changes keep `/index.html`
+in the URL so reload cannot fall back to the old home prototype. Legacy home
+links resolve to the main shell. Learning writes are flushed before leaving
+the exercise page.
+
+“Повторить ошибки” is always visible on home, lessons, the training picker and
+the exercise shell. Its page distinguishes word-training mistakes from verb
+exercise mistakes, with explicit empty states. Verb repetition starts forms
+practice using only verbs with recorded mistakes. Card marks “Повторить” remain
+a separate user-selected list. This does not yet consolidate diagnostic and
+exam mistakes into one queue. Browser regression uses isolated fixture data
+to verify the verb repetition route without modifying real learning records.
+
+The authored picture-description exercises are available in preparation →
+speaking → “Наши картинки”; scanned past-year speaking pages are separate.
+The proposed default interactive view plus optional original scan has not yet
+been implemented for the source books.
