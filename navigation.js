@@ -72,6 +72,8 @@
     buttons.a2.textContent=ru?'A2 · базовый':'A2 · elementary';buttons.b1.textContent=ru?'B1 · скоро':'B1 · coming soon';
     for(const level of ['a2','b1'])buttons[level].setAttribute('aria-pressed',String(level===current));
     placeholder.hidden=current!=='b1';document.body.classList.toggle('study-level-b1',current==='b1');
+    const b1List=document.getElementById('b1Vocabulary'),verbSection=document.getElementById('sec-verbs');
+    if(b1List){if(current==='b1'&&section==='verbs'){placeholder.append(b1List);b1List.open=true;description.hidden=true;if(typeof renderB1VerbList==='function')renderB1VerbList();}else{if(verbSection&&!verbSection.contains(b1List))verbSection.append(b1List);description.hidden=false;}}
     eyebrow.textContent=ru?'УРОВЕНЬ B1':'B1 LEVEL';title.textContent=names[section][ru?0:1]+' B1';description.textContent=ru?'Скоро здесь появятся материалы для B1. Мы уже готовимся к работе над этим разделом.':'B1 materials are coming soon. We will be working on this section next.';
     if(current==='b1')for(const [id] of Object.entries(names))document.getElementById('nav-'+id)?.classList.toggle('active',id===section);
     const logo=document.querySelector('body > nav .nav-logo');if(logo?.lastChild?.nodeType===3)logo.lastChild.textContent=' '+current.toUpperCase();
