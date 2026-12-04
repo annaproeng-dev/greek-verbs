@@ -12,13 +12,13 @@ const base=process.env.B1_LESSON_BASE||'http://127.0.0.1:8791',key='gm_alternati
  for(const l of units){
   await goto('lesson/'+l.id);assert.equal(await page.locator('main a[href$="/grammar"]').count(),0,'B1 lesson does not point to unrelated grammar');await overflow();
   for(const [part,count] of [['words',l.wordCount],['verbs',l.verbs],['phrases',l.phrases]]){await goto('lesson/'+l.id+'/'+part);assert.equal(await page.locator('main article.saved-word').count(),count);await overflow();}
-  await goto('cards/lesson/'+l.id);assert((await page.locator('main .subtle').innerText()).includes('1 / '+l.total));await page.locator('[data-action="flip"]').click();assert(!(await page.locator('main .flashcard').innerText()).includes('Показать перевод'));await overflow();
+  await goto('cards/lesson/'+l.id);assert.equal(await page.locator('.proto-progress').getAttribute('aria-valuemax'),String(l.total));await page.locator('[data-review="flip"]').click();assert.equal(await page.locator('.proto-grades button').count(),3);await overflow();
  }
  console.log('All nine units: words, phrases, verbs, cards, mobile layout OK');
  await goto('lesson/b1-1/words');const first=await page.locator('article.saved-word strong').first().innerText();await page.locator('[data-b1-word-action="save"]').first().click();assert((await store()).words.some(w=>w.greek===first));
  await page.reload();assert(await page.locator('[data-b1-word-action="save"]').first().isDisabled());assert.equal((await store()).words.filter(w=>w.greek===first).length,1);assert((await store()).words.some(w=>w.greek==='η δοκιμή'));
  await page.evaluate(()=>{window.__spoken=[];window.speechSynthesis.cancel=()=>{};window.speechSynthesis.speak=u=>window.__spoken.push(u.text);});await page.locator('[data-b1-word-action="audio"]').first().click();assert.equal(await page.evaluate(()=>window.__spoken[0]),first);
- await goto('cards/lesson/b1-2');await page.locator('[data-card="next"]').click();await page.reload();assert((await page.locator('main .subtle').innerText()).startsWith('2 /'));
+ await goto('cards/lesson/b1-2');await page.locator('[data-review="skip"]').click();await page.reload();assert.equal(await page.locator('.proto-progress').getAttribute('aria-valuenow'),'1');
  await goto('lesson/b1-3/practice');await page.locator('[data-mode="quiz"]').click();await page.waitForURL('**/#/training');let s=await store();assert.equal(s.session.items.length,10);const firstBatch=s.session.items.map(w=>w.id);
  // Reload after an incorrect answer: one mistake, no duplicate attempt or progress loss.
  const correct=s.session.items[0].russian;const wrong=await page.locator('[data-answer]').evaluateAll((buttons,correct)=>buttons.map(b=>b.dataset.answer).find(x=>x!==correct),correct);await page.locator('[data-answer]').filter({hasText:wrong}).first().click();await page.reload();s=await store();assert(s.session.answered);assert.equal(s.mistakes.length,1);
